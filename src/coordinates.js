@@ -1,3 +1,4 @@
+import { gridToLocal, geographicToUTM, utmToGeographic, localToGrid } from './real-city/model.js';
 /** Geographic transforms use grid metadata only, never hidden cell contents. */
 const RADIUS = 6378137;
 export function lonLatToMercator(lon, lat) {
@@ -7,6 +8,7 @@ export function mercatorToLonLat(x, y) {
   return [x / RADIUS * 180 / Math.PI, (2 * Math.atan(Math.exp(y / RADIUS)) - Math.PI / 2) * 180 / Math.PI];
 }
 export function gridToGeographic(environment, x, y) {
+  if (environment.urban) { const p=gridToLocal(environment,x,y); return utmToGeographic(p.east+environment.urban.originUTM[0],p.north+environment.urban.originUTM[1]); }
   const bounds = environment.source.bounds;
   if (!bounds || !['EPSG:3857', 'EPSG:4326'].includes(environment.source.crs)) return null;
   const px = bounds[0] + (x + .5) / environment.grid.width * (bounds[2] - bounds[0]);
@@ -15,6 +17,7 @@ export function gridToGeographic(environment, x, y) {
   return { longitude, latitude };
 }
 export function geographicToGrid(environment, longitude, latitude) {
+  if(environment.urban) { const p=geographicToUTM(longitude,latitude); return localToGrid(environment,p.east-environment.urban.originUTM[0],p.north-environment.urban.originUTM[1]); }
   const bounds = environment.source.bounds;
   if (!bounds || !['EPSG:3857', 'EPSG:4326'].includes(environment.source.crs)) return null;
   const [x, y] = environment.source.crs === 'EPSG:3857' ? lonLatToMercator(longitude, latitude) : [longitude, latitude];

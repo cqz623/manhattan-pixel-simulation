@@ -4,8 +4,10 @@ import { placeIdentity } from './coordinates.js';
 import { areaIndices } from './regions.js';
 import { captureSpatialState } from './spatial-comparison.js';
 import { DEFAULT_CROWD_COST } from './terrain.js';
+import { validateDeliveryEnvironment } from './delivery/mission.js';
 
 export function createExperimentPlan(environment, options = {}) {
+  if (options.missionPlan) { validateDeliveryEnvironment(environment, options.missionPlan); return structuredClone(options.missionPlan); }
   const staging = structuredClone(environment);
   if (!staging.simulation) staging.simulation = { activeArea: { x: 0, y: 0, width: staging.grid.width, height: staging.grid.height }, agentMode: 'visitor-courier', taskBudget: 4 };
   const probe = new AgentSimulation(staging, options);
@@ -25,29 +27,34 @@ export class FixedEnvironmentRun {
   constructor(environment, plan, seconds = 480) {
     if (!Number.isFinite(seconds) || seconds <= 0 || seconds > 86400) throw new Error('Run duration must be greater than zero and at most 86,400 simulated seconds.');
     this.environment = structuredClone(environment); this.plan = structuredClone(plan);
+    if (plan.mission && seconds !== plan.mission.config.deadlineMinutes * 60) throw new Error('Mission deadline is locked by its configuration.');
     this.simulation = new AgentSimulation(this.environment, { initialPlan: this.plan });
     this.initialConditions = {
       seed: this.simulation.seed, radius: this.simulation.vision.radius, useLandmarks: this.simulation.useLandmarks,
       agents: this.simulation.agents.map(agent => ({ id: agent.id, type: agent.type, position: { ...agent.position }, heading: agent.heading, assignments: structuredClone(agent.assignments), pickupId: agent.pickupId, knownCells: agent.memory.known, batteryEnabled: agent.batteryEnabled })),
       pedestrians: this.simulation.pedestrians.map(person => ({ id: person.id, origin: person.origin, position: { ...person.position } })),
     };
+    if (plan.mission) this.initialConditions.mission = structuredClone(plan.mission);
     this.ticks = Math.max(1, Math.round(seconds / STEP)); this.done = false;
     this.simulation.maxTicks = this.ticks;
     this.changedCells = [];
   }
   advance(batch = 30) {
-    for (let n = 0; n < batch && this.simulation.tick < this.ticks; n++) this.simulation.step();
-    this.done = this.simulation.tick >= this.ticks; return this.done;
+    for (let n = 0; n < batch && this.simulation.tick < this.ticks && !this.simulation.delivery?.finished; n++) this.simulation.step();
+    return this.refreshDone();
   }
+  refreshDone() { this.done = this.simulation.tick >= this.ticks || !!this.simulation.delivery?.finished; return this.done; }
   result() {
     const changes = new Set(this.changedCells);
-    return { ...this.simulation.summary(), complete: this.done, seconds: this.ticks * STEP,
+    const result = { ...this.simulation.summary(), complete: this.done, seconds: this.ticks * STEP,
       initialConditions: structuredClone(this.initialConditions), defaultCrowdBaseCost: DEFAULT_CROWD_COST,
       spatial: captureSpatialState(this.simulation),
       treatmentVisits: changes.size ? this.changedCells.reduce((sum, index) => sum + this.simulation.visits[index], 0) : null,
       courierTreatmentVisits: changes.size ? this.simulation.agents.filter(agent => agent.type === 'courier').reduce((sum, agent) => sum + agent.trail.slice(1).filter(sample => changes.has(sample.index)).length, 0) : null,
       treatmentObservers: changes.size ? this.simulation.agents.filter(agent => this.changedCells.some(index => agent.memory.cells[index])).length : null,
       trips: this.simulation.agents.filter(agent => agent.type === 'courier').flatMap(agent => agent.trips.map(trip => ({ agentId: agent.id, ...trip }))) };
+    if (this.simulation.delivery) result.mission = this.simulation.delivery.snapshot(this.simulation.time);
+    return result;
   }
 }
 
@@ -55,6 +62,7 @@ export class EnvironmentComparison {
   constructor(environment, options = {}) {
     this.a = structuredClone(environment); this.options = { seconds: 480, ...options };
     this.plan = createExperimentPlan(this.a, this.options); this.resultA = null; this.resultB = null; this.b = null;
+    if (this.plan.mission) this.options.seconds = this.plan.mission.config.deadlineMinutes * 60;
   }
   /** Revisit evidence or carry a selected measurement forward without regenerating starts/jobs. */
   static fromRecords(a, b = null) {
@@ -71,6 +79,7 @@ export class EnvironmentComparison {
   changes() { return this.b ? environmentChanges(this.a, this.b) : { cells: [], summary: [] }; }
   preferred() {
     if (!this.resultA || !this.resultB) return null;
+    if (this.plan.mission) return null; // Mission tradeoffs remain a user decision, including feasibility.
     if (this.resultA.initialConditions && this.resultB.initialConditions && JSON.stringify(this.resultA.initialConditions) !== JSON.stringify(this.resultB.initialConditions)) return null;
     if (this.resultA.successRate !== this.resultB.successRate) return this.resultA.successRate > this.resultB.successRate ? 'A' : 'B';
     if (!this.resultA.deliveries || !this.resultB.deliveries) return null;

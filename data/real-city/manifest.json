@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "preparedAt": "2026-11-29T06:06:13.593483+00:00",
+  "sources": {
+    "retrievedAt": "2026-11-29T04:06:29.664741+00:00",
+    "queryBoundsLonLat": [
+      -73.9705,
+      40.8005,
+      -73.9585,
+      40.8095
+    ],
+    "records": [
+      {
+        "name": "buildings",
+        "query": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/BUILDING_view/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-73.9705%2C40.8005%2C-73.9585%2C40.8095&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CDOITT_ID%2CBIN%2CNAME%2CHEIGHT_ROOF%2CGROUND_ELEVATION%2CCONSTRUCTION_YEAR%2CGEOM_SOURCE%2CFEATURE_CODE&resultRecordCount=2000",
+        "sourceURL": "https://data.cityofnewyork.us/City-Government/BUILDING/3g6p-4u5s",
+        "service": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/BUILDING_view/FeatureServer/0",
+        "features": 621,
+        "sha256": "9db903dc4b03339601be7379f29908952923f179af5b6d5be6ce33096869a825",
+        "crs": "EPSG:4326 export from service EPSG:3857; native source EPSG:2263",
+        "heightUnits": "feet, roof above ground; multiply by 0.3048",
+        "groundUnits": "feet, lowest building-ground elevation (NAVD88 where available)",
+        "sourceEditingInfo": {
+          "lastEditDate": 1795922215558,
+          "schemaLastEditDate": 1760112642732,
+          "dataLastEditDate": 1795922215558
+        },
+        "license": "NYC Open Data terms; public access; attribution retained",
+        "termsURL": "https://opendata.cityofnewyork.us/overview/#termsofuse"
+      },
+      {
+        "name": "sidewalks",
+        "dataset": "52n9-sdep",
+        "query": "https://data.cityofnewyork.us/resource/52n9-sdep.geojson?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.9705+40.8005%2C-73.9585+40.8005%2C-73.9585+40.8095%2C-73.9705+40.8095%2C-73.9705+40.8005%29%29%27%29&%24select=the_geom%2Csource_id%2Csub_code%2Cfeat_code%2Cstatus&%24limit=5000",
+        "sourceURL": "https://data.cityofnewyork.us/d/52n9-sdep",
+        "features": 106,
+        "sha256": "46dc7f2b4637c3584deb13089370b3c34353edc3de31d6e33ee5cc0b66fd4bf7",
+        "crs": "EPSG:4326 (GeoJSON export)",
+        "sourceRowsUpdatedAt": 1713990022,
+        "license": "NYC Open Data terms; no CC/ODbL license assertion",
+        "termsURL": "https://opendata.cityofnewyork.us/overview/#termsofuse"
+      },
+      {
+        "name": "roadbeds",
+        "dataset": "i36f-5ih7",
+        "query": "https://data.cityofnewyork.us/resource/i36f-5ih7.geojson?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.9705+40.8005%2C-73.9585+40.8005%2C-73.9585+40.8095%2C-73.9705+40.8095%2C-73.9705+40.8005%29%29%27%29&%24select=the_geom%2Csource_id%2Csub_code%2Cfeat_code%2Cstatus&%24limit=5000",
+        "sourceURL": "https://data.cityofnewyork.us/d/i36f-5ih7",
+        "features": 130,
+        "sha256": "5780ad3952d565a681ab4a10c28e75f0c17356ca069c89f7e84cf2ea9f185479",
+        "crs": "EPSG:4326 (GeoJSON export)",
+        "sourceRowsUpdatedAt": 1713990327,
+        "license": "NYC Open Data terms; no CC/ODbL license assertion",
+        "termsURL": "https://opendata.cityofnewyork.us/overview/#termsofuse"
+      },
+      {
+        "name": "streets",
+        "dataset": "inkn-q76z",
+        "query": "https://data.cityofnewyork.us/resource/inkn-q76z.geojson?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.9705+40.8005%2C-73.9585+40.8005%2C-73.9585+40.8095%2C-73.9705+40.8095%2C-73.9705+40.8005%29%29%27%29&%24select=the_geom%2Cfull_street_name%2Cphysicalid%2Crw_type&%24limit=5000",
+        "sourceURL": "https://data.cityofnewyork.us/d/inkn-q76z",
+        "features": 174,
+        "sha256": "12c759643c34c004e8c2de7dc72358e301ab7d9991ee259fd126deee8f0ee5c0",
+        "crs": "EPSG:4326 (GeoJSON export)",
+        "sourceRowsUpdatedAt": 1795897268,
+        "license": "NYC Open Data terms; no CC/ODbL license assertion",
+        "termsURL": "https://opendata.cityofnewyork.us/overview/#termsofuse"
+      },
+      {
+        "name": "trees",
+        "dataset": "uvpi-gqnh",
+        "query": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24where=latitude+between+40.8005+and+40.8095+AND+longitude+between+-73.9705+and+-73.9585+AND+status%3D%27Alive%27&%24select=tree_id%2Ctree_dbh%2Cspc_common%2Cstatus%2Clongitude%2Clatitude&%24limit=2000",
+        "sourceURL": "https://data.cityofnewyork.us/d/uvpi-gqnh",
+        "features": 1676,
+        "sha256": "1c79d6db1786d5aed8d4801e663322b55bc2735f39d4c5733a5d180b45e668fe",
+        "crs": "EPSG:4326 from longitude/latitude fields",
+        "units": "DBH inches; positions from 2015 census; source updated 2017-10-04. Not current-survival verification.",
+        "license": "NYC Open Data terms",
+        "termsURL": "https://opendata.cityofnewyork.us/overview/#termsofuse"
+      }
+    ],
+    "notes": "Only bounded feature queries are saved. Official map-only view and deprecated nyn4-qq63 are not assumed tabular endpoints. Raw source geometry is not loaded by the browser."
+  },
+  "boundaryMethod": "Intersections of official street centerlines: Broadway/Amsterdam with W114/Cathedral Pkwy (W110); midpoint of Broadway carriageway intersections. --boundary permits a custom polygon.",
+  "boundaryLonLat": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -73.96670168213001,
+          40.8041738779275
+        ],
+        [
+          -73.96386255523,
+          40.802980296748
+        ],
+        [
+          -73.962009037431,
+          40.805517712717
+        ],
+        [
+          -73.9648466266985,
+          40.8067137805005
+        ],
+        [
+          -73.96670168213001,
+          40.8041738779275
+        ]
+      ]
+    ]
+  },
+  "metricCRS": "EPSG:32618",
+  "originalHeightUnits": "feet",
+  "heightConversion": 0.3048,
+  "coordinateControls": [
+    {
+      "longitude": -73.96670168213001,
+      "latitude": 40.8041738779275,
+      "utmEast": 587159.3632213688,
+      "utmNorth": 4517532.49520015
+    },
+    {
+      "longitude": -73.96386255523,
+      "latitude": 40.802980296748,
+      "utmEast": 587400.4151590248,
+      "utmNorth": 4517402.8242341215
+    },
+    {
+      "longitude": -73.962009037431,
+      "latitude": 40.805517712717,
+      "utmEast": 587553.4308861757,
+      "utmNorth": 4517686.348209796
+    },
+    {
+      "longitude": -73.9648466266985,
+      "latitude": 40.8067137805005,
+      "utmEast": 587312.5116072234,
+      "utmNorth": 4517816.291707365
+    },
+    {
+      "longitude": -73.96435518709207,
+      "latitude": 40.8048465268656,
+      "utmEast": 587356.4126529125,
+      "utmNorth": 4517609.500422937
+    }
+  ],
+  "originUTM": [
+    587159,
+    4517402
+  ],
+  "dimensionsMeters": [
+    395,
+    415
+  ],
+  "features": {
+    "buildings": 96,
+    "sidewalks": 12,
+    "roadbeds": 19,
+    "inferredCrossings": 22,
+    "verifiedCrosswalks": 0,
+    "trees": 164
+  },
+  "geometryRepairs": [
+    [
+      "roadbeds",
+      "13350000710.0"
+    ]
+  ],
+  "gridEvaluation": [
+    {
+      "cellSizeMeters": 0.5,
+      "width": 790,
+      "height": 830,
+      "cells": 655700,
+      "pedestrianCells": 26599,
+      "components": 42,
+      "largestComponent": 8225,
+      "withInferredCrossingsLargestComponent": 27195,
+      "estimatedMemoryBytesPerAgentLowerBound": 15736800,
+      "preparationSeconds": 45.161243250011466,
+      "fitsExisting512CellDimensionLimit": false
+    },
+    {
+      "cellSizeMeters": 1.0,
+      "width": 395,
+      "height": 415,
+      "cells": 163925,
+      "pedestrianCells": 6644,
+      "components": 102,
+      "largestComponent": 1516,
+      "withInferredCrossingsLargestComponent": 5550,
+      "estimatedMemoryBytesPerAgentLowerBound": 3934200,
+      "preparationSeconds": 12.799922749982215,
+      "fitsExisting512CellDimensionLimit": true
+    }
+  ],
+  "selectedGrid": {
+    "cellSizeMeters": 1.0,
+    "width": 395,
+    "height": 415,
+    "cells": 163925,
+    "pedestrianCells": 6644,
+    "components": 102,
+    "largestComponent": 1516,
+    "withInferredCrossingsLargestComponent": 5550,
+    "estimatedMemoryBytesPerAgentLowerBound": 3934200,
+    "preparationSeconds": 12.233242999995127,
+    "fitsExisting512CellDimensionLimit": true
+  },
+  "accessPoints": {
+    "candidates": 91,
+    "inLargestSelectedComponent": 11
+  },
+  "missingRoofHeights": 0,
+  "limitations": [
+    "No verified entrances, crosswalks, signals, continuous terrain or facade appearance acquired. Inferred crossing candidates disabled in baseline.",
+    "Robot footprint uses a circumscribed disk and capsule-swept edges; it does not certify legal accessibility or grades.",
+    "Flat visual ground plane; no claimed elevation physics.",
+    "Robot dimensions/speeds/costs and household demand are illustrative."
+  ]
+}

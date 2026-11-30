@@ -1,0 +1,19 @@
+{
+  "format": "pixel-city-real-city-6c-verification",
+  "generatedAt": "2026-11-30T01:14:02.264Z",
+  "checks": {
+    "twentyMeasuredCases": true,
+    "sevenFullCompletions": true,
+    "protectedArchivesUnchanged": true,
+    "animatedRepresentativeExactlyMatchesRecordedMetricsAndSpatialTrace": true,
+    "fortyMemoryOnlySearchesIdenticalAcrossBufferImplementations": true
+  },
+  "benchmark": {
+    "scope": "Offline fully observed component fixture, not robot initial knowledge or a browser/GPU benchmark.",
+    "queries": 40,
+    "medianLegacySearchMs": 0.44162499999947613,
+    "medianReusedSearchMs": 0.2833330000012211,
+    "legacyFullGridArrayFillBytesPerSearch": 1967100,
+    "reusedScratchBytesPerMemory": 2622800
+  }
+}

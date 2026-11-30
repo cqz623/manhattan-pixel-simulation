@@ -29,12 +29,19 @@ export class SimulationController {
   options() { return { count: Number(this.$('#sim-count').value), seed: Number(this.$('#sim-seed').value), radius: Number(this.$('#sim-radius').value), useLandmarks: this.$('#use-landmarks').checked }; }
   signature(environment) { return JSON.stringify(environment.rules) + Object.values(environment.layers).map(layer => layer.join(',')).join('|'); }
   reset() {
+    this.externalRun = false; // A fresh generic simulation releases any prior delivery/replay ownership.
     this.playing = false; this.lastFrame = null;
     this.environment = this.getEnvironment(); this.environmentSignature = this.signature(this.environment);
     this.simulation = new AgentSimulation(this.environment, this.options()); this.selectedId = ''; this.knowledgeView = false;
     this.populateAgents(); this.publish(true);
   }
   populateAgents() {
+    const count = this.$('#sim-count');
+    if (this.simulation.delivery) {
+      const value = String(this.simulation.agents.length);
+      if (![...count.options].some(option => option.value === value)) { const option = document.createElement('option'); option.value = value; option.textContent = value; option.dataset.deliveryCount = 'true'; count.append(option); }
+      count.value = value;
+    } else { count.querySelectorAll('[data-delivery-count]').forEach(option => option.remove()); count.value = String(this.simulation.agents.length); }
     const select = this.$('#agent-selection'); select.replaceChildren();
     const all = document.createElement('option'); all.value = ''; all.textContent = 'All agents'; select.append(all);
     for (const agent of this.simulation.agents) {
@@ -52,7 +59,7 @@ export class SimulationController {
       const actual = this.simulation.setCount(Number(event.target.value)); this.populateAgents(); this.publish(true); this.cancelComparison();
       this.onStatus(`${actual} agents active. Existing agents keep their memory; new agents begin unknown.`);
     });
-    this.$('#sim-radius').addEventListener('change', event => { this.simulation.vision.radius = Number(event.target.value); this.cancelComparison(); this.publish(true); });
+    this.$('#sim-radius').addEventListener('change', event => { this.simulation.vision.radius = Number(event.target.value)/(this.environment.urban?.navigationVersion===2?this.environment.grid.cellSizeMeters:1);if(this.environment.urban?.navigationVersion===2)this.simulation.vision.radiusMeters=Number(event.target.value); this.cancelComparison(); this.publish(true); });
     this.$('#use-landmarks').addEventListener('change', event => {
       this.simulation.useLandmarks = event.target.checked; this.cancelComparison(); this.publish(true);
       this.onStatus(`Landmark retention ${event.target.checked ? 'enabled' : 'disabled'} for new trips. Current trips keep their starting condition.`);
@@ -130,7 +137,7 @@ export class SimulationController {
     return { canTraverse: terrainPassable(cell), costs: cell.traversalCosts, congestion: cell.congestion };
   }
   publish(refreshUI = false) {
-    this.onView({ simulation: this.simulation, mode: this.mode, selectedId: this.selectedId, knowledgeView: this.knowledgeView, playing: this.playing || this.externalRun });
+    this.onView({ simulation: this.simulation, mode: this.mode, selectedId: this.selectedId, knowledgeView: this.knowledgeView, playing: this.playing || this.externalRun, refreshUI });
     if (refreshUI) this.renderUI();
   }
   animate(time) {
@@ -159,15 +166,18 @@ export class SimulationController {
     }
     for (const id of ['agent-selection', 'show-all-agents']) this.$(`#${id}`).disabled = false;
     this.$('#sim-clock').textContent = `${format(sim.time)} s`;
-    this.$('#sim-state').textContent = this.externalRun ? `Controlled A/B run · ${sim.agents.length} agents` : this.playing ? `Exploring · ${sim.agents.length} agents` : `Paused · ${sim.agents.length} agents`;
+    this.$('#sim-state').textContent = sim.delivery ? `Delivery mission · ${sim.delivery.robots.length} Couriers + ${sim.agents.filter(agent => agent.type === 'explorer').length} Explorers` : this.externalRun ? `Controlled A/B run · ${sim.agents.length} agents` : this.playing ? `Exploring · ${sim.agents.length} agents` : `Paused · ${sim.agents.length} agents`;
     this.$('#sim-icon').textContent = this.playing || this.externalRun ? '▶' : 'Ⅱ';
-    this.$('#sim-play').disabled = this.playing || !sim.agents.length; this.$('#sim-pause').disabled = !this.playing;
+    this.$('#sim-play').disabled = this.playing || !sim.agents.length || !!sim.delivery?.finished; this.$('#sim-pause').disabled = !this.playing;
     for (const id of ['sim-play', 'sim-pause', 'sim-step', 'sim-reset', 'sim-count', 'sim-seed', 'sim-radius', 'use-landmarks', 'compare-run', 'compare-duration']) {
       const element = this.$(`#${id}`);
       if (this.externalRun) element.disabled = true;
       else if (!['sim-play', 'sim-pause', 'compare-run'].includes(id)) element.disabled = false;
     }
     if (!this.externalRun) this.$('#compare-run').disabled = !!this.experiment;
+    if (sim.delivery) {
+      for (const id of ['sim-play', 'sim-pause', 'sim-step', 'sim-reset', 'sim-count', 'sim-seed', 'sim-radius', 'use-landmarks', 'compare-run']) this.$(`#${id}`).disabled = true;
+    }
     this.$('#agent-knowledge').checked = this.knowledgeView; this.$('#agent-knowledge').disabled = !this.selectedId;
     document.querySelectorAll('[data-view-mode]').forEach(button => {
       const active = !this.knowledgeView && button.dataset.viewMode === this.mode;
@@ -179,10 +189,10 @@ export class SimulationController {
       ['Delivery success', summary.successRate === null ? '—' : `${format(summary.successRate * 100)}% (${summary.deliveries}/${summary.plannedTasks ?? summary.attemptedTasks})`],
       ['Explorer coverage', summary.explorerCoverage === null ? '—' : `${format(summary.explorerCoverage * 100)}%`],
       ['Avg delivered weighted cost', format(summary.averageTravelCost)],
-      ['Avg delivered route', summary.averageRouteLength === null ? '—' : `${format(summary.averageRouteLength)} cells`],
+      ['Avg delivered route', summary.averageRouteLength === null ? '—' : `${format(summary.averageRouteLength * (this.environment.grid.cellSizeMeters || 1))} ${this.environment.urban ? 'm' : 'cells'}`],
       ['Successful deliveries', summary.deliveries], ['Completed tours / visits', `${summary.tours} / ${summary.visits}`],
       ['First / later delivery', `${seconds(summary.firstDelivery)} / ${seconds(summary.laterDelivery)}`],
-      ['Travel distance', `${format(summary.distance)} cells`], ['Energy consumed', format(summary.energy)],
+      ['Travel distance', `${format(summary.distance * (this.environment.urban ? this.environment.grid.cellSizeMeters : 1))} ${this.environment.urban ? 'm' : 'cells'}`], ['Energy consumed', format(summary.energy)],
       ['Explored cells · union', summary.explored], ['Landmarks discovered', summary.landmarks],
       ['Active-area coverage', `${format(summary.explorationCoverage * 100)}%`], ['Obstacle encounters', summary.obstacles],
       ['Landmark reuse', summary.reuse], ['Meaningful replans', summary.replans],
@@ -212,7 +222,7 @@ export class SimulationController {
   renderAgent() {
     const agent = this.simulation.agents.find(item => item.id === this.selectedId), host = this.$('#agent-details');
     if (!agent) { host.replaceChildren(note('Select an agent with Inspect or the selector above. All agents begin with unknown terrain.')); this.renderDistances(); return; }
-    const historyOpen = host.querySelector('details')?.open || false;
+    const historyOpen = host.querySelector('.trip-history-details')?.open || false;
     const title = document.createElement('p'); title.className = 'agent-status'; title.textContent = agent.status;
     const stats = agent.memory.stats(), list = document.createElement('dl'); list.className = 'metrics';
     const goal = agent.goal ? `${agent.goal.kind}${agent.goal.id ? ` ${agent.goal.id}` : ''} · (${agent.goal.index % agent.memory.width}, ${Math.floor(agent.goal.index / agent.memory.width)})` : 'None yet';
@@ -226,19 +236,37 @@ export class SimulationController {
       ['Active-area coverage', `${format(stats.known / agent.memory.total * 100)}%`], ['Obstacle encounters', agent.obstacleEncounters],
       ['Current trip time', agent.trip ? seconds(this.simulation.time - agent.trip.startedAt) : 'Between trips'],
       ['Current tour visits', agent.type === 'visitor' ? `${agent.visited.size} / ${agent.jobs.length}` : 'Not applicable'],
-      ['Discovered / connections', `${stats.landmarks} / ${stats.connections}`], ['Route / walked cells', `${agent.path.length} / ${agent.distance}`],
+      ['Discovered / connections', `${stats.landmarks} / ${stats.connections}`], [this.environment.urban ? 'Route / walked · m' : 'Route / walked cells', `${agent.path.length * (agent.cellSizeMeters || 1)} / ${agent.distance * (agent.cellSizeMeters || 1)}`],
       ['Trips / deliveries', `${agent.trips.length} / ${agent.deliveries}`], ['Visits / recoveries', `${agent.completedVisits} / ${agent.recoveries}`],
       ['Weighted travel cost', format(agent.travelCost)], ['Energy effort', format(agent.energy)], ['Battery', !agent.batteryEnabled ? 'Cost measured; no charging mission' : agent.type === 'courier' ? `${Math.round(agent.battery / agent.capacity * 100)}%` : 'Not applicable'],
       ['Replans / reuse', `${agent.replans} / ${agent.landmarkReuse}`], ['Current trip retention', agent.trip ? agent.trip.useLandmarks ? 'Enabled' : 'Disabled' : 'Between trips'],
       ['Searches / no route', `${agent.planning.computations} / ${agent.planning.unsuccessfulSearches}`],
       ['Initial / routine plans', `${agent.planning.initialPlans} / ${agent.planning.routinePlans}`],
     ]));
-    host.replaceChildren(title, list);
+    const diagnosticsOpen = host.querySelector('.agent-diagnostics')?.open || false, decisionsOpen = host.querySelector('.mission-decision-log')?.open || false;
+    host.replaceChildren(title);
+    if (!agent.delivery) host.append(list);
+    if (agent.delivery) {
+      const state = agent.delivery, cargo = document.createElement('dl'); cargo.className = 'metrics';
+      cargo.append(metricList([['Operational state', state.state], ['Cargo / capacity', `${state.cargo.length} / ${state.cargoCapacity}`], ['Loaded package IDs', state.cargo.join(', ') || 'Empty'], ['Current destination', state.destination || 'None'], ['Planned households', state.sequence.join(' → ') || 'None'], ['Assigned households', state.assignedHouseholds.join(', ')], ['Working / waiting', `${seconds(state.workingTime)} / ${seconds(state.waitingTime)}`], ['Delivered packages', state.completedPackages], ['Depot returns', state.returnTrips]])); host.append(cargo);
+      if (state.evaluation) {
+        const evaluation = state.evaluation, heading = document.createElement('h3'); heading.textContent = 'Robot Decision Inspector'; host.append(heading);
+        host.append(note(`Evaluation at ${seconds(evaluation.time)} · ${evaluation.objective} → ${evaluation.destination}. ${evaluation.knownObstacles} known obstacles. Estimated remaining ${seconds(evaluation.remainingSeconds)}. Selected ${evaluation.selected}: ${evaluation.reason}`));
+        const table = document.createElement('table'); table.className = 'comparison-table';
+        const columns = document.createElement('tr'); for (const text of ['Action', 'Estimated s', 'Move cost', 'Score']) { const th = document.createElement('th'); th.textContent = text; columns.append(th); } table.append(columns);
+        const caption = document.createElement('caption'); caption.textContent = `At ${seconds(evaluation.time)} · ${evaluation.scoreFormula}. Unloaded future batches excluded.`; table.append(caption);
+        for (const alternative of evaluation.alternatives) { const row = document.createElement('tr'); for (const value of [alternative.action, alternative.available ? seconds(alternative.remainingSeconds) : 'Unavailable', alternative.available ? format(alternative.movementCost) : '—', alternative.available ? format(alternative.score) : '—']) { const cell = document.createElement('td'); cell.textContent = value; row.append(cell); } row.classList.toggle('selected-decision', alternative.action === evaluation.selected); table.append(row); } host.append(table);
+      }
+      const decisions = document.createElement('details'), label = document.createElement('summary'); decisions.className = 'mission-decision-log'; decisions.open = decisionsOpen; label.textContent = `Mission decisions · latest ${Math.min(50, state.decisions.length)} of ${state.decisions.length}`; decisions.append(label);
+      const log = document.createElement('ol'); log.className = 'decision-history';
+      for (const event of state.decisions.slice(-50)) { const item = document.createElement('li'); item.textContent = `${seconds(event.time)} · ${event.explanation}`; log.append(item); } decisions.append(log); host.append(decisions);
+    }
+    if (agent.delivery) { const diagnostics = document.createElement('details'), summary = document.createElement('summary'); diagnostics.className = 'agent-diagnostics'; diagnostics.open = diagnosticsOpen; summary.textContent = 'Spatial metrics & planning diagnostics'; diagnostics.append(summary, list); host.append(diagnostics); }
     const places = [...agent.memory.landmarks.values()].filter(place => !['intersection', 'blocked'].includes(place.kind));
     host.append(note(`Remembered places: ${places.map(place => `${place.kind} ${place.id} (${place.position.x}, ${place.position.y})`).join('; ') || 'none'}.`));
-    const details = document.createElement('details'), summary = document.createElement('summary'); details.open = historyOpen; summary.textContent = `Past trips (${agent.trips.length})`; details.append(summary);
+    const details = document.createElement('details'), summary = document.createElement('summary'); details.className = 'trip-history-details'; details.open = historyOpen; summary.textContent = `Past trips (${agent.trips.length})`; details.append(summary);
     const history = document.createElement('ol'); history.className = 'trip-history';
-    for (const trip of agent.trips) { const item = document.createElement('li'); item.textContent = `#${trip.number} · ${seconds(trip.time)} · ${format(trip.distance)} cells · ${format(trip.weightedCost)} weighted cost · ${format(trip.energy)} energy · landmarks ${trip.useLandmarks ? 'on' : 'off'} · ${trip.landmarkReuse} reused`; history.append(item); }
+    for (const trip of agent.trips) { const item = document.createElement('li'); item.textContent = `#${trip.number} · ${seconds(trip.time)} · ${format(trip.distance * (agent.cellSizeMeters || 1))} ${agent.cellSizeMeters ? 'm' : 'cells'} · ${format(trip.weightedCost)} weighted cost · ${format(trip.energy)} energy · landmarks ${trip.useLandmarks ? 'on' : 'off'} · ${trip.landmarkReuse} reused`; history.append(item); }
     details.append(agent.trips.length ? history : note('No completed trips yet.')); host.append(details);
     this.renderDistances();
   }

@@ -1,0 +1,646 @@
+{
+  "id" : "6ax4-q5k4",
+  "name" : "VZV Enhanced Crossings",
+  "assetType" : "dataset",
+  "attribution" : "Department of Transportation (DOT)",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1723672937,
+  "description" : "Enhanced Crossings are marked high-visibility crosswalks on calm streets with low vehicle volumes and a strong pedestrian desire to cross. Standard DOT toolbox treatments are used (ADA pedestrian ramps, pedestrian warning signs and high-visibility crosswalk markings) to improve the mobility and accessibility of pedestrians.\r\n\r\nFor a complete list of Vision Zero maps, please follow <a href=\"https://data.cityofnewyork.us/browse?q=vzv&sortBy=last_modified&utf8=%E2%9C%93\">this link</a>",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 1373,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41515620,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1754582569,
+  "publicationGroup" : 19621629,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1793532502,
+  "rowsUpdatedBy" : "8xiq-st2k",
+  "tableId" : 20008358,
+  "totalTimesRated" : 0,
+  "viewCount" : 918,
+  "viewLastModified" : 1793532502,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1643222680,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7027543,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1643222680,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1643222680,
+      "failureCount" : 0,
+      "startedAt" : 1643222680,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 615589676,
+    "name" : "the_geom",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "point",
+    "tableColumnId" : 154535651,
+    "cachedContents" : {
+      "non_null" : "197",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -73.88523918989904, 40.81706820216798 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.91039814631968, 40.843465390512385 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.96489049884576, 40.808435151487245 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.92403894110582, 40.59187968175656 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.90370311246545, 40.87429496115669 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.84262365488524, 40.7193488974886 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.86890765312084, 40.8787189033295 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88825045163561, 40.74025972853851 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88861459989077, 40.6995414692379 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.87021538983353, 40.87591197721317 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.01504807322506, 40.654362638610124 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.90801863107578, 40.88239492155366 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.90508786054593, 40.90701435489129 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.06814578612004, 40.59245600209168 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98289401946346, 40.700566713835585 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.89663238458259, 40.83848257432731 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.78213087895776, 40.739889461548195 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.90853252759733, 40.890645332997956 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.80929146986324, 40.769854747601634 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88421619732952, 40.850697345314565 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  }, {
+    "id" : 615589682,
+    "name" : "Date_Imple",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "date_imple",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160751824,
+    "cachedContents" : {
+      "non_null" : "195",
+      "largest" : "2022-05-16T00:00:00",
+      "null" : "2",
+      "top" : [ {
+        "item" : "2019-06-28T00:00:00",
+        "count" : "11"
+      }, {
+        "item" : "2016-11-30T00:00:00",
+        "count" : "7"
+      }, {
+        "item" : "2015-03-01T00:00:00",
+        "count" : "5"
+      }, {
+        "item" : "2017-08-17T00:00:00",
+        "count" : "5"
+      }, {
+        "item" : "2017-05-19T00:00:00",
+        "count" : "5"
+      }, {
+        "item" : "2019-11-10T00:00:00",
+        "count" : "4"
+      }, {
+        "item" : "2013-07-31T00:00:00",
+        "count" : "4"
+      }, {
+        "item" : "2017-09-09T00:00:00",
+        "count" : "4"
+      }, {
+        "item" : "2016-08-01T00:00:00",
+        "count" : "4"
+      }, {
+        "item" : "2016-08-19T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2017-04-26T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2015-06-10T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2015-10-20T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2017-08-23T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2017-07-05T00:00:00",
+        "count" : "3"
+      }, {
+        "item" : "2017-12-07T00:00:00",
+        "count" : "2"
+      }, {
+        "item" : "2016-12-28T00:00:00",
+        "count" : "2"
+      }, {
+        "item" : "2015-07-15T00:00:00",
+        "count" : "2"
+      }, {
+        "item" : "2019-10-10T00:00:00",
+        "count" : "2"
+      }, {
+        "item" : "2019-09-20T00:00:00",
+        "count" : "2"
+      } ],
+      "smallest" : "1999-10-20T00:00:00",
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  }, {
+    "id" : 615589678,
+    "name" : "LONG",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "long",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155889513,
+    "cachedContents" : {
+      "non_null" : "197",
+      "largest" : "-74.1360932461895",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-73.9828940194634",
+        "count" : "1"
+      }, {
+        "item" : "-73.8589895292569",
+        "count" : "1"
+      }, {
+        "item" : "-73.9582917708457",
+        "count" : "1"
+      }, {
+        "item" : "-73.9145269569784",
+        "count" : "1"
+      }, {
+        "item" : "-73.9638059743157",
+        "count" : "1"
+      }, {
+        "item" : "-73.9420013238973",
+        "count" : "1"
+      }, {
+        "item" : "-73.9078494603121",
+        "count" : "1"
+      }, {
+        "item" : "-73.8078553374327",
+        "count" : "1"
+      }, {
+        "item" : "-73.9932491112323",
+        "count" : "1"
+      }, {
+        "item" : "-73.9265226819538",
+        "count" : "1"
+      }, {
+        "item" : "-73.9416666618624",
+        "count" : "1"
+      }, {
+        "item" : "-73.8426236548852",
+        "count" : "1"
+      }, {
+        "item" : "-73.9219900148599",
+        "count" : "1"
+      }, {
+        "item" : "-73.9158086167265",
+        "count" : "1"
+      }, {
+        "item" : "-73.9260220677678",
+        "count" : "1"
+      }, {
+        "item" : "-73.9392951968339",
+        "count" : "1"
+      }, {
+        "item" : "-73.9303168112482",
+        "count" : "1"
+      }, {
+        "item" : "-74.0091193623773",
+        "count" : "1"
+      }, {
+        "item" : "-73.8311466394009",
+        "count" : "1"
+      }, {
+        "item" : "-73.9352276452761",
+        "count" : "1"
+      } ],
+      "smallest" : "-73.7148583373712",
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  }, {
+    "id" : 615589679,
+    "name" : "LAT",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "lat",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155889514,
+    "cachedContents" : {
+      "non_null" : "197",
+      "largest" : "40.9070143548912",
+      "null" : "0",
+      "top" : [ {
+        "item" : "40.832144927574",
+        "count" : "1"
+      }, {
+        "item" : "40.7720433706796",
+        "count" : "1"
+      }, {
+        "item" : "40.7731743560258",
+        "count" : "1"
+      }, {
+        "item" : "40.6378643754987",
+        "count" : "1"
+      }, {
+        "item" : "40.8692724786856",
+        "count" : "1"
+      }, {
+        "item" : "40.6573822057842",
+        "count" : "1"
+      }, {
+        "item" : "40.7490327545237",
+        "count" : "1"
+      }, {
+        "item" : "40.7364281775407",
+        "count" : "1"
+      }, {
+        "item" : "40.7338431098699",
+        "count" : "1"
+      }, {
+        "item" : "40.6643777307876",
+        "count" : "1"
+      }, {
+        "item" : "40.7450289602289",
+        "count" : "1"
+      }, {
+        "item" : "40.8787415183284",
+        "count" : "1"
+      }, {
+        "item" : "40.8062961012845",
+        "count" : "1"
+      }, {
+        "item" : "40.8563051970462",
+        "count" : "1"
+      }, {
+        "item" : "40.8899332742741",
+        "count" : "1"
+      }, {
+        "item" : "40.6723638377794",
+        "count" : "1"
+      }, {
+        "item" : "40.8361087275333",
+        "count" : "1"
+      }, {
+        "item" : "40.8374033089756",
+        "count" : "1"
+      }, {
+        "item" : "40.840405334964",
+        "count" : "1"
+      }, {
+        "item" : "40.806923078748",
+        "count" : "1"
+      } ],
+      "smallest" : "40.587485703035",
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  }, {
+    "id" : 615589680,
+    "name" : "X",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "x",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155889515,
+    "cachedContents" : {
+      "non_null" : "197",
+      "largest" : "998969.170024723",
+      "null" : "0",
+      "top" : [ {
+        "item" : "994302.135395557",
+        "count" : "1"
+      }, {
+        "item" : "1011205.49463339",
+        "count" : "1"
+      }, {
+        "item" : "1038106.92311388",
+        "count" : "1"
+      }, {
+        "item" : "1040267.67305747",
+        "count" : "1"
+      }, {
+        "item" : "1001778.29137497",
+        "count" : "1"
+      }, {
+        "item" : "1010694.99991947",
+        "count" : "1"
+      }, {
+        "item" : "1024288.14432105",
+        "count" : "1"
+      }, {
+        "item" : "987659.045007214",
+        "count" : "1"
+      }, {
+        "item" : "1011562.32889347",
+        "count" : "1"
+      }, {
+        "item" : "1005710.5308858",
+        "count" : "1"
+      }, {
+        "item" : "1000554.72820531",
+        "count" : "1"
+      }, {
+        "item" : "1022927.47414213",
+        "count" : "1"
+      }, {
+        "item" : "993254.099433884",
+        "count" : "1"
+      }, {
+        "item" : "1062838.25160389",
+        "count" : "1"
+      }, {
+        "item" : "1023892.74648981",
+        "count" : "1"
+      }, {
+        "item" : "997895.543563053",
+        "count" : "1"
+      }, {
+        "item" : "1005550.54925039",
+        "count" : "1"
+      }, {
+        "item" : "985341.123133883",
+        "count" : "1"
+      }, {
+        "item" : "1023857.43258405",
+        "count" : "1"
+      }, {
+        "item" : "1001155.24832971",
+        "count" : "1"
+      } ],
+      "smallest" : "1000301.08468372",
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  }, {
+    "id" : 615589681,
+    "name" : "Y",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "y",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155889516,
+    "cachedContents" : {
+      "non_null" : "197",
+      "largest" : "269742.203347221",
+      "null" : "0",
+      "top" : [ {
+        "item" : "215334.085457638",
+        "count" : "1"
+      }, {
+        "item" : "194512.272770643",
+        "count" : "1"
+      }, {
+        "item" : "245311.064873651",
+        "count" : "1"
+      }, {
+        "item" : "169166.987831399",
+        "count" : "1"
+      }, {
+        "item" : "201851.998248637",
+        "count" : "1"
+      }, {
+        "item" : "196928.015314475",
+        "count" : "1"
+      }, {
+        "item" : "223143.520626143",
+        "count" : "1"
+      }, {
+        "item" : "246587.262124389",
+        "count" : "1"
+      }, {
+        "item" : "223693.302663058",
+        "count" : "1"
+      }, {
+        "item" : "262485.361561731",
+        "count" : "1"
+      }, {
+        "item" : "212298.076109722",
+        "count" : "1"
+      }, {
+        "item" : "155734.212203562",
+        "count" : "1"
+      }, {
+        "item" : "243548.85022223",
+        "count" : "1"
+      }, {
+        "item" : "239817.779928476",
+        "count" : "1"
+      }, {
+        "item" : "153379.48495765",
+        "count" : "1"
+      }, {
+        "item" : "181340.681987897",
+        "count" : "1"
+      }, {
+        "item" : "241339.420914054",
+        "count" : "1"
+      }, {
+        "item" : "186434.865040973",
+        "count" : "1"
+      }, {
+        "item" : "223572.246474728",
+        "count" : "1"
+      }, {
+        "item" : "190645.16173847",
+        "count" : "1"
+      } ],
+      "smallest" : "153379.48495765",
+      "count" : "197",
+      "cardinality" : "197"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Data-Dictionary-VZV_Enhanced_Crossings_.xlsx",
+      "assetId" : "f46ec686-f8d5-49a7-8c5c-d99700c8b513",
+      "name" : "Data-Dictionary-VZV_Enhanced_Crossings_.xlsx"
+    }, {
+      "filename" : "dot_VZV_Enhanced_Crossings.zip",
+      "assetId" : "5cf01994-373b-446e-9efa-795ae3344ccf",
+      "name" : "dot_VZV_Enhanced_Crossings.zip"
+    } ],
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "Vision Zero View Data"
+      },
+      "Update" : {
+        "Automation" : "Yes",
+        "Date Made Public" : "05/31/2018",
+        "Update Frequency" : "Historical data"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Transportation (DOT)"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "crossing", "crosswalk", "vision zero", "vz", "vzv", "vision zero view", "2018od4a-video" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

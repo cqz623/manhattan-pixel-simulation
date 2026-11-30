@@ -13,6 +13,7 @@ export function buildPages(destination = join(repository, 'dist')) {
     recursive: true,
     filter(source) {
       if (lstatSync(source).isSymbolicLink()) throw new Error(`Pages assets must not contain symbolic links: ${source}`);
+      if (['source','crossing-source'].some(name => source === join(repository, 'data', 'real-city', name))) return false;
       const name = basename(source);
       return !name.startsWith('.') || name === '.nojekyll';
     },

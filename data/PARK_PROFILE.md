@@ -33,3 +33,11 @@ npm test
 ```
 
 The historical full-island raster and GIS build scripts remain inactive compatibility material. This secondary data feature does not load them. Real data informs one generation parameter; all terrain costs, agent rules and environmental changes remain explicit simulation assumptions.
+
+## Phase 4 source review — November 28, 2026
+
+The existing feature satisfies the recorded course requirement for at least one real-world-data secondary function. It already changes an actual optional generator parameter and retains provenance. A new unrelated dataset is not needed for this phase.
+
+Official [dataset metadata](https://data.cityofnewyork.us/api/views/enfh-gkve.json) and the documented filtered category-count endpoint were rechecked. They still return **396 property records / 66 Neighborhood Park records**. Current source rows-update metadata is **2026-11-25T14:08:56Z**; this is separate from the retained **November18 observation snapshot**, which remains hash-identical. [Source review evidence](PARK_PROFILE_VALIDATION.json) contains request URLs, review timestamp, metadata dates, geographic selection, all live counts, units and limitations.
+
+The geographic extent is the explicitly selected **Manhattan borough-wide park-property study area**, excluding retired properties. No claim is made that these counts describe a particular neighborhood, land area or pedestrian distribution. The abstract raster remains rectangular and does not use geographic shapes. Original units are records; the 16.7% block probability is an illustrative transformation of a real category ratio. Package demand, crowd/movement costs, delivery service, robot speeds, physical cell scale and money are **not calibrated** by this dataset. Real traffic, delivery logs, sidewalk accessibility, physical scale and measured service/economic inputs remain necessary for real-world inference.

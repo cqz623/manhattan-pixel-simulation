@@ -1,5 +1,6 @@
-import { findPath, findFrontier } from './pathfinding.js';
-import { positionOf, neighbors, walkable, traversalCost, PROFILES } from './nav.js';
+import { observedYield } from '../real-city/navigation.js';
+import { planPath as findPath, planFrontier as findFrontier } from '../real-city/hybrid.js';
+import { positionOf, neighbors, walkable, traversalCost, PROFILES, knownConnection, observedOccupancy } from './nav.js';
 import { searchRoute, recordPlan, sameRoute } from './planning-metrics.js';
 
 const navigationKey = (agent, desiredId) => `${agent.trip?.number || 0}:${agent.stage}:${agent.job?.id || ''}:${desiredId || 'explore'}`;
@@ -111,16 +112,16 @@ export function think(agent, observation, { time, dt, useLandmarks }) {
   if (rememberedPlan.some(index => updates.terrainChanged.has(index) && !walkable(memory.cells[index]))) agent.obstacleEncounters++;
   agent.invalidatedPath = [];
   agent.visible = observation.visible; agent.seenOccupants = observation.occupants;
-  const occupied = new Set(observation.occupants.map(other => other.position.y * memory.width + other.position.x));
+  const occupied = observedOccupancy(agent, observation.occupants.map(other => other.position.y * memory.width + other.position.x));
   if (finished) {
     agent.status = `Workload complete · ${agent.deliveries}/${agent.taskLimit} deliveries`;
     const nearby = observation.occupants.some(other => Math.abs(other.position.x - agent.position.x) + Math.abs(other.position.y - agent.position.y) <= 2);
     if (!memory.cells[here]?.semantic && !nearby) return null;
-    const options = neighbors(here, memory.width, memory.height).filter(index => walkable(memory.cells[index]) && !occupied.has(index));
+    const options = neighbors(here, memory.width, memory.height).filter(index => walkable(memory.cells[index]) && knownConnection(memory,here,index) && !occupied.has(index));
     const clearance = index => observation.occupants.reduce((distance, other) => Math.min(distance, Math.abs(index % memory.width - other.position.x) + Math.abs(Math.floor(index / memory.width) - other.position.y)), 100);
     options.sort((a, b) => Number(!!memory.cells[a]?.semantic) - Number(!!memory.cells[b]?.semantic) || clearance(b) - clearance(a) || a - b);
     if (!options.length) return null;
-    agent.path = [options[0]]; agent.credit = Math.min(1.5, agent.credit + dt * PROFILES[agent.type].speed / traversalCost(memory.cells[options[0]], agent.type));
+    agent.path = [options[0]]; agent.credit = Math.min(1.5, agent.credit + dt * (agent.speedCellsPerSecond ?? PROFILES[agent.type].speed) / traversalCost(memory.cells[options[0]], agent.type));
     agent.status += ' · yielding access'; return agent.credit >= 1 ? options[0] : null;
   }
   if (!agent.trip || time < agent.pauseUntil) return null;
@@ -134,14 +135,15 @@ export function think(agent, observation, { time, dt, useLandmarks }) {
   if (agent.type === 'courier' && agent.batteryEnabled && agent.battery <= 0) { agent.status = 'Battery empty · reset or place a charger here'; return null; }
   const desiredId = desired?.id || null;
   const goalKey = navigationKey(agent, desiredId), previousRoute = [...agent.path];
-  const invalid = agent.path.some(index => !walkable(memory.cells[index]));
+  const invalid = agent.path.some((index,n) => !walkable(memory.cells[index]) || !knownConnection(memory,n ? agent.path[n-1] : here,index));
   const goalChanged = agent.navigationKey !== null && goalKey !== agent.navigationKey;
   const routeCostChanged = agent.path.some(index => updates.terrainChanged.has(index));
   const reason = invalid ? 'obstacle' : goalChanged ? 'goal' : routeCostChanged ? 'information' : null;
   if (invalid || goalChanged || routeCostChanged) agent.path = [];
   // New observed space can reveal a cheaper route to an ongoing known target.
   // The comparison is entirely between routes in memory, never hidden geometry.
-  if (agent.path.length && agent.goal && (updates.newTraversable.size || updates.terrainChanged.size)) {
+  if (agent.path.length && agent.goal && (updates.newTraversable.size || updates.terrainChanged.size) && (!memory.hybridNavigation || time >= (agent.nextHybridOptimization||0))) {
+    if(memory.hybridNavigation)agent.nextHybridOptimization=time+10;
     const candidate = searchRoute(agent, () => findPath(memory, here, agent.goal.index, { type: agent.type, blocked: occupied }));
     const currentCost = agent.path.reduce((sum, index) => sum + traversalCost(memory.cells[index], agent.type), 0);
     if (candidate && !sameRoute(agent.path, candidate.route.slice(1)) && candidate.cost + 1e-8 < currentCost) {
@@ -183,6 +185,7 @@ export function think(agent, observation, { time, dt, useLandmarks }) {
       agent.wait += dt;
       // Closed regions stay explicit; no teleportation or knowledge injected to escape them.
       if (agent.wait > 8) agent.status = 'Isolated or exhausted search · edit environment to continue';
+      if(agent.type==='explorer'&&memory.metricNavigationVersion===2)return observedYield(agent,time);
       return null;
     }
   }
@@ -191,7 +194,7 @@ export function think(agent, observation, { time, dt, useLandmarks }) {
     agent.wait += dt; agent.status = 'Yielding to visible occupant';
     const threshold = .8 + (Number(agent.id.split('-')[1]) % 3) * .2;
     if (agent.wait >= threshold) {
-      const alternatives = neighbors(here, memory.width, memory.height).filter(index => walkable(memory.cells[index]) && !occupied.has(index));
+      const alternatives = neighbors(here, memory.width, memory.height).filter(index => walkable(memory.cells[index]) && knownConnection(memory,here,index) && !occupied.has(index));
       const previous = agent.trail.at(-2)?.index;
       alternatives.sort((a, b) => Number(a === previous) - Number(b === previous) || a - b);
       const previousRoute = [...agent.path];
@@ -203,7 +206,7 @@ export function think(agent, observation, { time, dt, useLandmarks }) {
   }
   const target = positionOf(next, memory.width);
   agent.heading = Math.atan2(target.y - agent.position.y, target.x - agent.position.x);
-  agent.credit = Math.min(1.5, agent.credit + dt * PROFILES[agent.type].speed / traversalCost(memory.cells[next], agent.type));
+  agent.credit = Math.min(1.5, agent.credit + dt * (agent.speedCellsPerSecond ?? PROFILES[agent.type].speed) / traversalCost(memory.cells[next], agent.type));
   return agent.credit >= 1 ? next : null;
 }
 

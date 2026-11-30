@@ -42,7 +42,7 @@ export function perceive(world, agent, occupants = [], vision = VISION) {
     visible.add(index);
   }
   const detected = occupants.filter(other => other.id !== agent.id && visible.has(cellIndex(other.position.x, other.position.y, world.width, world.height)))
-    .map(other => ({ id: other.id, type: other.type, position: { ...other.position } }));
+    .map(other => ({ id: other.id, type: other.type, position: { ...other.position },...(other.coordination?{intent:{index:other.coordination.intent,until:other.coordination.intentUntil}}:{}) }));
   // Congestion estimates include detected occupants only, never people hidden by walls.
   return { cells: [...visible].map(index => ({ index, ...world.cell(index, detected) })), visible, occupants: detected };
 }

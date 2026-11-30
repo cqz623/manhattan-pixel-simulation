@@ -22,6 +22,11 @@ test('Pages artifact preserves the existing app and linked documentation without
     for (const name of ['node_modules', '.git', '.github', 'tests', 'scripts', 'package.json', 'package-lock.json']) assert.equal(existsSync(join(directory, name)), false);
     const graph = collectPagesAssets(directory);
     assert.ok(graph.has('src/agents/simulation.js')); assert.ok(graph.has('data/nyc-park-profile.js'));
+    assert.ok(graph.has('src/workspace.js')); assert.ok(graph.has('src/demonstrations.js')); assert.ok(graph.has('docs/PRESENTATION_DEMOS.json')); assert.ok(graph.has('docs/CLOSURE_INVESTIGATION.json'));
+    assert.ok(graph.has('src/optimization/sensitivity.js')); assert.ok(graph.has('src/optimization/spatial-design.js')); assert.ok(graph.has('docs/SPATIAL_STUDIES.json')); assert.ok(graph.has('data/PARK_PROFILE_VALIDATION.json'));
+    assert.ok(graph.has('src/optimization/worker.js')); assert.ok(graph.has('docs/FLEET_STANDARD_RESULTS.json'));
+    for (const file of ['src/real-city/ui.js','src/real-city/view3d.js','src/vendor/three/three.module.js','data/real-city/environment.json','data/real-city/geometry.json','data/real-city/manifest.json']) assert.ok(graph.has(file), file);
+    assert.equal(existsSync(join(directory,'data/real-city/source')),false);assert.equal(existsSync(join(directory,'data/real-city/crossing-source')),false);assert.ok(graph.has('data/real-city/crossing-evidence.json'));assert.ok(graph.has('src/real-city/camera.js'));
     assert.ok(graph.has('README.md')); assert.ok(graph.has('data/PARK_PROFILE.md'));
     assert.ok(!graph.has('src/manhattan.js'), 'inactive island importer must remain outside the runtime graph');
   } finally { rmSync(directory, { recursive: true, force: true }); }

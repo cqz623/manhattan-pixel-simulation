@@ -1,0 +1,89 @@
+{
+  "format": "pixel-city-real-data-review",
+  "verifiedAt": "2026-11-28T05:36:20.286Z",
+  "dataset": "Parks Properties",
+  "provider": "Department of Parks and Recreation (DPR)",
+  "datasetURL": "https://data.cityofnewyork.us/Recreation/Parks-Properties/enfh-gkve",
+  "metadataURL": "https://data.cityofnewyork.us/api/views/enfh-gkve.json",
+  "countsURL": "https://data.cityofnewyork.us/resource/enfh-gkve.json?%24select=typecategory%2Ccount%28*%29+as+property_records&%24where=borough%3D%27M%27+AND+%28retired%3Dfalse+OR+retired+is+null%29&%24group=typecategory&%24order=typecategory&%24limit=1000",
+  "sourceMetadataCreatedAt": "2020-03-09T19:54:08.000Z",
+  "sourceRowsUpdatedAt": "2026-11-25T14:08:56.000Z",
+  "retainedSnapshotObservationDate": "2026-11-18",
+  "retainedSourceSha256": "773c8171d01c09e3ca6800d16b039155a51c48f47715bc155eacfac192ee4dae",
+  "extent": "Selected Manhattan borough (borough='M') park-property records, excluding retired properties; borough-wide study area, not a georeferenced neighborhood reconstruction.",
+  "originalUnits": "Property-record counts by category, not area or footfall.",
+  "liveCounts": [
+    {
+      "typecategory": "Buildings/Institutions",
+      "propertyRecords": 6
+    },
+    {
+      "typecategory": "Community Park",
+      "propertyRecords": 25
+    },
+    {
+      "typecategory": "Flagship Park",
+      "propertyRecords": 2
+    },
+    {
+      "typecategory": "Garden",
+      "propertyRecords": 105
+    },
+    {
+      "typecategory": "Historic House Park",
+      "propertyRecords": 3
+    },
+    {
+      "typecategory": "Jointly Operated Playground",
+      "propertyRecords": 34
+    },
+    {
+      "typecategory": "Mall",
+      "propertyRecords": 11
+    },
+    {
+      "typecategory": "Managed Sites",
+      "propertyRecords": 1
+    },
+    {
+      "typecategory": "Nature Area",
+      "propertyRecords": 2
+    },
+    {
+      "typecategory": "Neighborhood Park",
+      "propertyRecords": 66
+    },
+    {
+      "typecategory": "Parkway",
+      "propertyRecords": 3
+    },
+    {
+      "typecategory": "Playground",
+      "propertyRecords": 44
+    },
+    {
+      "typecategory": "Recreational Field/Courts",
+      "propertyRecords": 11
+    },
+    {
+      "typecategory": "Strip",
+      "propertyRecords": 2
+    },
+    {
+      "typecategory": "Triangle/Plaza",
+      "propertyRecords": 73
+    },
+    {
+      "typecategory": "Undeveloped",
+      "propertyRecords": 2
+    },
+    {
+      "typecategory": "Waterfront Facility",
+      "propertyRecords": 6
+    }
+  ],
+  "total": 396,
+  "neighborhoodParks": 66,
+  "transformation": "Neighborhood Park record count / all selected Manhattan park-property records becomes the optional random park-block probability. This mapping is a simulation assumption, not measured park area or actual spatial distribution.",
+  "limitations": "Source snapshot is preserved. Delivery demand, costs, travel/service time, terrain effects and physical cell scale remain synthetic or illustrative; this data does not calibrate robot performance."
+}

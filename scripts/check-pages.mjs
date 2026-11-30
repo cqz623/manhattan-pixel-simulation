@@ -35,7 +35,8 @@ export function collectPagesAssets(directory, prefix = '/manhattan-pixel-simulat
     if (extension === '.md') for (const match of text.matchAll(/\]\(([^\s)]+)(?:\s+['"].*?['"])?\)/g)) references.push(match[1]);
     if (extension === '.js') {
       const imports = [...text.matchAll(/^\s*(?:import|export)\s+(?:[^'";]*?\sfrom\s*)?['"]([^'"]+)['"]/gm), ...text.matchAll(/\bimport\(\s*['"]([^'"]+)['"]\s*\)/g)];
-      for (const match of imports) {
+      const moduleURLs = [...text.matchAll(/new\s+URL\(\s*['"]([^'"]+)['"]\s*,\s*import\.meta\.url\s*\)/g)];
+      for (const match of [...imports, ...moduleURLs]) {
         assert.ok(match[1].startsWith('./') || match[1].startsWith('../'), `Browser imports must be relative: ${relative}: ${match[1]}`);
         references.push(match[1]);
       }

@@ -2,6 +2,7 @@ import { LAYERS, OBJECTS, indexAt } from './environment.js';
 import { fitCamera, zoomCamera, cellAtPoint, fitAreaCamera } from './camera.js';
 import { RasterCache } from './raster-cache.js';
 import { drawSpatialComparison } from './comparison-renderer.js';
+import { drawDeliveryOverlay } from './delivery/renderer.js';
 
 export const KNOWLEDGE_MODES = Object.freeze([
   { id: 'none', name: 'No Layer', available: true },
@@ -153,6 +154,9 @@ export class MapRenderer {
       for (let y = minY; y <= maxY; y++) { const py = snap(oy + y * cell); ctx.moveTo(snap(ox + minX * cell), py); ctx.lineTo(snap(ox + maxX * cell), py); }
       ctx.stroke();
     }
+    const recordedMission = historical ? (this.comparisonView.mode === 'a' ? this.comparisonView.data?.resultA?.mission : this.comparisonView.data?.resultB?.mission) : null;
+    const definition = historical ? recordedMission : sim?.delivery?.definition || (this.deliveryView?.width === columns && this.deliveryView?.height === rows ? this.deliveryView.definition : null);
+    drawDeliveryOverlay(ctx, this.camera, { definition, runtime: historical ? recordedMission : sim?.delivery, simulation: sim, options: this.deliveryView?.options || { demand: true, status: true, actual: true }, historical }, columns, individual);
     if (individual) {
       const drawRoute = (indices, color, dashed) => {
         if (indices.length < 2) return;
@@ -211,6 +215,7 @@ export class MapRenderer {
       const radius = Math.floor(size / 2);
       ctx.strokeRect(snap(ox + (coordinates[0] - radius) * cell) + width / 2, snap(oy + (coordinates[1] - radius) * cell) + width / 2, cell * size - width, cell * size - width);
     };
+    this.afterDraw?.();
     highlight(this.selected, '#91d5ff', 2);
     highlight(this.hover, '#ffffff', 1, ['paint', 'erase'].includes(this.tool) ? this.brushSize : 1);
   }

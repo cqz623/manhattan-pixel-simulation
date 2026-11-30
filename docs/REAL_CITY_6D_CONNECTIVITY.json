@@ -1,0 +1,4573 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-30T05:29:22.267335+00:00",
+  "geometrySha256": "94ba2c9a815da5587112a446f601dcf9d1248eeb3d0bf8b6ae8197f6f7655b11",
+  "radiusMeters": 0.65,
+  "stages": {
+    "clipped-source-sidewalks": {
+      "count": 12,
+      "areaM2": 10317.462100448232,
+      "tinyUnder1M2": 0,
+      "components": [
+        {
+          "id": 0,
+          "areaM2": 2933.166451828545,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-825952",
+            "entrance-buildings-342940",
+            "entrance-buildings-1108321",
+            "entrance-buildings-233764",
+            "entrance-buildings-840354",
+            "entrance-buildings-232774",
+            "entrance-buildings-473163",
+            "entrance-buildings-701955",
+            "entrance-buildings-69819",
+            "entrance-buildings-226622",
+            "entrance-buildings-512946",
+            "entrance-buildings-119426",
+            "entrance-buildings-394627",
+            "entrance-buildings-690193",
+            "entrance-buildings-97062"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 1,
+          "areaM2": 2532.4379972465576,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-329788",
+            "entrance-buildings-405869",
+            "entrance-buildings-247203",
+            "entrance-buildings-253867",
+            "entrance-buildings-722559",
+            "entrance-buildings-251988",
+            "entrance-buildings-290614",
+            "entrance-buildings-48550",
+            "entrance-buildings-573273",
+            "entrance-buildings-756948",
+            "entrance-buildings-126262",
+            "entrance-buildings-317463",
+            "entrance-buildings-272267",
+            "entrance-buildings-543850",
+            "entrance-buildings-510999",
+            "entrance-buildings-1059056",
+            "entrance-buildings-160982"
+          ],
+          "depotAccessible": true
+        },
+        {
+          "id": 2,
+          "areaM2": 2424.237303053038,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-420367",
+            "entrance-buildings-427691",
+            "entrance-buildings-201908",
+            "entrance-buildings-662354",
+            "entrance-buildings-277307",
+            "entrance-buildings-98967",
+            "entrance-buildings-696681",
+            "entrance-buildings-498377",
+            "entrance-buildings-713745",
+            "entrance-buildings-722947",
+            "entrance-buildings-256941",
+            "entrance-buildings-307919",
+            "entrance-buildings-414190",
+            "entrance-buildings-135305",
+            "entrance-buildings-669234",
+            "entrance-buildings-524279",
+            "entrance-buildings-237234",
+            "entrance-buildings-869292",
+            "entrance-buildings-664546",
+            "entrance-buildings-328116",
+            "entrance-buildings-23781",
+            "entrance-buildings-61915",
+            "entrance-buildings-807205",
+            "entrance-buildings-8054",
+            "entrance-buildings-119361",
+            "entrance-buildings-840397",
+            "entrance-buildings-746191",
+            "entrance-buildings-273680",
+            "entrance-buildings-475622",
+            "entrance-buildings-477154",
+            "entrance-buildings-580343",
+            "entrance-buildings-884"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 3,
+          "areaM2": 2324.5318216244195,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-996040",
+            "entrance-buildings-498580",
+            "entrance-buildings-650627",
+            "entrance-buildings-699432",
+            "entrance-buildings-2725",
+            "entrance-buildings-694829",
+            "entrance-buildings-65971",
+            "entrance-buildings-135952",
+            "entrance-buildings-824665",
+            "entrance-buildings-278222",
+            "entrance-buildings-137763",
+            "entrance-buildings-33183",
+            "entrance-buildings-517689",
+            "entrance-buildings-788063",
+            "entrance-buildings-308336",
+            "entrance-buildings-318289",
+            "entrance-buildings-389621",
+            "entrance-buildings-435161",
+            "entrance-buildings-237366",
+            "entrance-buildings-697571",
+            "entrance-buildings-572238",
+            "entrance-buildings-469886",
+            "entrance-buildings-295755",
+            "entrance-buildings-90147",
+            "entrance-buildings-301350",
+            "entrance-buildings-683185",
+            "entrance-buildings-134248"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 4,
+          "areaM2": 20.85877556883886,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 5,
+          "areaM2": 15.134678412975079,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 6,
+          "areaM2": 14.136705074268173,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 7,
+          "areaM2": 13.315965953354173,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 8,
+          "areaM2": 11.090562025554751,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 9,
+          "areaM2": 10.499517205411497,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 10,
+          "areaM2": 9.381619587507862,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 11,
+          "areaM2": 8.670702867762833,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        }
+      ]
+    },
+    "minus-buildings": {
+      "count": 12,
+      "areaM2": 10088.335710960679,
+      "tinyUnder1M2": 0,
+      "components": [
+        {
+          "id": 0,
+          "areaM2": 2897.3412863731683,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-825952",
+            "entrance-buildings-342940",
+            "entrance-buildings-1108321",
+            "entrance-buildings-233764",
+            "entrance-buildings-840354",
+            "entrance-buildings-232774",
+            "entrance-buildings-473163",
+            "entrance-buildings-701955",
+            "entrance-buildings-69819",
+            "entrance-buildings-226622",
+            "entrance-buildings-512946",
+            "entrance-buildings-119426",
+            "entrance-buildings-394627",
+            "entrance-buildings-690193",
+            "entrance-buildings-97062"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 1,
+          "areaM2": 2471.349333776112,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-329788",
+            "entrance-buildings-405869",
+            "entrance-buildings-247203",
+            "entrance-buildings-253867",
+            "entrance-buildings-722559",
+            "entrance-buildings-251988",
+            "entrance-buildings-290614",
+            "entrance-buildings-48550",
+            "entrance-buildings-573273",
+            "entrance-buildings-756948",
+            "entrance-buildings-126262",
+            "entrance-buildings-317463",
+            "entrance-buildings-272267",
+            "entrance-buildings-543850",
+            "entrance-buildings-510999",
+            "entrance-buildings-1059056",
+            "entrance-buildings-160982"
+          ],
+          "depotAccessible": true
+        },
+        {
+          "id": 2,
+          "areaM2": 2319.318565569938,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-420367",
+            "entrance-buildings-427691",
+            "entrance-buildings-201908",
+            "entrance-buildings-662354",
+            "entrance-buildings-277307",
+            "entrance-buildings-98967",
+            "entrance-buildings-696681",
+            "entrance-buildings-498377",
+            "entrance-buildings-713745",
+            "entrance-buildings-722947",
+            "entrance-buildings-256941",
+            "entrance-buildings-307919",
+            "entrance-buildings-414190",
+            "entrance-buildings-135305",
+            "entrance-buildings-669234",
+            "entrance-buildings-524279",
+            "entrance-buildings-237234",
+            "entrance-buildings-869292",
+            "entrance-buildings-664546",
+            "entrance-buildings-328116",
+            "entrance-buildings-23781",
+            "entrance-buildings-61915",
+            "entrance-buildings-807205",
+            "entrance-buildings-8054",
+            "entrance-buildings-119361",
+            "entrance-buildings-840397",
+            "entrance-buildings-746191",
+            "entrance-buildings-273680",
+            "entrance-buildings-475622",
+            "entrance-buildings-477154",
+            "entrance-buildings-580343",
+            "entrance-buildings-884"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 3,
+          "areaM2": 2297.2379985457883,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-996040",
+            "entrance-buildings-498580",
+            "entrance-buildings-650627",
+            "entrance-buildings-699432",
+            "entrance-buildings-2725",
+            "entrance-buildings-694829",
+            "entrance-buildings-65971",
+            "entrance-buildings-135952",
+            "entrance-buildings-824665",
+            "entrance-buildings-278222",
+            "entrance-buildings-137763",
+            "entrance-buildings-33183",
+            "entrance-buildings-517689",
+            "entrance-buildings-788063",
+            "entrance-buildings-308336",
+            "entrance-buildings-318289",
+            "entrance-buildings-389621",
+            "entrance-buildings-435161",
+            "entrance-buildings-237366",
+            "entrance-buildings-697571",
+            "entrance-buildings-572238",
+            "entrance-buildings-469886",
+            "entrance-buildings-295755",
+            "entrance-buildings-90147",
+            "entrance-buildings-301350",
+            "entrance-buildings-683185",
+            "entrance-buildings-134248"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 4,
+          "areaM2": 20.85877556883886,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 5,
+          "areaM2": 15.134678412975077,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 6,
+          "areaM2": 14.136705074268173,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 7,
+          "areaM2": 13.315965953354175,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 8,
+          "areaM2": 11.09056202555476,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 9,
+          "areaM2": 10.4995172054115,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 10,
+          "areaM2": 9.38161958750786,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 11,
+          "areaM2": 8.670702867762833,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        }
+      ]
+    },
+    "minus-buildings-and-tree-disks": {
+      "count": 12,
+      "areaM2": 10081.541951617784,
+      "tinyUnder1M2": 0,
+      "components": [
+        {
+          "id": 0,
+          "areaM2": 2895.423780835894,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-825952",
+            "entrance-buildings-342940",
+            "entrance-buildings-1108321",
+            "entrance-buildings-233764",
+            "entrance-buildings-840354",
+            "entrance-buildings-232774",
+            "entrance-buildings-473163",
+            "entrance-buildings-701955",
+            "entrance-buildings-69819",
+            "entrance-buildings-226622",
+            "entrance-buildings-512946",
+            "entrance-buildings-119426",
+            "entrance-buildings-394627",
+            "entrance-buildings-690193",
+            "entrance-buildings-97062"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 1,
+          "areaM2": 2469.3806349430406,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-329788",
+            "entrance-buildings-405869",
+            "entrance-buildings-247203",
+            "entrance-buildings-253867",
+            "entrance-buildings-722559",
+            "entrance-buildings-251988",
+            "entrance-buildings-290614",
+            "entrance-buildings-48550",
+            "entrance-buildings-573273",
+            "entrance-buildings-756948",
+            "entrance-buildings-126262",
+            "entrance-buildings-317463",
+            "entrance-buildings-272267",
+            "entrance-buildings-543850",
+            "entrance-buildings-510999",
+            "entrance-buildings-1059056",
+            "entrance-buildings-160982"
+          ],
+          "depotAccessible": true
+        },
+        {
+          "id": 2,
+          "areaM2": 2318.211148632354,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-420367",
+            "entrance-buildings-427691",
+            "entrance-buildings-201908",
+            "entrance-buildings-662354",
+            "entrance-buildings-277307",
+            "entrance-buildings-98967",
+            "entrance-buildings-696681",
+            "entrance-buildings-498377",
+            "entrance-buildings-713745",
+            "entrance-buildings-722947",
+            "entrance-buildings-256941",
+            "entrance-buildings-307919",
+            "entrance-buildings-414190",
+            "entrance-buildings-135305",
+            "entrance-buildings-669234",
+            "entrance-buildings-524279",
+            "entrance-buildings-237234",
+            "entrance-buildings-869292",
+            "entrance-buildings-664546",
+            "entrance-buildings-328116",
+            "entrance-buildings-23781",
+            "entrance-buildings-61915",
+            "entrance-buildings-807205",
+            "entrance-buildings-8054",
+            "entrance-buildings-119361",
+            "entrance-buildings-840397",
+            "entrance-buildings-746191",
+            "entrance-buildings-273680",
+            "entrance-buildings-475622",
+            "entrance-buildings-477154",
+            "entrance-buildings-580343",
+            "entrance-buildings-884"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 3,
+          "areaM2": 2295.4378605108227,
+          "touchesStudyBoundary": false,
+          "entrances": [
+            "entrance-buildings-996040",
+            "entrance-buildings-498580",
+            "entrance-buildings-650627",
+            "entrance-buildings-699432",
+            "entrance-buildings-2725",
+            "entrance-buildings-694829",
+            "entrance-buildings-65971",
+            "entrance-buildings-135952",
+            "entrance-buildings-824665",
+            "entrance-buildings-278222",
+            "entrance-buildings-137763",
+            "entrance-buildings-33183",
+            "entrance-buildings-517689",
+            "entrance-buildings-788063",
+            "entrance-buildings-308336",
+            "entrance-buildings-318289",
+            "entrance-buildings-389621",
+            "entrance-buildings-435161",
+            "entrance-buildings-237366",
+            "entrance-buildings-697571",
+            "entrance-buildings-572238",
+            "entrance-buildings-469886",
+            "entrance-buildings-295755",
+            "entrance-buildings-90147",
+            "entrance-buildings-301350",
+            "entrance-buildings-683185",
+            "entrance-buildings-134248"
+          ],
+          "depotAccessible": false
+        },
+        {
+          "id": 4,
+          "areaM2": 20.85877556883886,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 5,
+          "areaM2": 15.134678412975077,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 6,
+          "areaM2": 14.136705074268173,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 7,
+          "areaM2": 13.315965953354175,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 8,
+          "areaM2": 11.09056202555476,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 9,
+          "areaM2": 10.4995172054115,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 10,
+          "areaM2": 9.38161958750786,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        },
+        {
+          "id": 11,
+          "areaM2": 8.670702867762833,
+          "touchesStudyBoundary": true,
+          "entrances": [],
+          "depotAccessible": false
+        }
+      ]
+    }
+  },
+  "networks": {
+    "baseline": {
+      "unbufferedVector": {
+        "count": 12,
+        "areaM2": 10081.541951617784,
+        "tinyUnder1M2": 0,
+        "components": [
+          {
+            "id": 0,
+            "areaM2": 2895.423780835894,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-825952",
+              "entrance-buildings-342940",
+              "entrance-buildings-1108321",
+              "entrance-buildings-233764",
+              "entrance-buildings-840354",
+              "entrance-buildings-232774",
+              "entrance-buildings-473163",
+              "entrance-buildings-701955",
+              "entrance-buildings-69819",
+              "entrance-buildings-226622",
+              "entrance-buildings-512946",
+              "entrance-buildings-119426",
+              "entrance-buildings-394627",
+              "entrance-buildings-690193",
+              "entrance-buildings-97062"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 1,
+            "areaM2": 2469.3806349430406,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-329788",
+              "entrance-buildings-405869",
+              "entrance-buildings-247203",
+              "entrance-buildings-253867",
+              "entrance-buildings-722559",
+              "entrance-buildings-251988",
+              "entrance-buildings-290614",
+              "entrance-buildings-48550",
+              "entrance-buildings-573273",
+              "entrance-buildings-756948",
+              "entrance-buildings-126262",
+              "entrance-buildings-317463",
+              "entrance-buildings-272267",
+              "entrance-buildings-543850",
+              "entrance-buildings-510999",
+              "entrance-buildings-1059056",
+              "entrance-buildings-160982"
+            ],
+            "depotAccessible": true
+          },
+          {
+            "id": 2,
+            "areaM2": 2318.211148632354,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-420367",
+              "entrance-buildings-427691",
+              "entrance-buildings-201908",
+              "entrance-buildings-662354",
+              "entrance-buildings-277307",
+              "entrance-buildings-98967",
+              "entrance-buildings-696681",
+              "entrance-buildings-498377",
+              "entrance-buildings-713745",
+              "entrance-buildings-722947",
+              "entrance-buildings-256941",
+              "entrance-buildings-307919",
+              "entrance-buildings-414190",
+              "entrance-buildings-135305",
+              "entrance-buildings-669234",
+              "entrance-buildings-524279",
+              "entrance-buildings-237234",
+              "entrance-buildings-869292",
+              "entrance-buildings-664546",
+              "entrance-buildings-328116",
+              "entrance-buildings-23781",
+              "entrance-buildings-61915",
+              "entrance-buildings-807205",
+              "entrance-buildings-8054",
+              "entrance-buildings-119361",
+              "entrance-buildings-840397",
+              "entrance-buildings-746191",
+              "entrance-buildings-273680",
+              "entrance-buildings-475622",
+              "entrance-buildings-477154",
+              "entrance-buildings-580343",
+              "entrance-buildings-884"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 3,
+            "areaM2": 2295.4378605108227,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-996040",
+              "entrance-buildings-498580",
+              "entrance-buildings-650627",
+              "entrance-buildings-699432",
+              "entrance-buildings-2725",
+              "entrance-buildings-694829",
+              "entrance-buildings-65971",
+              "entrance-buildings-135952",
+              "entrance-buildings-824665",
+              "entrance-buildings-278222",
+              "entrance-buildings-137763",
+              "entrance-buildings-33183",
+              "entrance-buildings-517689",
+              "entrance-buildings-788063",
+              "entrance-buildings-308336",
+              "entrance-buildings-318289",
+              "entrance-buildings-389621",
+              "entrance-buildings-435161",
+              "entrance-buildings-237366",
+              "entrance-buildings-697571",
+              "entrance-buildings-572238",
+              "entrance-buildings-469886",
+              "entrance-buildings-295755",
+              "entrance-buildings-90147",
+              "entrance-buildings-301350",
+              "entrance-buildings-683185",
+              "entrance-buildings-134248"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 4,
+            "areaM2": 20.85877556883886,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 5,
+            "areaM2": 15.134678412975077,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 6,
+            "areaM2": 14.136705074268173,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 7,
+            "areaM2": 13.315965953354175,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 8,
+            "areaM2": 11.09056202555476,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 9,
+            "areaM2": 10.4995172054115,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 10,
+            "areaM2": 9.38161958750786,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 11,
+            "areaM2": 8.670702867762833,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          }
+        ]
+      },
+      "robotCenterVector": {
+        "count": 12,
+        "areaM2": 6645.192385793641,
+        "tinyUnder1M2": 0,
+        "components": [
+          {
+            "id": 0,
+            "areaM2": 2056.9911724539693,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-825952",
+              "entrance-buildings-342940",
+              "entrance-buildings-1108321",
+              "entrance-buildings-233764",
+              "entrance-buildings-840354",
+              "entrance-buildings-232774",
+              "entrance-buildings-473163",
+              "entrance-buildings-701955",
+              "entrance-buildings-69819",
+              "entrance-buildings-226622",
+              "entrance-buildings-512946",
+              "entrance-buildings-119426",
+              "entrance-buildings-394627",
+              "entrance-buildings-690193",
+              "entrance-buildings-97062"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 1,
+            "areaM2": 1606.2929088972487,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-329788",
+              "entrance-buildings-405869",
+              "entrance-buildings-247203",
+              "entrance-buildings-253867",
+              "entrance-buildings-722559",
+              "entrance-buildings-251988",
+              "entrance-buildings-290614",
+              "entrance-buildings-48550",
+              "entrance-buildings-573273",
+              "entrance-buildings-756948",
+              "entrance-buildings-126262",
+              "entrance-buildings-317463",
+              "entrance-buildings-272267",
+              "entrance-buildings-543850",
+              "entrance-buildings-510999",
+              "entrance-buildings-1059056",
+              "entrance-buildings-160982"
+            ],
+            "depotAccessible": true
+          },
+          {
+            "id": 2,
+            "areaM2": 1481.7106572005557,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-420367",
+              "entrance-buildings-427691",
+              "entrance-buildings-201908",
+              "entrance-buildings-662354",
+              "entrance-buildings-277307",
+              "entrance-buildings-98967",
+              "entrance-buildings-696681",
+              "entrance-buildings-498377",
+              "entrance-buildings-713745",
+              "entrance-buildings-722947",
+              "entrance-buildings-256941",
+              "entrance-buildings-307919",
+              "entrance-buildings-414190",
+              "entrance-buildings-135305",
+              "entrance-buildings-669234",
+              "entrance-buildings-524279",
+              "entrance-buildings-237234",
+              "entrance-buildings-869292",
+              "entrance-buildings-664546",
+              "entrance-buildings-328116",
+              "entrance-buildings-23781",
+              "entrance-buildings-61915",
+              "entrance-buildings-807205",
+              "entrance-buildings-8054",
+              "entrance-buildings-119361",
+              "entrance-buildings-840397",
+              "entrance-buildings-746191",
+              "entrance-buildings-273680",
+              "entrance-buildings-475622",
+              "entrance-buildings-477154",
+              "entrance-buildings-580343",
+              "entrance-buildings-884"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 3,
+            "areaM2": 1458.3168526227728,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-996040",
+              "entrance-buildings-498580",
+              "entrance-buildings-650627",
+              "entrance-buildings-699432",
+              "entrance-buildings-2725",
+              "entrance-buildings-694829",
+              "entrance-buildings-65971",
+              "entrance-buildings-135952",
+              "entrance-buildings-824665",
+              "entrance-buildings-278222",
+              "entrance-buildings-137763",
+              "entrance-buildings-33183",
+              "entrance-buildings-517689",
+              "entrance-buildings-788063",
+              "entrance-buildings-308336",
+              "entrance-buildings-318289",
+              "entrance-buildings-389621",
+              "entrance-buildings-435161",
+              "entrance-buildings-237366",
+              "entrance-buildings-697571",
+              "entrance-buildings-572238",
+              "entrance-buildings-469886",
+              "entrance-buildings-295755",
+              "entrance-buildings-90147",
+              "entrance-buildings-301350",
+              "entrance-buildings-683185",
+              "entrance-buildings-134248"
+            ],
+            "depotAccessible": false
+          },
+          {
+            "id": 4,
+            "areaM2": 10.309417076416066,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 5,
+            "areaM2": 6.5041254893807325,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 6,
+            "areaM2": 5.954449091034882,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 7,
+            "areaM2": 5.538158939073498,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 8,
+            "areaM2": 4.090889595040295,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 9,
+            "areaM2": 3.737305191566401,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 10,
+            "areaM2": 3.079884916700715,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          },
+          {
+            "id": 11,
+            "areaM2": 2.6665643198825286,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          }
+        ]
+      },
+      "rasterComponentCount": 102,
+      "rasterNavigableCells": 6644,
+      "tinyRasterComponentsUnder10Cells": 55,
+      "vectorComponentsSplitAcrossRasterComponents": {
+        "0": 6,
+        "1": 11,
+        "2": 60,
+        "3": 17
+      },
+      "vectorComponentsWithNoRasterCenters": 0,
+      "rasterComponents": [
+        {
+          "id": 0,
+          "cells": 1516,
+          "cellAreaM2": 1516.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-342940",
+            "entrance-buildings-1108321",
+            "entrance-buildings-233764",
+            "entrance-buildings-840354",
+            "entrance-buildings-473163",
+            "entrance-buildings-701955",
+            "entrance-buildings-512946",
+            "entrance-buildings-97062"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 1,
+          "cells": 1321,
+          "cellAreaM2": 1321.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [
+            "entrance-buildings-329788",
+            "entrance-buildings-247203",
+            "entrance-buildings-253867",
+            "entrance-buildings-251988",
+            "entrance-buildings-290614",
+            "entrance-buildings-48550",
+            "entrance-buildings-317463",
+            "entrance-buildings-272267",
+            "entrance-buildings-543850",
+            "entrance-buildings-510999",
+            "entrance-buildings-160982"
+          ],
+          "depotAccessible": true,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 2,
+          "cells": 670,
+          "cellAreaM2": 670.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-498580",
+            "entrance-buildings-650627",
+            "entrance-buildings-2725",
+            "entrance-buildings-135952",
+            "entrance-buildings-517689",
+            "entrance-buildings-237366",
+            "entrance-buildings-697571",
+            "entrance-buildings-90147",
+            "entrance-buildings-683185",
+            "entrance-buildings-134248"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 3,
+          "cells": 517,
+          "cellAreaM2": 517.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-664546",
+            "entrance-buildings-61915",
+            "entrance-buildings-807205",
+            "entrance-buildings-8054",
+            "entrance-buildings-746191"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 4,
+          "cells": 472,
+          "cellAreaM2": 472.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 5,
+          "cells": 359,
+          "cellAreaM2": 359.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-33183"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 6,
+          "cells": 233,
+          "cellAreaM2": 233.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-825952",
+            "entrance-buildings-232774",
+            "entrance-buildings-226622",
+            "entrance-buildings-394627"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 7,
+          "cells": 139,
+          "cellAreaM2": 139.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-69819",
+            "entrance-buildings-119426"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 8,
+          "cells": 118,
+          "cellAreaM2": 118.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-699432",
+            "entrance-buildings-65971",
+            "entrance-buildings-318289",
+            "entrance-buildings-435161",
+            "entrance-buildings-572238"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 9,
+          "cells": 93,
+          "cellAreaM2": 93.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-690193"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 10,
+          "cells": 84,
+          "cellAreaM2": 84.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-996040",
+            "entrance-buildings-824665",
+            "entrance-buildings-301350"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 11,
+          "cells": 66,
+          "cellAreaM2": 66.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [
+            "entrance-buildings-722559",
+            "entrance-buildings-1059056"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 12,
+          "cells": 57,
+          "cellAreaM2": 57.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-256941",
+            "entrance-buildings-884"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 13,
+          "cells": 54,
+          "cellAreaM2": 54.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [
+            "entrance-buildings-573273",
+            "entrance-buildings-126262"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 14,
+          "cells": 52,
+          "cellAreaM2": 52.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-237234"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 15,
+          "cells": 45,
+          "cellAreaM2": 45.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-295755"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 16,
+          "cells": 43,
+          "cellAreaM2": 43.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 17,
+          "cells": 41,
+          "cellAreaM2": 41.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 18,
+          "cells": 41,
+          "cellAreaM2": 41.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [
+            "entrance-buildings-405869"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 19,
+          "cells": 40,
+          "cellAreaM2": 40.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-662354",
+            "entrance-buildings-722947",
+            "entrance-buildings-580343"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 20,
+          "cells": 40,
+          "cellAreaM2": 40.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-201908",
+            "entrance-buildings-498377",
+            "entrance-buildings-524279"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 21,
+          "cells": 35,
+          "cellAreaM2": 35.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-389621"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 22,
+          "cells": 33,
+          "cellAreaM2": 33.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 23,
+          "cells": 31,
+          "cellAreaM2": 31.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-98967"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 24,
+          "cells": 28,
+          "cellAreaM2": 28.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-669234",
+            "entrance-buildings-869292"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 25,
+          "cells": 27,
+          "cellAreaM2": 27.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-278222",
+            "entrance-buildings-469886"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 26,
+          "cells": 27,
+          "cellAreaM2": 27.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 27,
+          "cells": 25,
+          "cellAreaM2": 25.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 28,
+          "cells": 20,
+          "cellAreaM2": 20.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-307919",
+            "entrance-buildings-273680"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 29,
+          "cells": 19,
+          "cellAreaM2": 19.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 30,
+          "cells": 19,
+          "cellAreaM2": 19.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-137763"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 31,
+          "cells": 18,
+          "cellAreaM2": 18.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 32,
+          "cells": 17,
+          "cellAreaM2": 17.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-119361"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 33,
+          "cells": 17,
+          "cellAreaM2": 17.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [
+            "entrance-buildings-756948"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 34,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-328116"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 35,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-694829"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 36,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 37,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-308336"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 38,
+          "cells": 14,
+          "cellAreaM2": 14.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 39,
+          "cells": 14,
+          "cellAreaM2": 14.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 40,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 41,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 42,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [
+            "entrance-buildings-788063"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 43,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-840397"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 44,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 45,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-277307",
+            "entrance-buildings-23781"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 46,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-414190"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 47,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 48,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-475622"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 49,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-427691"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 50,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            4
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 51,
+          "cells": 7,
+          "cellAreaM2": 7.0,
+          "vectorCenterComponents": [
+            5
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 52,
+          "cells": 6,
+          "cellAreaM2": 6.0,
+          "vectorCenterComponents": [
+            6
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 53,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            8
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 54,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            9
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 55,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-696681"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 56,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            7
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 57,
+          "cells": 3,
+          "cellAreaM2": 3.0,
+          "vectorCenterComponents": [
+            11
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 58,
+          "cells": 3,
+          "cellAreaM2": 3.0,
+          "vectorCenterComponents": [
+            10
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 59,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 60,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 61,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 62,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 63,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 64,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 65,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 66,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 67,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 68,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 69,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 70,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-713745"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 71,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 72,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-135305"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 73,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-420367"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 74,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 75,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 76,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 77,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [
+            "entrance-buildings-477154"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 78,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 79,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 80,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 81,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 82,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 83,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 84,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 85,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 86,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 87,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 88,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 89,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 90,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 91,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 92,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 93,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 94,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 95,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 96,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 97,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 98,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            2
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 99,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            3
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 100,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 101,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        }
+      ]
+    },
+    "hypothetical": {
+      "unbufferedVector": {
+        "count": 2,
+        "areaM2": 10961.279129341294,
+        "tinyUnder1M2": 0,
+        "components": [
+          {
+            "id": 0,
+            "areaM2": 10950.18856731574,
+            "touchesStudyBoundary": true,
+            "entrances": [
+              "entrance-buildings-420367",
+              "entrance-buildings-825952",
+              "entrance-buildings-329788",
+              "entrance-buildings-996040",
+              "entrance-buildings-427691",
+              "entrance-buildings-498580",
+              "entrance-buildings-650627",
+              "entrance-buildings-201908",
+              "entrance-buildings-405869",
+              "entrance-buildings-699432",
+              "entrance-buildings-2725",
+              "entrance-buildings-662354",
+              "entrance-buildings-277307",
+              "entrance-buildings-98967",
+              "entrance-buildings-342940",
+              "entrance-buildings-247203",
+              "entrance-buildings-696681",
+              "entrance-buildings-498377",
+              "entrance-buildings-713745",
+              "entrance-buildings-722947",
+              "entrance-buildings-1108321",
+              "entrance-buildings-256941",
+              "entrance-buildings-307919",
+              "entrance-buildings-694829",
+              "entrance-buildings-414190",
+              "entrance-buildings-135305",
+              "entrance-buildings-65971",
+              "entrance-buildings-233764",
+              "entrance-buildings-669234",
+              "entrance-buildings-524279",
+              "entrance-buildings-840354",
+              "entrance-buildings-253867",
+              "entrance-buildings-237234",
+              "entrance-buildings-869292",
+              "entrance-buildings-664546",
+              "entrance-buildings-135952",
+              "entrance-buildings-328116",
+              "entrance-buildings-722559",
+              "entrance-buildings-23781",
+              "entrance-buildings-824665",
+              "entrance-buildings-232774",
+              "entrance-buildings-473163",
+              "entrance-buildings-251988",
+              "entrance-buildings-61915",
+              "entrance-buildings-290614",
+              "entrance-buildings-807205",
+              "entrance-buildings-278222",
+              "entrance-buildings-137763",
+              "entrance-buildings-48550",
+              "entrance-buildings-8054",
+              "entrance-buildings-33183",
+              "entrance-buildings-517689",
+              "entrance-buildings-119361",
+              "entrance-buildings-788063",
+              "entrance-buildings-701955",
+              "entrance-buildings-573273",
+              "entrance-buildings-756948",
+              "entrance-buildings-840397",
+              "entrance-buildings-308336",
+              "entrance-buildings-318289",
+              "entrance-buildings-746191",
+              "entrance-buildings-69819",
+              "entrance-buildings-226622",
+              "entrance-buildings-389621",
+              "entrance-buildings-273680",
+              "entrance-buildings-435161",
+              "entrance-buildings-237366",
+              "entrance-buildings-475622",
+              "entrance-buildings-697571",
+              "entrance-buildings-512946",
+              "entrance-buildings-477154",
+              "entrance-buildings-572238",
+              "entrance-buildings-469886",
+              "entrance-buildings-295755",
+              "entrance-buildings-580343",
+              "entrance-buildings-90147",
+              "entrance-buildings-884",
+              "entrance-buildings-126262",
+              "entrance-buildings-301350",
+              "entrance-buildings-317463",
+              "entrance-buildings-272267",
+              "entrance-buildings-683185",
+              "entrance-buildings-119426",
+              "entrance-buildings-134248",
+              "entrance-buildings-543850",
+              "entrance-buildings-394627",
+              "entrance-buildings-690193",
+              "entrance-buildings-510999",
+              "entrance-buildings-1059056",
+              "entrance-buildings-97062",
+              "entrance-buildings-160982"
+            ],
+            "depotAccessible": true
+          },
+          {
+            "id": 1,
+            "areaM2": 11.090562025554757,
+            "touchesStudyBoundary": true,
+            "entrances": [],
+            "depotAccessible": false
+          }
+        ]
+      },
+      "robotCenterVector": {
+        "count": 2,
+        "areaM2": 7298.830988624957,
+        "tinyUnder1M2": 0,
+        "components": [
+          {
+            "id": 0,
+            "areaM2": 7294.740099029917,
+            "touchesStudyBoundary": false,
+            "entrances": [
+              "entrance-buildings-420367",
+              "entrance-buildings-825952",
+              "entrance-buildings-329788",
+              "entrance-buildings-996040",
+              "entrance-buildings-427691",
+              "entrance-buildings-498580",
+              "entrance-buildings-650627",
+              "entrance-buildings-201908",
+              "entrance-buildings-405869",
+              "entrance-buildings-699432",
+              "entrance-buildings-2725",
+              "entrance-buildings-662354",
+              "entrance-buildings-277307",
+              "entrance-buildings-98967",
+              "entrance-buildings-342940",
+              "entrance-buildings-247203",
+              "entrance-buildings-696681",
+              "entrance-buildings-498377",
+              "entrance-buildings-713745",
+              "entrance-buildings-722947",
+              "entrance-buildings-1108321",
+              "entrance-buildings-256941",
+              "entrance-buildings-307919",
+              "entrance-buildings-694829",
+              "entrance-buildings-414190",
+              "entrance-buildings-135305",
+              "entrance-buildings-65971",
+              "entrance-buildings-233764",
+              "entrance-buildings-669234",
+              "entrance-buildings-524279",
+              "entrance-buildings-840354",
+              "entrance-buildings-253867",
+              "entrance-buildings-237234",
+              "entrance-buildings-869292",
+              "entrance-buildings-664546",
+              "entrance-buildings-135952",
+              "entrance-buildings-328116",
+              "entrance-buildings-722559",
+              "entrance-buildings-23781",
+              "entrance-buildings-824665",
+              "entrance-buildings-232774",
+              "entrance-buildings-473163",
+              "entrance-buildings-251988",
+              "entrance-buildings-61915",
+              "entrance-buildings-290614",
+              "entrance-buildings-807205",
+              "entrance-buildings-278222",
+              "entrance-buildings-137763",
+              "entrance-buildings-48550",
+              "entrance-buildings-8054",
+              "entrance-buildings-33183",
+              "entrance-buildings-517689",
+              "entrance-buildings-119361",
+              "entrance-buildings-788063",
+              "entrance-buildings-701955",
+              "entrance-buildings-573273",
+              "entrance-buildings-756948",
+              "entrance-buildings-840397",
+              "entrance-buildings-308336",
+              "entrance-buildings-318289",
+              "entrance-buildings-746191",
+              "entrance-buildings-69819",
+              "entrance-buildings-226622",
+              "entrance-buildings-389621",
+              "entrance-buildings-273680",
+              "entrance-buildings-435161",
+              "entrance-buildings-237366",
+              "entrance-buildings-475622",
+              "entrance-buildings-697571",
+              "entrance-buildings-512946",
+              "entrance-buildings-477154",
+              "entrance-buildings-572238",
+              "entrance-buildings-469886",
+              "entrance-buildings-295755",
+              "entrance-buildings-580343",
+              "entrance-buildings-90147",
+              "entrance-buildings-884",
+              "entrance-buildings-126262",
+              "entrance-buildings-301350",
+              "entrance-buildings-317463",
+              "entrance-buildings-272267",
+              "entrance-buildings-683185",
+              "entrance-buildings-119426",
+              "entrance-buildings-134248",
+              "entrance-buildings-543850",
+              "entrance-buildings-394627",
+              "entrance-buildings-690193",
+              "entrance-buildings-510999",
+              "entrance-buildings-1059056",
+              "entrance-buildings-97062",
+              "entrance-buildings-160982"
+            ],
+            "depotAccessible": true
+          },
+          {
+            "id": 1,
+            "areaM2": 4.090889595040295,
+            "touchesStudyBoundary": false,
+            "entrances": [],
+            "depotAccessible": false
+          }
+        ]
+      },
+      "rasterComponentCount": 90,
+      "rasterNavigableCells": 7302,
+      "tinyRasterComponentsUnder10Cells": 48,
+      "vectorComponentsSplitAcrossRasterComponents": {
+        "0": 89
+      },
+      "vectorComponentsWithNoRasterCenters": 0,
+      "rasterComponents": [
+        {
+          "id": 0,
+          "cells": 5550,
+          "cellAreaM2": 5550.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-329788",
+            "entrance-buildings-498580",
+            "entrance-buildings-650627",
+            "entrance-buildings-2725",
+            "entrance-buildings-342940",
+            "entrance-buildings-247203",
+            "entrance-buildings-1108321",
+            "entrance-buildings-233764",
+            "entrance-buildings-840354",
+            "entrance-buildings-253867",
+            "entrance-buildings-664546",
+            "entrance-buildings-135952",
+            "entrance-buildings-473163",
+            "entrance-buildings-251988",
+            "entrance-buildings-61915",
+            "entrance-buildings-290614",
+            "entrance-buildings-807205",
+            "entrance-buildings-48550",
+            "entrance-buildings-8054",
+            "entrance-buildings-33183",
+            "entrance-buildings-517689",
+            "entrance-buildings-701955",
+            "entrance-buildings-746191",
+            "entrance-buildings-237366",
+            "entrance-buildings-697571",
+            "entrance-buildings-512946",
+            "entrance-buildings-90147",
+            "entrance-buildings-317463",
+            "entrance-buildings-272267",
+            "entrance-buildings-683185",
+            "entrance-buildings-134248",
+            "entrance-buildings-543850",
+            "entrance-buildings-510999",
+            "entrance-buildings-97062",
+            "entrance-buildings-160982"
+          ],
+          "depotAccessible": true,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 1,
+          "cells": 233,
+          "cellAreaM2": 233.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-825952",
+            "entrance-buildings-232774",
+            "entrance-buildings-226622",
+            "entrance-buildings-394627"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 2,
+          "cells": 139,
+          "cellAreaM2": 139.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-69819",
+            "entrance-buildings-119426"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 3,
+          "cells": 118,
+          "cellAreaM2": 118.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-699432",
+            "entrance-buildings-65971",
+            "entrance-buildings-318289",
+            "entrance-buildings-435161",
+            "entrance-buildings-572238"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 4,
+          "cells": 93,
+          "cellAreaM2": 93.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-690193"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 5,
+          "cells": 84,
+          "cellAreaM2": 84.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-996040",
+            "entrance-buildings-824665",
+            "entrance-buildings-301350"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 6,
+          "cells": 66,
+          "cellAreaM2": 66.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-722559",
+            "entrance-buildings-1059056"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 7,
+          "cells": 57,
+          "cellAreaM2": 57.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-256941",
+            "entrance-buildings-884"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 8,
+          "cells": 54,
+          "cellAreaM2": 54.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-573273",
+            "entrance-buildings-126262"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 9,
+          "cells": 52,
+          "cellAreaM2": 52.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-237234"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 10,
+          "cells": 45,
+          "cellAreaM2": 45.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-295755"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 11,
+          "cells": 43,
+          "cellAreaM2": 43.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 12,
+          "cells": 41,
+          "cellAreaM2": 41.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 13,
+          "cells": 41,
+          "cellAreaM2": 41.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-405869"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 14,
+          "cells": 40,
+          "cellAreaM2": 40.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-662354",
+            "entrance-buildings-722947",
+            "entrance-buildings-580343"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 15,
+          "cells": 40,
+          "cellAreaM2": 40.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-201908",
+            "entrance-buildings-498377",
+            "entrance-buildings-524279"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 16,
+          "cells": 35,
+          "cellAreaM2": 35.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-389621"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 17,
+          "cells": 33,
+          "cellAreaM2": 33.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 18,
+          "cells": 31,
+          "cellAreaM2": 31.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-98967"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 19,
+          "cells": 28,
+          "cellAreaM2": 28.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-669234",
+            "entrance-buildings-869292"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 20,
+          "cells": 27,
+          "cellAreaM2": 27.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-278222",
+            "entrance-buildings-469886"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 21,
+          "cells": 27,
+          "cellAreaM2": 27.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 22,
+          "cells": 25,
+          "cellAreaM2": 25.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 23,
+          "cells": 20,
+          "cellAreaM2": 20.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-307919",
+            "entrance-buildings-273680"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 24,
+          "cells": 19,
+          "cellAreaM2": 19.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 25,
+          "cells": 19,
+          "cellAreaM2": 19.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-137763"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 26,
+          "cells": 18,
+          "cellAreaM2": 18.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 27,
+          "cells": 17,
+          "cellAreaM2": 17.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-119361"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 28,
+          "cells": 17,
+          "cellAreaM2": 17.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-756948"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 29,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-328116"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 30,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-694829"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 31,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 32,
+          "cells": 16,
+          "cellAreaM2": 16.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-308336"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 33,
+          "cells": 14,
+          "cellAreaM2": 14.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 34,
+          "cells": 14,
+          "cellAreaM2": 14.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 35,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 36,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 37,
+          "cells": 13,
+          "cellAreaM2": 13.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-788063"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 38,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-840397"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 39,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 40,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-277307",
+            "entrance-buildings-23781"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 41,
+          "cells": 11,
+          "cellAreaM2": 11.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-414190"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 42,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 43,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-475622"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 44,
+          "cells": 10,
+          "cellAreaM2": 10.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-427691"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 45,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            1
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": true,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 46,
+          "cells": 4,
+          "cellAreaM2": 4.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-696681"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 47,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 48,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 49,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 50,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 51,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 52,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 53,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 54,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 55,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 56,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 57,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 58,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-713745"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 59,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 60,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-135305"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 61,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-420367"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 62,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 63,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 64,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 65,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [
+            "entrance-buildings-477154"
+          ],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 66,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 67,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 68,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 69,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 70,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 71,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 72,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 73,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 74,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 75,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 76,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 77,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 78,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 79,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 80,
+          "cells": 2,
+          "cellAreaM2": 2.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 81,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 82,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 83,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 84,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 85,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 86,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 87,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 88,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        },
+        {
+          "id": 89,
+          "cells": 1,
+          "cellAreaM2": 1.0,
+          "vectorCenterComponents": [
+            0
+          ],
+          "entrances": [],
+          "depotAccessible": false,
+          "nearStudyBoundary": false,
+          "touchesGridEdge": false
+        }
+      ]
+    }
+  },
+  "boundedQueryBeforeClipping": {
+    "count": 96,
+    "areaM2": 211218.43830496288,
+    "tinyUnder1M2": 0,
+    "components": [
+      {
+        "id": 0,
+        "areaM2": 56543.03191111255,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 1,
+        "areaM2": 32729.96049332918,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 2,
+        "areaM2": 17873.58622504498,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 3,
+        "areaM2": 4406.3759711037565,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 4,
+        "areaM2": 3220.125675110703,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 5,
+        "areaM2": 3109.026068384468,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 6,
+        "areaM2": 3017.8984230823608,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 7,
+        "areaM2": 2933.1664518285415,
+        "touchesStudyBoundary": false,
+        "entrances": [
+          "entrance-buildings-825952",
+          "entrance-buildings-342940",
+          "entrance-buildings-1108321",
+          "entrance-buildings-233764",
+          "entrance-buildings-840354",
+          "entrance-buildings-232774",
+          "entrance-buildings-473163",
+          "entrance-buildings-701955",
+          "entrance-buildings-69819",
+          "entrance-buildings-226622",
+          "entrance-buildings-512946",
+          "entrance-buildings-119426",
+          "entrance-buildings-394627",
+          "entrance-buildings-690193",
+          "entrance-buildings-97062"
+        ],
+        "depotAccessible": false
+      },
+      {
+        "id": 8,
+        "areaM2": 2926.3364557625882,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 9,
+        "areaM2": 2776.3124433671655,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 10,
+        "areaM2": 2755.435465179955,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 11,
+        "areaM2": 2632.816390142285,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 12,
+        "areaM2": 2589.2296121437976,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 13,
+        "areaM2": 2532.4379972465267,
+        "touchesStudyBoundary": false,
+        "entrances": [
+          "entrance-buildings-329788",
+          "entrance-buildings-405869",
+          "entrance-buildings-247203",
+          "entrance-buildings-253867",
+          "entrance-buildings-722559",
+          "entrance-buildings-251988",
+          "entrance-buildings-290614",
+          "entrance-buildings-48550",
+          "entrance-buildings-573273",
+          "entrance-buildings-756948",
+          "entrance-buildings-126262",
+          "entrance-buildings-317463",
+          "entrance-buildings-272267",
+          "entrance-buildings-543850",
+          "entrance-buildings-510999",
+          "entrance-buildings-1059056",
+          "entrance-buildings-160982"
+        ],
+        "depotAccessible": true
+      },
+      {
+        "id": 14,
+        "areaM2": 2518.673898517225,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 15,
+        "areaM2": 2453.5313644398466,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 16,
+        "areaM2": 2424.237303053049,
+        "touchesStudyBoundary": false,
+        "entrances": [
+          "entrance-buildings-420367",
+          "entrance-buildings-427691",
+          "entrance-buildings-201908",
+          "entrance-buildings-662354",
+          "entrance-buildings-277307",
+          "entrance-buildings-98967",
+          "entrance-buildings-696681",
+          "entrance-buildings-498377",
+          "entrance-buildings-713745",
+          "entrance-buildings-722947",
+          "entrance-buildings-256941",
+          "entrance-buildings-307919",
+          "entrance-buildings-414190",
+          "entrance-buildings-135305",
+          "entrance-buildings-669234",
+          "entrance-buildings-524279",
+          "entrance-buildings-237234",
+          "entrance-buildings-869292",
+          "entrance-buildings-664546",
+          "entrance-buildings-328116",
+          "entrance-buildings-23781",
+          "entrance-buildings-61915",
+          "entrance-buildings-807205",
+          "entrance-buildings-8054",
+          "entrance-buildings-119361",
+          "entrance-buildings-840397",
+          "entrance-buildings-746191",
+          "entrance-buildings-273680",
+          "entrance-buildings-475622",
+          "entrance-buildings-477154",
+          "entrance-buildings-580343",
+          "entrance-buildings-884"
+        ],
+        "depotAccessible": false
+      },
+      {
+        "id": 17,
+        "areaM2": 2423.90100398303,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 18,
+        "areaM2": 2384.041643708635,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 19,
+        "areaM2": 2328.4392528281605,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 20,
+        "areaM2": 2324.531821624436,
+        "touchesStudyBoundary": false,
+        "entrances": [
+          "entrance-buildings-996040",
+          "entrance-buildings-498580",
+          "entrance-buildings-650627",
+          "entrance-buildings-699432",
+          "entrance-buildings-2725",
+          "entrance-buildings-694829",
+          "entrance-buildings-65971",
+          "entrance-buildings-135952",
+          "entrance-buildings-824665",
+          "entrance-buildings-278222",
+          "entrance-buildings-137763",
+          "entrance-buildings-33183",
+          "entrance-buildings-517689",
+          "entrance-buildings-788063",
+          "entrance-buildings-308336",
+          "entrance-buildings-318289",
+          "entrance-buildings-389621",
+          "entrance-buildings-435161",
+          "entrance-buildings-237366",
+          "entrance-buildings-697571",
+          "entrance-buildings-572238",
+          "entrance-buildings-469886",
+          "entrance-buildings-295755",
+          "entrance-buildings-90147",
+          "entrance-buildings-301350",
+          "entrance-buildings-683185",
+          "entrance-buildings-134248"
+        ],
+        "depotAccessible": false
+      },
+      {
+        "id": 21,
+        "areaM2": 2272.3275809380402,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 22,
+        "areaM2": 2250.9587648739453,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 23,
+        "areaM2": 2140.843800179412,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 24,
+        "areaM2": 2032.0615449644793,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 25,
+        "areaM2": 2024.0378441174535,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 26,
+        "areaM2": 2023.234062281539,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 27,
+        "areaM2": 2012.8754823546396,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 28,
+        "areaM2": 2005.613073340468,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 29,
+        "areaM2": 1992.6390460830116,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 30,
+        "areaM2": 1961.9334433225777,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 31,
+        "areaM2": 1838.7171190028075,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 32,
+        "areaM2": 1792.7911812027041,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 33,
+        "areaM2": 1769.7561457225038,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 34,
+        "areaM2": 1760.045475379352,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 35,
+        "areaM2": 1734.1207119767541,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 36,
+        "areaM2": 1687.2102107557475,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 37,
+        "areaM2": 1685.430019311174,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 38,
+        "areaM2": 1659.0104853760022,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 39,
+        "areaM2": 1630.0333521075027,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 40,
+        "areaM2": 1589.7388395139933,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 41,
+        "areaM2": 1585.6551296177495,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 42,
+        "areaM2": 1500.1646493750113,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 43,
+        "areaM2": 1491.6052486259632,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 44,
+        "areaM2": 1416.2015332511892,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 45,
+        "areaM2": 1396.5479241088615,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 46,
+        "areaM2": 1367.0895852986305,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 47,
+        "areaM2": 1355.398685612964,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 48,
+        "areaM2": 1345.1380884848377,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 49,
+        "areaM2": 1206.327773683177,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 50,
+        "areaM2": 1089.206967847655,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 51,
+        "areaM2": 837.4984757714824,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 52,
+        "areaM2": 579.3391182771878,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 53,
+        "areaM2": 253.58034667003653,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 54,
+        "areaM2": 125.07515593893513,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 55,
+        "areaM2": 91.6199657992665,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 56,
+        "areaM2": 39.60807440445274,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 57,
+        "areaM2": 36.74107453540007,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 58,
+        "areaM2": 35.522282578105354,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 59,
+        "areaM2": 33.597117047630555,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 60,
+        "areaM2": 33.44800521434704,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 61,
+        "areaM2": 31.748932054514142,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 62,
+        "areaM2": 30.306837601575708,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 63,
+        "areaM2": 28.171815906763367,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 64,
+        "areaM2": 27.603395186635193,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 65,
+        "areaM2": 27.354200455689675,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 66,
+        "areaM2": 26.558151829759353,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 67,
+        "areaM2": 26.343922096929724,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 68,
+        "areaM2": 25.890392650392307,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 69,
+        "areaM2": 25.151350865031752,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 70,
+        "areaM2": 24.841445033244636,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 71,
+        "areaM2": 24.349604694985885,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 72,
+        "areaM2": 23.949777227631376,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 73,
+        "areaM2": 23.891145419596175,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 74,
+        "areaM2": 23.191224248469656,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 75,
+        "areaM2": 21.63303552693144,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 76,
+        "areaM2": 20.579463721561616,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 77,
+        "areaM2": 19.905602557420234,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 78,
+        "areaM2": 19.215787230904315,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 79,
+        "areaM2": 18.175880615576737,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 80,
+        "areaM2": 17.378886611488227,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 81,
+        "areaM2": 17.296519942699614,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 82,
+        "areaM2": 17.06792992867759,
+        "touchesStudyBoundary": true,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 83,
+        "areaM2": 16.183298000935434,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 84,
+        "areaM2": 10.60075659880885,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 85,
+        "areaM2": 10.541524783963656,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 86,
+        "areaM2": 10.252245981383188,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 87,
+        "areaM2": 8.986026486112184,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 88,
+        "areaM2": 8.926791588559603,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 89,
+        "areaM2": 8.705969689624048,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 90,
+        "areaM2": 7.5334587061707605,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 91,
+        "areaM2": 6.969498047226197,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 92,
+        "areaM2": 6.693380876200834,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 93,
+        "areaM2": 6.35627537147614,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 94,
+        "areaM2": 5.993440106532212,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      },
+      {
+        "id": 95,
+        "areaM2": 4.251081379246097,
+        "touchesStudyBoundary": false,
+        "entrances": [],
+        "depotAccessible": false
+      }
+    ]
+  },
+  "invalidPreparedGeometries": {
+    "buildings": 0,
+    "sidewalks": 0,
+    "roadbeds": 0,
+    "inferredCrossings": 0
+  },
+  "retainedResolutionAudit": [
+    {
+      "cellSizeMeters": 0.5,
+      "width": 790,
+      "height": 830,
+      "cells": 655700,
+      "pedestrianCells": 26599,
+      "components": 42,
+      "largestComponent": 8225,
+      "withInferredCrossingsLargestComponent": 27195,
+      "estimatedMemoryBytesPerAgentLowerBound": 15736800,
+      "preparationSeconds": 45.161243250011466,
+      "fitsExisting512CellDimensionLimit": false
+    },
+    {
+      "cellSizeMeters": 1.0,
+      "width": 395,
+      "height": 415,
+      "cells": 163925,
+      "pedestrianCells": 6644,
+      "components": 102,
+      "largestComponent": 1516,
+      "withInferredCrossingsLargestComponent": 5550,
+      "estimatedMemoryBytesPerAgentLowerBound": 3934200,
+      "preparationSeconds": 12.799922749982215,
+      "fitsExisting512CellDimensionLimit": true
+    }
+  ],
+  "recordedGeometryRepairs": [
+    [
+      "roadbeds",
+      "13350000710.0"
+    ]
+  ],
+  "interpretation": [
+    "These are geometric model components, not a survey of legal pedestrian connectivity.",
+    "Negative buffering models a circular robot center; rasterization adds rounded clearances, source-building pixel exclusion and cardinal swept links.",
+    "Preclip connectivity is limited to the acquired query envelope; it is not citywide truth.",
+    "Tiny components, boundary contacts and vector-to-raster splits are reported separately; no automatic connections were added."
+  ]
+}

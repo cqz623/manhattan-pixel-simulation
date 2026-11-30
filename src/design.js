@@ -1,3 +1,4 @@
+import { metricLinkMask } from './real-city/model.js';
 import { isTraversable } from './environment.js';
 import { areaIndices, connectedComponents } from './regions.js';
 import { neighbors, seededRandom } from './agents/nav.js';
@@ -12,6 +13,7 @@ export function environmentChanges(a, b) {
       patches.push({ layer, before: a.layers[layer][index], after: b.layers[layer][index] });
     }
     if (!!a.access?.[index] !== !!b.access?.[index]) { counts.set('Pedestrian access changed', (counts.get('Pedestrian access changed') || 0) + 1); different = true; patches.push({ layer: 'access', before: !!a.access?.[index], after: !!b.access?.[index] }); }
+    if (a.urban && b.urban) {const before=isTraversable(a,index),after=isTraversable(b,index),linksBefore=metricLinkMask(a,index),linksAfter=metricLinkMask(b,index);if(before!==after||linksBefore!==linksAfter){counts.set('Metric pedestrian access changed',(counts.get('Metric pedestrian access changed')||0)+1);different=true;patches.push({layer:'metric-access',before,after,linksBefore,linksAfter});}}
     if (different) { changed.push(index); details.push({ index, x: index % a.grid.width, y: Math.floor(index / a.grid.width), patches }); }
   }
   if (JSON.stringify(a.rules) !== JSON.stringify(b.rules)) counts.set('Terrain cost/access rules changed', 1);
@@ -47,7 +49,7 @@ export function hasValidRoutes(environment, plan = null) {
   const area = environment.simulation?.activeArea || { x: 0, y: 0, ...environment.grid };
   const components = connectedComponents(environment, area);
   const goals = [...areaIndices(area, environment.grid.width)].filter(index => ['depot', 'destination'].includes(environment.layers.semantic[index]));
-  const required = plan ? [...plan.starts.map(start => start.index), ...plan.requiredCells, ...goals] : goals;
+  const required = plan ? [...plan.starts.map(start => start.index), ...plan.requiredCells, ...(plan.mission ? [] : goals)] : goals;
   if (!required.length) return false;
   return components.some(component => { const cells = new Set(component); return required.every(index => cells.has(index)); });
 }

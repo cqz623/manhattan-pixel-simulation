@@ -1,3 +1,4 @@
+import { validateUrban } from './real-city/model.js';
 import { createEnvironment, LAYERS, OBJECTS, SCHEMA_VERSION } from './environment.js';
 import { validateArea } from './regions.js';
 
@@ -90,6 +91,7 @@ export function validateScenario(input) {
     if (!Number.isInteger(settings.taskBudget) || settings.taskBudget < 1 || settings.taskBudget > 20) throw new Error('Task budget must be 1–20 per courier.');
     env.simulation = { agentMode: settings.agentMode, taskBudget: settings.taskBudget, activeArea: validateArea(settings.activeArea, env.grid) };
   }
+  if (input.urban !== undefined) { validateUrban(input.urban,env.grid); env.urban = structuredClone(input.urban); }
   return env;
 }
 export function serializeScenario(environment) {
@@ -102,7 +104,8 @@ export function serializeScenario(environment) {
   return JSON.stringify(value, null, 2);
 }
 export function parseScenario(json) {
-  if (json.length > 4_000_000) throw new Error('Scenario is too large (maximum 4 MB).');
+  if (json.length > 32_000_000) throw new Error('Scenario is too large (maximum 32 MB for metric environments).');
+  if (json.length > 4_000_000 && !json.includes('"urban"')) throw new Error('Scenario is too large (maximum 4 MB).');
   let input;
   try { input = JSON.parse(json); } catch { throw new Error('File is not valid JSON.'); }
   return validateScenario(input);

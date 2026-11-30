@@ -1,0 +1,1464 @@
+{
+  "generatedAt": "2026-11-30T05:50:51.162Z",
+  "recordedRunsChecked": 200,
+  "checks": {
+    "costAndFleetMetrics": true,
+    "demandAndSeedMatching": true,
+    "conditionalCompletionStatistics": true,
+    "summaryRecomputed": true,
+    "csvMatchesJSON": true,
+    "previousFourControlsUnchanged": true
+  },
+  "replayChecks": [
+    {
+      "key": "4:baseline:baseline",
+      "seed": 1,
+      "movementFingerprint": "d6671cca",
+      "exact": true
+    },
+    {
+      "key": "4:baseline:intelligent",
+      "seed": 1,
+      "movementFingerprint": "1117ee7a",
+      "exact": true
+    },
+    {
+      "key": "4:intelligent:baseline",
+      "seed": 1,
+      "movementFingerprint": "4a67b533",
+      "exact": true
+    },
+    {
+      "key": "4:intelligent:intelligent",
+      "seed": 1,
+      "movementFingerprint": "72a2b7ad",
+      "exact": true
+    },
+    {
+      "key": "10:intelligent:intelligent",
+      "seed": 1,
+      "movementFingerprint": "b125d2cd",
+      "exact": true
+    },
+    {
+      "key": "10:intelligent:intelligent",
+      "seed": 5,
+      "movementFingerprint": "2cf04798",
+      "exact": true
+    },
+    {
+      "key": "1:baseline:intelligent",
+      "seed": 1,
+      "movementFingerprint": "7173fc0c",
+      "exact": true
+    },
+    {
+      "key": "1:baseline:intelligent",
+      "seed": 5,
+      "movementFingerprint": "e290f964",
+      "exact": true
+    },
+    {
+      "key": "10:intelligent:baseline",
+      "seed": 3,
+      "movementFingerprint": "2db8cedc",
+      "exact": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "routing": "baseline",
+      "metrics": {
+        "status": "completed",
+        "feasible": true,
+        "totalHouseholds": 30,
+        "completedHouseholds": 30,
+        "totalPackages": 60,
+        "deliveredPackages": 60,
+        "remainingPackages": 0,
+        "completion": 1,
+        "fleetSize": 4,
+        "activeRobots": 0,
+        "activatedRobots": 4,
+        "elapsed": 560.4,
+        "distance": 3808,
+        "workingTime": 2001.1999999999398,
+        "waitingTime": 57.1999999999999,
+        "replans": 63,
+        "returnTrips": 13,
+        "finalPackageTime": 518.8,
+        "completionTime": 518.8,
+        "fleetReturnedAt": 560.4,
+        "endedAt": 560.4,
+        "averagePackageTime": 259.98999999999995,
+        "cost": {
+          "activation": 80,
+          "movement": 761.6,
+          "work": 20.0119999999994,
+          "total": 861.6119999999994
+        },
+        "costPerDeliveredPackage": 14.36019999999999,
+        "explorationCoverage": 0.7535807291666666
+      },
+      "robots": [
+        {
+          "id": "C-1",
+          "assignedPackages": [
+            "P0001",
+            "P0002",
+            "P0017",
+            "P0018",
+            "P0019",
+            "P0021",
+            "P0022",
+            "P0023",
+            "P0026",
+            "P0039",
+            "P0040",
+            "P0048",
+            "P0049",
+            "P0055",
+            "P0056"
+          ],
+          "distance": 1014,
+          "waitingTime": 19.99999999999996,
+          "workingTime": 530.7999999999837,
+          "returnTrips": 3,
+          "replans": 15,
+          "completedAt": 530.8,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 15,
+            "loading": 3,
+            "sequence": 3,
+            "delivery": 9,
+            "return": 3,
+            "depot": 3,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 58.4,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H001, H007 using baseline routing.",
+              "sequence": [
+                "H001",
+                "H007"
+              ]
+            },
+            {
+              "time": 225,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H009, H012, H018 using baseline routing.",
+              "sequence": [
+                "H009",
+                "H012",
+                "H018"
+              ]
+            },
+            {
+              "time": 384.2,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H018, H023, H024, H028 using baseline routing.",
+              "sequence": [
+                "H018",
+                "H023",
+                "H024",
+                "H028"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 48.4,
+              "completedAt": 215,
+              "time": 166.6,
+              "distance": 316,
+              "energy": 316,
+              "weightedCost": 316,
+              "landmarkReuse": 1,
+              "replans": 6,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0001",
+                "P0002",
+                "P0017",
+                "P0018",
+                "P0019"
+              ],
+              "householdIds": [
+                "H001",
+                "H007"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 215,
+              "completedAt": 374.2,
+              "time": 159.2,
+              "distance": 298,
+              "energy": 298,
+              "weightedCost": 298,
+              "landmarkReuse": 1,
+              "replans": 0,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0021",
+                "P0022",
+                "P0023",
+                "P0026",
+                "P0039"
+              ],
+              "householdIds": [
+                "H009",
+                "H012",
+                "H018"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 374.2,
+              "completedAt": 530,
+              "time": 155.8,
+              "distance": 286,
+              "energy": 286,
+              "weightedCost": 286,
+              "landmarkReuse": 2,
+              "replans": 1,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0040",
+                "P0048",
+                "P0049",
+                "P0055",
+                "P0056"
+              ],
+              "householdIds": [
+                "H018",
+                "H023",
+                "H024",
+                "H028"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-2",
+          "assignedPackages": [
+            "P0003",
+            "P0004",
+            "P0011",
+            "P0012",
+            "P0013",
+            "P0024",
+            "P0033",
+            "P0034",
+            "P0035",
+            "P0036",
+            "P0043",
+            "P0044",
+            "P0050",
+            "P0051",
+            "P0054"
+          ],
+          "distance": 748,
+          "waitingTime": 22.59999999999995,
+          "workingTime": 426.9999999999843,
+          "returnTrips": 3,
+          "replans": 14,
+          "completedAt": 427,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 14,
+            "loading": 3,
+            "sequence": 3,
+            "delivery": 7,
+            "return": 3,
+            "depot": 3,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 38,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H002, H005 using baseline routing.",
+              "sequence": [
+                "H002",
+                "H005"
+              ]
+            },
+            {
+              "time": 165,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H010, H015 using baseline routing.",
+              "sequence": [
+                "H010",
+                "H015"
+              ]
+            },
+            {
+              "time": 286.4,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H020, H025, H027 using baseline routing.",
+              "sequence": [
+                "H020",
+                "H025",
+                "H027"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 28,
+              "completedAt": 155,
+              "time": 127,
+              "distance": 230,
+              "energy": 230,
+              "weightedCost": 230,
+              "landmarkReuse": 1,
+              "replans": 1,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0003",
+                "P0004",
+                "P0011",
+                "P0012",
+                "P0013"
+              ],
+              "householdIds": [
+                "H002",
+                "H005"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 155,
+              "completedAt": 276.4,
+              "time": 121.4,
+              "distance": 214,
+              "energy": 214,
+              "weightedCost": 214,
+              "landmarkReuse": 1,
+              "replans": 4,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0024",
+                "P0033",
+                "P0034",
+                "P0035",
+                "P0036"
+              ],
+              "householdIds": [
+                "H010",
+                "H015"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 276.4,
+              "completedAt": 426.2,
+              "time": 149.8,
+              "distance": 238,
+              "energy": 238,
+              "weightedCost": 238,
+              "landmarkReuse": 1,
+              "replans": 2,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0043",
+                "P0044",
+                "P0050",
+                "P0051",
+                "P0054"
+              ],
+              "householdIds": [
+                "H020",
+                "H025",
+                "H027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-3",
+          "assignedPackages": [
+            "P0005",
+            "P0006",
+            "P0007",
+            "P0008",
+            "P0020",
+            "P0025",
+            "P0030",
+            "P0031",
+            "P0032",
+            "P0037",
+            "P0045",
+            "P0046",
+            "P0047",
+            "P0052",
+            "P0053",
+            "P0057",
+            "P0058"
+          ],
+          "distance": 884,
+          "waitingTime": 10.199999999999996,
+          "workingTime": 482.9999999999811,
+          "returnTrips": 4,
+          "replans": 14,
+          "completedAt": 483,
+          "eventCounts": {
+            "assignment": 1,
+            "loading": 4,
+            "sequence": 4,
+            "occupancy": 12,
+            "delivery": 9,
+            "return": 4,
+            "route": 2,
+            "depot": 4,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 11,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H003, H008 using baseline routing.",
+              "sequence": [
+                "H003",
+                "H008"
+              ]
+            },
+            {
+              "time": 200.2,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H011, H014, H016 using baseline routing.",
+              "sequence": [
+                "H011",
+                "H014",
+                "H016"
+              ]
+            },
+            {
+              "time": 319.6,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H021, H022, H026 using baseline routing.",
+              "sequence": [
+                "H021",
+                "H022",
+                "H026"
+              ]
+            },
+            {
+              "time": 441,
+              "kind": "sequence",
+              "explanation": "Loaded 2 packages; visit order H029 using baseline routing.",
+              "sequence": [
+                "H029"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 1,
+              "completedAt": 190.2,
+              "time": 189.2,
+              "distance": 380,
+              "energy": 380,
+              "weightedCost": 380,
+              "landmarkReuse": 1,
+              "replans": 6,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0005",
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0020"
+              ],
+              "householdIds": [
+                "H003",
+                "H008"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 190.2,
+              "completedAt": 309.6,
+              "time": 119.4,
+              "distance": 194,
+              "energy": 194,
+              "weightedCost": 194,
+              "landmarkReuse": 1,
+              "replans": 4,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0025",
+                "P0030",
+                "P0031",
+                "P0032",
+                "P0037"
+              ],
+              "householdIds": [
+                "H011",
+                "H014",
+                "H016"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 309.6,
+              "completedAt": 437,
+              "time": 127.4,
+              "distance": 228,
+              "energy": 228,
+              "weightedCost": 228,
+              "landmarkReuse": 3,
+              "replans": 4,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0045",
+                "P0046",
+                "P0047",
+                "P0052",
+                "P0053"
+              ],
+              "householdIds": [
+                "H021",
+                "H022",
+                "H026"
+              ]
+            },
+            {
+              "number": 4,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 437,
+              "completedAt": 482.2,
+              "time": 45.2,
+              "distance": 78,
+              "energy": 78,
+              "weightedCost": 78,
+              "landmarkReuse": 1,
+              "replans": 0,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0057",
+                "P0058"
+              ],
+              "householdIds": [
+                "H029"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-4",
+          "assignedPackages": [
+            "P0009",
+            "P0010",
+            "P0014",
+            "P0015",
+            "P0016",
+            "P0027",
+            "P0028",
+            "P0029",
+            "P0038",
+            "P0041",
+            "P0042",
+            "P0059",
+            "P0060"
+          ],
+          "distance": 1162,
+          "waitingTime": 4.400000000000001,
+          "workingTime": 560.3999999999904,
+          "returnTrips": 3,
+          "replans": 20,
+          "completedAt": 560.4,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 19,
+            "loading": 3,
+            "sequence": 3,
+            "delivery": 7,
+            "return": 3,
+            "depot": 3,
+            "route": 1,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 25.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H004, H006 using baseline routing.",
+              "sequence": [
+                "H004",
+                "H006"
+              ]
+            },
+            {
+              "time": 182,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H013, H017, H019 using baseline routing.",
+              "sequence": [
+                "H013",
+                "H017",
+                "H019"
+              ]
+            },
+            {
+              "time": 359,
+              "kind": "sequence",
+              "explanation": "Loaded 3 packages; visit order H019, H030 using baseline routing.",
+              "sequence": [
+                "H019",
+                "H030"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 15.8,
+              "completedAt": 172,
+              "time": 156.2,
+              "distance": 302,
+              "energy": 302,
+              "weightedCost": 302,
+              "landmarkReuse": 1,
+              "replans": 5,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0009",
+                "P0010",
+                "P0014",
+                "P0015",
+                "P0016"
+              ],
+              "householdIds": [
+                "H004",
+                "H006"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 172,
+              "completedAt": 353,
+              "time": 181,
+              "distance": 356,
+              "energy": 356,
+              "weightedCost": 356,
+              "landmarkReuse": 1,
+              "replans": 1,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0027",
+                "P0028",
+                "P0029",
+                "P0038",
+                "P0041"
+              ],
+              "householdIds": [
+                "H013",
+                "H017",
+                "H019"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 353,
+              "completedAt": 559.6,
+              "time": 206.6,
+              "distance": 464,
+              "energy": 464,
+              "weightedCost": 464,
+              "landmarkReuse": 2,
+              "replans": 9,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0042",
+                "P0059",
+                "P0060"
+              ],
+              "householdIds": [
+                "H019",
+                "H030"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "routing": "intelligent",
+      "metrics": {
+        "status": "completed",
+        "feasible": true,
+        "totalHouseholds": 30,
+        "completedHouseholds": 30,
+        "totalPackages": 60,
+        "deliveredPackages": 60,
+        "remainingPackages": 0,
+        "completion": 1,
+        "fleetSize": 4,
+        "activeRobots": 0,
+        "activatedRobots": 4,
+        "elapsed": 593,
+        "distance": 3932,
+        "workingTime": 2057.799999999946,
+        "waitingTime": 64.19999999999989,
+        "replans": 66,
+        "returnTrips": 13,
+        "finalPackageTime": 521.8,
+        "completionTime": 521.8,
+        "fleetReturnedAt": 593,
+        "endedAt": 593,
+        "averagePackageTime": 250.44333333333336,
+        "cost": {
+          "activation": 80,
+          "movement": 786.4000000000001,
+          "work": 20.57799999999946,
+          "total": 886.9779999999995
+        },
+        "costPerDeliveredPackage": 14.782966666666658,
+        "explorationCoverage": 0.7570529513888888
+      },
+      "robots": [
+        {
+          "id": "C-1",
+          "assignedPackages": [
+            "P0001",
+            "P0002",
+            "P0017",
+            "P0018",
+            "P0019",
+            "P0021",
+            "P0022",
+            "P0023",
+            "P0026",
+            "P0039",
+            "P0040",
+            "P0048",
+            "P0049",
+            "P0055",
+            "P0056"
+          ],
+          "distance": 1022,
+          "waitingTime": 18.799999999999965,
+          "workingTime": 532.7999999999842,
+          "returnTrips": 3,
+          "replans": 16,
+          "completedAt": 532.8,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 16,
+            "loading": 3,
+            "sequence": 4,
+            "delivery": 9,
+            "return": 3,
+            "depot": 3,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 58.4,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H001, H007 using intelligent routing.",
+              "sequence": [
+                "H001",
+                "H007"
+              ]
+            },
+            {
+              "time": 78.8,
+              "kind": "sequence",
+              "explanation": "H007 now has a lower estimated travel cost than H001; delivery sequence updated.",
+              "old": "H001",
+              "next": "H007",
+              "oldEstimate": {
+                "cost": 28,
+                "basis": "address Manhattan lower bound"
+              },
+              "nextEstimate": {
+                "cost": 25,
+                "basis": "address Manhattan lower bound"
+              },
+              "observed": [
+                5429,
+                5430,
+                5431,
+                5556
+              ]
+            },
+            {
+              "time": 233.2,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H018, H009, H012 using intelligent routing.",
+              "sequence": [
+                "H018",
+                "H009",
+                "H012"
+              ]
+            },
+            {
+              "time": 385.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H028, H018, H023, H024 using intelligent routing.",
+              "sequence": [
+                "H028",
+                "H018",
+                "H023",
+                "H024"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 48.4,
+              "completedAt": 223.2,
+              "time": 174.8,
+              "distance": 334,
+              "energy": 334,
+              "weightedCost": 334,
+              "landmarkReuse": 1,
+              "replans": 4,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0001",
+                "P0002",
+                "P0017",
+                "P0018",
+                "P0019"
+              ],
+              "householdIds": [
+                "H007",
+                "H001"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 223.2,
+              "completedAt": 375.8,
+              "time": 152.6,
+              "distance": 294,
+              "energy": 294,
+              "weightedCost": 294,
+              "landmarkReuse": 1,
+              "replans": 2,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0021",
+                "P0022",
+                "P0023",
+                "P0026",
+                "P0039"
+              ],
+              "householdIds": [
+                "H018",
+                "H009",
+                "H012"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 375.8,
+              "completedAt": 532,
+              "time": 156.2,
+              "distance": 280,
+              "energy": 280,
+              "weightedCost": 280,
+              "landmarkReuse": 3,
+              "replans": 2,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0040",
+                "P0048",
+                "P0049",
+                "P0055",
+                "P0056"
+              ],
+              "householdIds": [
+                "H028",
+                "H018",
+                "H023",
+                "H024"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-2",
+          "assignedPackages": [
+            "P0003",
+            "P0004",
+            "P0011",
+            "P0012",
+            "P0013",
+            "P0024",
+            "P0033",
+            "P0034",
+            "P0035",
+            "P0036",
+            "P0043",
+            "P0044",
+            "P0050",
+            "P0051",
+            "P0054"
+          ],
+          "distance": 778,
+          "waitingTime": 12.599999999999987,
+          "workingTime": 428.9999999999842,
+          "returnTrips": 3,
+          "replans": 20,
+          "completedAt": 429,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 20,
+            "loading": 3,
+            "sequence": 4,
+            "delivery": 7,
+            "return": 3,
+            "depot": 3,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 38,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H002, H005 using intelligent routing.",
+              "sequence": [
+                "H002",
+                "H005"
+              ]
+            },
+            {
+              "time": 44.8,
+              "kind": "sequence",
+              "explanation": "H005 now has a lower estimated travel cost than H002; delivery sequence updated.",
+              "old": "H002",
+              "next": "H005",
+              "oldEstimate": {
+                "cost": 87,
+                "basis": "address Manhattan lower bound"
+              },
+              "nextEstimate": {
+                "cost": 80,
+                "basis": "address Manhattan lower bound"
+              },
+              "observed": [
+                3211,
+                3339,
+                2956,
+                3081,
+                3082,
+                3083,
+                3085,
+                3086,
+                3209,
+                3210,
+                3338,
+                3467
+              ]
+            },
+            {
+              "time": 169.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H015, H010 using intelligent routing.",
+              "sequence": [
+                "H015",
+                "H010"
+              ]
+            },
+            {
+              "time": 283.4,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H025, H027, H020 using intelligent routing.",
+              "sequence": [
+                "H025",
+                "H027",
+                "H020"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 28,
+              "completedAt": 159.8,
+              "time": 131.8,
+              "distance": 242,
+              "energy": 242,
+              "weightedCost": 242,
+              "landmarkReuse": 1,
+              "replans": 6,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0003",
+                "P0004",
+                "P0011",
+                "P0012",
+                "P0013"
+              ],
+              "householdIds": [
+                "H005",
+                "H002"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 159.8,
+              "completedAt": 273.4,
+              "time": 113.6,
+              "distance": 196,
+              "energy": 196,
+              "weightedCost": 196,
+              "landmarkReuse": 1,
+              "replans": 3,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0024",
+                "P0033",
+                "P0034",
+                "P0035",
+                "P0036"
+              ],
+              "householdIds": [
+                "H015",
+                "H010"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 273.4,
+              "completedAt": 428.2,
+              "time": 154.8,
+              "distance": 274,
+              "energy": 274,
+              "weightedCost": 274,
+              "landmarkReuse": 2,
+              "replans": 4,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0043",
+                "P0044",
+                "P0050",
+                "P0051",
+                "P0054"
+              ],
+              "householdIds": [
+                "H025",
+                "H027",
+                "H020"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-3",
+          "assignedPackages": [
+            "P0005",
+            "P0006",
+            "P0007",
+            "P0008",
+            "P0020",
+            "P0025",
+            "P0030",
+            "P0031",
+            "P0032",
+            "P0037",
+            "P0045",
+            "P0046",
+            "P0047",
+            "P0052",
+            "P0053",
+            "P0057",
+            "P0058"
+          ],
+          "distance": 946,
+          "waitingTime": 5.400000000000002,
+          "workingTime": 502.99999999998,
+          "returnTrips": 4,
+          "replans": 11,
+          "completedAt": 503,
+          "eventCounts": {
+            "assignment": 1,
+            "loading": 4,
+            "sequence": 5,
+            "occupancy": 10,
+            "delivery": 9,
+            "return": 4,
+            "depot": 4,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 11,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H003, H008 using intelligent routing.",
+              "sequence": [
+                "H003",
+                "H008"
+              ]
+            },
+            {
+              "time": 202.6,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H014, H011, H016 using intelligent routing.",
+              "sequence": [
+                "H014",
+                "H011",
+                "H016"
+              ]
+            },
+            {
+              "time": 304.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H021, H022, H026 using intelligent routing.",
+              "sequence": [
+                "H021",
+                "H022",
+                "H026"
+              ]
+            },
+            {
+              "time": 331.2,
+              "kind": "sequence",
+              "explanation": "H026 now has a lower estimated travel cost than H021; delivery sequence updated.",
+              "old": "H021",
+              "next": "H026",
+              "oldEstimate": {
+                "cost": 41,
+                "basis": "address Manhattan lower bound"
+              },
+              "nextEstimate": {
+                "cost": 13,
+                "basis": "observed route"
+              },
+              "observed": [
+                4037,
+                4166,
+                4294,
+                4422,
+                4551,
+                4678
+              ]
+            },
+            {
+              "time": 461,
+              "kind": "sequence",
+              "explanation": "Loaded 2 packages; visit order H029 using intelligent routing.",
+              "sequence": [
+                "H029"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 1,
+              "completedAt": 192.6,
+              "time": 191.6,
+              "distance": 386,
+              "energy": 386,
+              "weightedCost": 386,
+              "landmarkReuse": 1,
+              "replans": 3,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0005",
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0020"
+              ],
+              "householdIds": [
+                "H003",
+                "H008"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 192.6,
+              "completedAt": 294.8,
+              "time": 102.2,
+              "distance": 164,
+              "energy": 164,
+              "weightedCost": 164,
+              "landmarkReuse": 1,
+              "replans": 3,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0025",
+                "P0030",
+                "P0031",
+                "P0032",
+                "P0037"
+              ],
+              "householdIds": [
+                "H014",
+                "H011",
+                "H016"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 294.8,
+              "completedAt": 457,
+              "time": 162.2,
+              "distance": 314,
+              "energy": 314,
+              "weightedCost": 314,
+              "landmarkReuse": 3,
+              "replans": 5,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0045",
+                "P0046",
+                "P0047",
+                "P0052",
+                "P0053"
+              ],
+              "householdIds": [
+                "H026",
+                "H022",
+                "H021"
+              ]
+            },
+            {
+              "number": 4,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 457,
+              "completedAt": 502.2,
+              "time": 45.2,
+              "distance": 78,
+              "energy": 78,
+              "weightedCost": 78,
+              "landmarkReuse": 1,
+              "replans": 0,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0057",
+                "P0058"
+              ],
+              "householdIds": [
+                "H029"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C-4",
+          "assignedPackages": [
+            "P0009",
+            "P0010",
+            "P0014",
+            "P0015",
+            "P0016",
+            "P0027",
+            "P0028",
+            "P0029",
+            "P0038",
+            "P0041",
+            "P0042",
+            "P0059",
+            "P0060"
+          ],
+          "distance": 1186,
+          "waitingTime": 27.399999999999935,
+          "workingTime": 592.9999999999978,
+          "returnTrips": 3,
+          "replans": 19,
+          "completedAt": 593,
+          "eventCounts": {
+            "assignment": 1,
+            "occupancy": 18,
+            "loading": 3,
+            "sequence": 3,
+            "delivery": 7,
+            "return": 3,
+            "depot": 3,
+            "route": 1,
+            "completed": 1
+          },
+          "sequenceEvents": [
+            {
+              "time": 25.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H004, H006 using intelligent routing.",
+              "sequence": [
+                "H004",
+                "H006"
+              ]
+            },
+            {
+              "time": 182,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order H017, H013, H019 using intelligent routing.",
+              "sequence": [
+                "H017",
+                "H013",
+                "H019"
+              ]
+            },
+            {
+              "time": 397.8,
+              "kind": "sequence",
+              "explanation": "Loaded 3 packages; visit order H030, H019 using intelligent routing.",
+              "sequence": [
+                "H030",
+                "H019"
+              ]
+            }
+          ],
+          "trips": [
+            {
+              "number": 1,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 15.8,
+              "completedAt": 172,
+              "time": 156.2,
+              "distance": 302,
+              "energy": 302,
+              "weightedCost": 302,
+              "landmarkReuse": 1,
+              "replans": 5,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0009",
+                "P0010",
+                "P0014",
+                "P0015",
+                "P0016"
+              ],
+              "householdIds": [
+                "H004",
+                "H006"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 172,
+              "completedAt": 391.8,
+              "time": 219.8,
+              "distance": 428,
+              "energy": 428,
+              "weightedCost": 428,
+              "landmarkReuse": 1,
+              "replans": 7,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0027",
+                "P0028",
+                "P0029",
+                "P0038",
+                "P0041"
+              ],
+              "householdIds": [
+                "H017",
+                "H013",
+                "H019"
+              ]
+            },
+            {
+              "number": 3,
+              "type": "courier",
+              "useLandmarks": true,
+              "startedAt": 391.8,
+              "completedAt": 592.2,
+              "time": 200.4,
+              "distance": 416,
+              "energy": 416,
+              "weightedCost": 416,
+              "landmarkReuse": 2,
+              "replans": 2,
+              "manhattanDistance": null,
+              "destinationId": null,
+              "packageIds": [
+                "P0042",
+                "P0059",
+                "P0060"
+              ],
+              "householdIds": [
+                "H030",
+                "H019"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

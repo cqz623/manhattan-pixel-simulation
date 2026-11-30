@@ -14,15 +14,16 @@ export class SpatialMemory {
     this.lastLandmark = null; this.lastLandmarkDistance = 0; this.known = 0;
   }
   observe(observation, time) {
-    let changed = false, discovered = 0;
+    let changed = false, discovered = 0, networkChanged=false;
     const terrainChanged = new Set(), newTraversable = new Set();
     for (const { index, ...value } of observation.cells) {
       if (!insideArea(index, this.width, this.area)) continue;
       const previous = this.cells[index];
+      if(this.hybridNavigation||this.coordinationEnabled){if(!previous||!this.swept[index]||!sameTerrainState(previous,value)||previous.semantic!==value.semantic||terrainCost(previous)!==terrainCost(value)||terrainCost(previous,'visitor')!==terrainCost(value,'visitor'))networkChanged=true;if(this.hybridNavigation){if(walkable(value))this.knownNavigable.add(index);else this.knownNavigable.delete(index);}}
       if (previous && (!sameTerrainState(previous, value) || terrainCost(previous) !== terrainCost(value) || terrainCost(previous, 'visitor') !== terrainCost(value, 'visitor'))) terrainChanged.add(index);
       if (!previous) this.known++;
       if (!previous && walkable(value)) newTraversable.add(index);
-      if (!previous || previous.terrain !== value.terrain || previous.closure !== value.closure || previous.semantic !== value.semantic) changed = true;
+      if (!previous || previous.terrain !== value.terrain || previous.closure !== value.closure || previous.semantic !== value.semantic || previous.linkMask !== value.linkMask || walkable(previous) !== walkable(value)) changed = true;
       this.cells[index] = { ...value, observedAt: time, firstObservedAt: previous?.firstObservedAt ?? time }; this.swept[index] = 1;
       if (previous?.semantic && previous.semantic !== value.semantic) this.landmarks.delete(previous.placeId);
       if (!value.closure && !(value.terrain === 'construction' && !walkable(value))) this.landmarks.delete(`blocked:${index}`);
@@ -40,6 +41,7 @@ export class SpatialMemory {
       const nearby = [...this.landmarks.values()].some(item => item.kind === 'intersection' && Math.abs(item.position.x - point.x) + Math.abs(item.position.y - point.y) < 3);
       if (crossroad && !nearby && this.remember('intersection', index, time)) discovered++;
     }
+    if((this.hybridNavigation||this.coordinationEnabled)&&networkChanged)this.networkRevision++;
     return { changed, discovered, terrainChanged, newTraversable };
   }
   remember(kind, index, time, placeId = null) {

@@ -32,7 +32,7 @@ export class ScenarioArchive {
     let entry = this.iterations.find(item => item.id === currentId && !item.closed && item.aId === aId && item.bId === bId);
     if (!entry) {
       this.closeIteration(currentId);
-      const metrics = result => Object.fromEntries(['successRate', 'deliveries', 'plannedTasks', 'averageDeliveryTime', 'travelCost', 'explorationCoverage', 'explorerCoverage', 'replans'].map(key => [key, result[key] ?? null]));
+      const metrics = result => ({ ...Object.fromEntries(['successRate', 'deliveries', 'plannedTasks', 'averageDeliveryTime', 'travelCost', 'explorationCoverage', 'explorerCoverage', 'replans'].map(key => [key, result[key] ?? null])), ...(result.mission ? { mission: Object.fromEntries(['status', 'completedHouseholds', 'totalHouseholds', 'deliveredPackages', 'totalPackages', 'finalPackageTime', 'completionTime', 'fleetReturnedAt', 'cost', 'workingTime', 'waitingTime'].map(key => [key, structuredClone(result.mission[key])])) } : {}) });
       entry = { id: `I${String(this.iterations.length + 1).padStart(3, '0')}`, number: this.iterations.length + 1, parentIterationId, parentEnvironmentId: a.parentId, aId, bId, changes: environmentChanges(a.environment, b.environment), conditions: structuredClone(a.conditions), metrics: { a: metrics(a.result), b: metrics(b.result) }, selectedId, completedAt: new Date().toISOString(), closed: false };
       this.iterations.push(entry);
     }

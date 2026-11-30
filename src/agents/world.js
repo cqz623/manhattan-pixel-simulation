@@ -1,3 +1,5 @@
+import { isTraversable } from '../environment.js';
+import { metricLinkMask, metricConnection, metricOccupancyClear } from '../real-city/model.js';
 import { cellIndex, positionOf, walkable, insideArea } from './nav.js';
 import { describeTerrain } from '../terrain.js';
 import { placeIdentity } from '../coordinates.js';
@@ -24,13 +26,13 @@ export class GridWorld {
     const access = !!this.environment.access?.[index];
     const key = `${layers.static[index]}:${congestion}:${access}`;
     if (!this.descriptions.has(key)) this.descriptions.set(key, describeTerrain(layers.static[index], this.environment.rules, congestion, access));
-    return { ...this.descriptions.get(key), closure: layers.overlays[index] === 'closure', semantic: layers.semantic[index], placeId: layers.semantic[index] ? this.placeIds.get(`${layers.semantic[index]}:${index}`) : null };
+    return { ...this.descriptions.get(key), ...(this.environment.urban ? { passable: isTraversable(this.environment,index), linkMask: metricLinkMask(this.environment,index) } : {}), closure: layers.overlays[index] === 'closure', semantic: layers.semantic[index], placeId: layers.semantic[index] ? this.placeIds.get(`${layers.semantic[index]}:${index}`) : null };
   }
   inArea(index) { return insideArea(index, this.width, this.area); }
   canStand(index) { return index >= 0 && index < this.width * this.height && this.inArea(index) && walkable(this.cell(index)); }
   canMove(from, to, occupied) {
     const a = positionOf(from, this.width), b = positionOf(to, this.width);
-    return Math.abs(a.x - b.x) + Math.abs(a.y - b.y) === 1 && this.canStand(to) && !occupied.has(to);
+    return Math.abs(a.x - b.x) + Math.abs(a.y - b.y) === 1 && this.canStand(to) && metricConnection(this.environment,from,to) && metricOccupancyClear(this.environment,to,occupied);
   }
   placements(kind) { return [...areaIndices(this.area, this.width)].filter(index => this.environment.layers.dynamic[index] === kind); }
   dispatch() {

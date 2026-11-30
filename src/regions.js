@@ -1,3 +1,4 @@
+import { metricConnection } from './real-city/model.js';
 import { isTraversable } from './environment.js';
 import { geographicToGrid } from './coordinates.js';
 import { neighbors, positionOf, insideArea } from './agents/nav.js';
@@ -28,7 +29,7 @@ export function connectedComponents(environment, area) {
     if (seen.has(start) || !isTraversable(environment, start)) continue;
     const queue = [start]; seen.add(start);
     for (let head = 0; head < queue.length; head++) for (const next of neighbors(queue[head], width, environment.grid.height)) {
-      if (insideArea(next, width, area) && !seen.has(next) && isTraversable(environment, next)) { seen.add(next); queue.push(next); }
+      if (insideArea(next, width, area) && !seen.has(next) && isTraversable(environment, next) && metricConnection(environment, queue[head], next)) { seen.add(next); queue.push(next); }
     }
     components.push(queue);
   }

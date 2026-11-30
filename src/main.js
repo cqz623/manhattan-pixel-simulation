@@ -1,9 +1,12 @@
+import { CityModes } from './real-city/ui.js';
 import { census, indexAt, inspectCell, LAYERS, LAYER_NAMES, OBJECTS, PALETTE } from './environment.js';
 import { generateSchematic } from './schematic.js';
 import { EnvironmentEditor, lineCells } from './editor.js';
 import { parseScenario, serializeScenario } from './scenario.js';
 import { MapRenderer, KNOWLEDGE_MODES } from './visualization.js';
 import { SimulationController } from './agent-ui.js';
+import { installDemonstrations } from './demonstrations.js';
+import { WorkspaceModes } from './workspace.js';
 import { FloatingPanels } from './panels.js';
 import { createAbstractEnvironment } from './abstract-manhattan.js';
 import { EnvironmentABController } from './ab-ui.js';
@@ -11,6 +14,8 @@ import { ensureLocalScenario, validateArea } from './regions.js';
 import { applyPreset } from './design.js';
 import { PARK_PROFILE } from '../data/nyc-park-profile.js';
 import { DEFAULT_CROWD_COST, describeTerrain, terrainPassable } from './terrain.js';
+import { DeliveryMissionController } from './delivery/ui.js';
+import { FleetOptimizationController } from './optimization/ui.js';
 
 const $ = selector => document.querySelector(selector);
 let tool = 'inspect', object = 'building', activeLayer = 'static';
@@ -21,9 +26,11 @@ let originalScenario = structuredClone(editor.environment);
 const renderer = new MapRenderer($('#map'), () => editor.environment);
 const canvas = renderer.canvas;
 const panels = new FloatingPanels();
-let simulationController, environmentAB;
+let simulationController, environmentAB, deliveryController, fleetController, cityModes;
 simulationController = new SimulationController(() => editor.environment, view => {
   renderer.simulationView = view; renderer.requestDraw();
+  deliveryController?.viewChanged(view);
+  if (view.refreshUI) fleetController?.sync();
   if (view.selectedId && view.selectedId !== lastInspectedAgent) panels.open('inspector');
   lastInspectedAgent = view.selectedId;
   if (simulationController) renderInspection();
@@ -31,11 +38,19 @@ simulationController = new SimulationController(() => editor.environment, view =
 environmentAB = new EnvironmentABController({ getEnvironment: () => editor.environment, replaceEnvironment, controls: simulationController, focusActive, status,
   onSpatialView: view => {
     renderer.setComparisonView(view);
+    cityModes?.comparisonChanged(view);
+    deliveryController?.spatialView(view);
     const readOnly = !!view?.history;
     if (simulationController.readOnlyInspection !== readOnly) { simulationController.readOnlyInspection = readOnly; simulationController.publish(true); }
     if (view && view.mode !== 'off' && !['inspect', 'pan'].includes(tool)) setTool('inspect');
     renderInspection();
   } });
+deliveryController = new DeliveryMissionController({ getEnvironment: () => editor.environment, controls: simulationController, comparison: environmentAB, panels, status,
+  onOverlay: view => { renderer.deliveryView = view; renderer.requestDraw(); } });
+fleetController = new FleetOptimizationController({ getEnvironment: () => editor.environment, replaceEnvironment, delivery: deliveryController, comparison: environmentAB, controls: simulationController, panels, status });
+const workspace = new WorkspaceModes({ panels, delivery: deliveryController, fleet: fleetController, controls: simulationController });
+installDemonstrations(fleetController);
+cityModes = new CityModes({editor, renderer, controls: simulationController, delivery: deliveryController, comparison: environmentAB, fleet: fleetController, status, refresh: update, getOriginal: () => originalScenario, setOriginal: value => { originalScenario = value; }});
 const palette = $('#palette');
 $('#palette-count').textContent = `${PALETTE.length} objects`;
 for (const id of PALETTE) {
@@ -99,8 +114,12 @@ function updateControls() {
   });
 }
 function update() {
-  environmentAB?.environmentChanged(editor.lastChange);
-  simulationController.environmentChanged(editor.lastChange);
+  if (cityModes?.switching) return;
+  if (!cityModes?.restoring) {
+    deliveryController?.environmentChanged(editor.lastChange);
+    environmentAB?.environmentChanged(editor.lastChange);
+    simulationController.environmentChanged(editor.lastChange);
+  }
   renderer.invalidate();
   const env = editor.environment;
   const counts = census(env);
@@ -113,7 +132,7 @@ function update() {
   $('#history-count').textContent = `${editor.undoStack.length} edits`;
   const mapName = document.createElement('span'); mapName.className = 'map-name'; mapName.textContent = env.name;
   $('#map-title').replaceChildren(mapName); $('#map-title').title = env.name;
-  const tag = document.createElement('span'); tag.className = 'schematic-tag'; tag.textContent = env.source.kind === 'gis' ? 'GIS · AGGREGATED' : 'SCHEMATIC'; $('#map-title').append(tag);
+  const tag = document.createElement('span'); tag.className = 'schematic-tag'; tag.textContent = env.urban ? 'REAL · INFERRED ACCESS' : env.source.kind === 'gis' ? 'GIS · AGGREGATED' : 'SCHEMATIC'; $('#map-title').append(tag);
   $('.map-caption').replaceChildren();
   const marker = document.createElement('span'); marker.className = 'status-marker';
   $('.map-caption').append(marker, document.createTextNode(env.source.kind === 'gis' ? `Imported scenario · ${env.source.description}` : 'Manhattan-inspired geometry / Not actual GIS data'));
@@ -135,7 +154,7 @@ function update() {
   const area = env.simulation?.activeArea;
   const wholeCity = !area || area.x === 0 && area.y === 0 && area.width === env.grid.width && area.height === env.grid.height;
   $('#active-area').value = wholeCity ? 'city' : 'custom';
-  $('#active-area-info').textContent = wholeCity ? 'Entire abstract grid is active.' : `${area.name || 'Active area'} · columns ${area.x}–${area.x + area.width - 1}, rows ${area.y}–${area.y + area.height - 1} · ${area.width} × ${area.height}.`;
+  $('#active-area-info').textContent = wholeCity ? env.urban ? 'Real study boundary · metric pedestrian grid.' : 'Entire abstract grid is active.' : `${area.name || 'Active area'} · columns ${area.x}–${area.x + area.width - 1}, rows ${area.y}–${area.y + area.height - 1} · ${area.width} × ${area.height}.`;
   renderInspection();
 }
 function renderInspection() {
@@ -220,7 +239,11 @@ canvas.addEventListener('pointerdown', event => {
   canvas.setPointerCapture(event.pointerId);
   $('#map-viewport').dataset.panning = String(panning);
   if (panning) return;
-  if (tool === 'inspect') { panels.open('inspector'); if (!renderer.comparisonView || renderer.comparisonView.mode === 'off') simulationController.inspectAt(cell); }
+  if (tool === 'inspect') {
+    const historical = renderer.comparisonView && renderer.comparisonView.mode !== 'off';
+    if (!historical && simulationController.inspectAt(cell)) panels.open('inspector');
+    else if (!deliveryController.inspectAt(cell)) panels.open('inspector');
+  }
   if (indexAt(renderer.displayEnvironment(), ...cell) >= 0) { renderer.selected = cell; renderInspection(); }
   if (['rectangle', 'area'].includes(tool)) { editor.beginStroke(); renderer.rectanglePreview = { from: cell, to: cell }; }
   else if (tool === 'fill') { editor.beginStroke(); if (editor.floodFill(...cell, object, activeLayer)) { dirty = true; status(`Connected region filled on ${LAYER_NAMES[activeLayer]}.`); } }
@@ -296,6 +319,7 @@ $('#active-area').addEventListener('change', event => {
 });
 document.querySelectorAll('[data-preset]').forEach(button => button.addEventListener('click', () => {
   finishGesture();
+  if (editor.environment.urban) { status('Use Metric assumptions / real-city design for source-safe hypothetical interventions.'); return; }
   environmentAB.exitSpatialView();
   const changed = editor.applyDesign(applyPreset(editor.environment, button.dataset.preset, { center: renderer.selected, protectedCells: environmentAB.protectedCells }));
   dirty ||= changed; status(changed ? `${button.textContent} applied as one undoable edit. Agents learn changes only when sensed.` : 'No eligible cell near this area. Select another cell or paint directly.');
@@ -347,8 +371,10 @@ $('#load-file').addEventListener('change', async event => {
   const input = event.currentTarget;
   const file = input.files[0]; if (!file) return;
   try {
-    if (file.size > 4_000_000) throw new Error('Scenario is too large (maximum 4 MB).');
+    if (file.size > 32_000_000) throw new Error('Scenario is too large (maximum 32 MB).');
     const env = parseScenario(await file.text());
+    if (env.urban && env.urban.datasetId !== cityModes?.geometry?.datasetId) throw new Error('This scenario uses a different prepared geometry asset. Prepare/reload matching assets first.');
+    if (!!env.urban !== !!editor.environment.urban) throw new Error('Switch to the matching Environment mode before loading this scenario.');
     if (await confirmChange('Load this scenario?', `Load “${env.name}” (${env.grid.width} × ${env.grid.height})? Your current environment can be restored with Undo.`)) {
       originalScenario = structuredClone(env); replaceEnvironment(env, `Loaded “${env.name}”. All four layers restored.`); dirty = false;
     }

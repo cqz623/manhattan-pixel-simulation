@@ -37,6 +37,12 @@ export class EnvironmentEditor {
     const before = this.stroke.has(key) ? this.stroke.get(key).before : previous;
     const patch = { layer, index, before, after: value };
     if (hasAccess) { patch.accessBefore = this.stroke.has(key) ? this.stroke.get(key).accessBefore : previousAccess; patch.accessAfter = nextAccess; this.environment.access[index] = nextAccess; }
+    if (this.environment.urban) {
+      const edits = this.environment.urban.manualEdits ||= {};
+      patch.manualBefore = this.stroke.has(key) ? this.stroke.get(key).manualBefore : edits[index] || null;
+      patch.manualAfter = { status: 'User-authored hypothetical cell edit', layer, before: patch.manualBefore?.before ?? before, after: value };
+      edits[index] = patch.manualAfter;
+    }
     this.stroke.set(key, patch);
     this.environment.layers[layer][index] = value;
     this.changed('cells');
@@ -63,6 +69,7 @@ export class EnvironmentEditor {
     else if (entry.patches) for (const patch of entry.patches) {
       this.environment.layers[patch.layer][patch.index] = forward ? patch.after : patch.before;
       if ('accessBefore' in patch) this.environment.access[patch.index] = forward ? patch.accessAfter : patch.accessBefore;
+      if ('manualBefore' in patch && this.environment.urban) { const value = forward ? patch.manualAfter : patch.manualBefore; if (value) this.environment.urban.manualEdits[patch.index] = structuredClone(value); else delete this.environment.urban.manualEdits[patch.index]; }
     }
     else this.environment = structuredClone(forward ? entry.after : entry.before);
     this.changed(entry.rulesBefore ? 'rules' : entry.patches ? 'cells' : entry.kind || 'replace');

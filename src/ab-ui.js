@@ -43,7 +43,7 @@ export class EnvironmentABController {
   }
   get baseline() { return (this.historyContext ? this.historyContext.session : this.session)?.a || null; }
   conditions() { return { plan: this.session.plan, seconds: this.session.options.seconds, initialKnowledge: 'empty', stepSeconds: .2 }; }
-  get protectedCells() { return (this.historyContext ? this.historyContext.session : this.session)?.plan.starts.map(start => start.index) || []; }
+  get protectedCells() { const plan = (this.historyContext ? this.historyContext.session : this.session)?.plan; return plan ? [...plan.starts.map(start => start.index), ...(plan.mission ? plan.requiredCells : [])] : []; }
   exitSpatialView() { if (this.historyContext) this.returnToCurrent(); this.spatialMode = 'off'; this.showChanges = false; this.showKnowledge = false; this.renderSpatial(); }
   spatialAnalysis() {
     if (!this.session) return null;
@@ -108,10 +108,15 @@ export class EnvironmentABController {
     if (!this.session && !this.captureA()) return;
     this.start('A', this.session.runA(), this.aId);
   }
-  captureA(environment = this.getEnvironment()) {
+  captureA(environment = this.getEnvironment(), missionPlan = null) {
     if (this.runner) return false;
     try {
-      const session = new EnvironmentComparison(environment, { ...this.controls.options(), seconds: Number(this.$('#ab-duration').value) });
+      const session = new EnvironmentComparison(environment, { ...this.controls.options(), seconds: Number(this.$('#ab-duration').value), ...(missionPlan ? { missionPlan } : {}) });
+      if (missionPlan) {
+        const duration = this.$('#ab-duration');
+        if (![...duration.options].some(option => Number(option.value) === session.options.seconds)) { const option = document.createElement('option'); option.value = String(session.options.seconds); option.textContent = `${session.options.seconds} s · locked mission deadline`; duration.append(option); }
+        duration.value = String(session.options.seconds);
+      }
       const parent = this.archive.get(this.archive.selectedId);
       this.archive.closeIteration(this.currentIterationId); this.currentIterationId = null; this.parentIterationId = null;
       this.session = session; this.aId = this.archive.add(environment, { parentId: parent?.id, iteration: parent ? parent.iteration + 1 : 0, label: 'A · ' + environment.name, conditions: this.conditions() }).id;
@@ -243,7 +248,7 @@ export class EnvironmentABController {
     const elapsed = this.lastFrame === null ? 0 : Math.min(250, timestamp - this.lastFrame); this.lastFrame = timestamp;
     if (!document.hidden && !document.querySelector('dialog[open]')) {
       if (this.fast) this.runner.advance(30);
-      else { this.runner.simulation.advance(elapsed * this.controls.speed); this.runner.done = this.runner.simulation.tick >= this.runner.ticks; }
+      else { this.runner.simulation.advance(elapsed * this.controls.speed); this.runner.refreshDone(); }
     }
     this.controls.publish(timestamp - this.lastPublish > 150 || this.runner.done);
     if (timestamp - this.lastPublish > 150) this.lastPublish = timestamp;
@@ -308,23 +313,27 @@ export class EnvironmentABController {
     this.$('#ab-choose-a').disabled = running || !selectable;
     this.$('#ab-choose-b').disabled = running || !selectable;
     this.$('#ab-cancel').hidden = !this.runner;
-    this.$('#ab-duration').disabled = running; this.$('#ab-fast').disabled = running;
+    this.$('#ab-duration').disabled = running || !!session?.plan.mission; this.$('#ab-fast').disabled = running;
     const host = this.$('#ab-results'); host.replaceChildren();
     if (!session) { host.append(paragraph('Save current as A, duplicate B, edit, then run matched A + B. Or load a demonstration pair. Both start with empty spatial memory.')); this.$('#ab-conditions').textContent = 'No baseline captured.'; this.$('#ab-recommendation').textContent = ''; return; }
     const plan = session.plan;
     this.$('#ab-conditions').textContent = `Locked: seed ${plan.seed} · ${plan.starts.length} agents · sight ${plan.radius} · ${session.options.seconds} s · ${plan.taskLimit} tasks/courier · empty memory · landmarks ${plan.useLandmarks ? 'on' : 'off'}. Identical starts and task IDs in A/B. Added B destinations do not change the fixed workload.`;
+    if (plan.mission) {
+      const config = plan.mission.config;
+      this.$('#ab-conditions').textContent = `Locked delivery mission: ${config.households} households · ${config.packages} package IDs · ${config.robots} Couriers + 2 Explorers · capacity ${config.capacity} · seed ${config.seed} · ${config.deadlineMinutes} min · ${config.allocation} allocation / ${config.routing} routing · sight ${plan.radius} · landmarks ${plan.useLandmarks ? 'on' : 'off'} · empty memory. Addresses, depot, starts, services and cost coefficients are identical in A/B.`;
+    }
     const source = this.archive.get(this.aId)?.measurementSourceId;
     if (source) this.$('#ab-conditions').textContent += ` A measurement retained from ${source}; no new run is implied.`;
     const table = document.createElement('table'); table.className = 'comparison-table';
     const header = document.createElement('tr');
     for (const label of ['Measured result', 'A', 'B']) { const th = document.createElement('th'); th.textContent = label; header.append(th); } table.append(header);
     for (const [label, formatter] of [
-      ['Avg successful delivery', value => time(value.averageDeliveryTime)],
+      [plan.mission ? 'Mean delivered package completion' : 'Avg successful delivery', value => time(value.averageDeliveryTime)],
       ['Success / fixed workload', value => value.successRate === null ? '—' : `${number(value.successRate * 100)}% (${value.deliveries}/${value.plannedTasks})`],
       ['Avg actual route', value => `${number(value.averageRouteLength)} cells`],
       ['Avg depot→target Manhattan', value => value.averageManhattan === null ? '—' : `${number(value.averageManhattan)} cells`],
       ['Avg delivered travel cost', value => number(value.averageTravelCost)],
-      ['Replans · meaningful changes', value => number(value.replans)],
+      [plan.mission ? 'All-agent meaningful replans' : 'Replans · meaningful changes', value => number(value.replans)],
       ['Initial plans', value => number(value.initialPlans)], ['Path searches · diagnostic', value => number(value.planningComputations)],
       ['No-route searches · diagnostic', value => number(value.unsuccessfulSearches)],
       ['Explorer coverage', value => value.explorerCoverage === null ? '—' : `${number(value.explorerCoverage * 100)}%`],
@@ -339,6 +348,13 @@ export class EnvironmentABController {
       for (const result of [session.resultA, session.resultB]) { const td = document.createElement('td'); td.textContent = result ? formatter(result) : '—'; row.append(td); } table.append(row);
     }
     host.append(table);
+    if (plan.mission) {
+      const missionTable = document.createElement('table'); missionTable.className = 'comparison-table';
+      for (const [label, format] of [['Mission status', m => m.status], ['Completed households', m => `${m.completedHouseholds}/${m.totalHouseholds}`], ['Final package delivered', m => time(m.finalPackageTime)], ['Feasible completion time', m => time(m.completionTime)], ['Fleet returned', m => time(m.fleetReturnedAt)], ['Courier actual distance', m => `${number(m.distance)} cells`], ['Courier meaningful replans', m => number(m.replans)], ['Robot working / waiting', m => `${time(m.workingTime)} / ${time(m.waitingTime)}`], ['Depot return trips', m => number(m.returnTrips)], ['Operating cost', m => number(m.cost.total)], ['Cost per delivered package', m => number(m.costPerDeliveredPackage)]]) {
+        const row = document.createElement('tr'), title = document.createElement('td'); title.textContent = label; row.append(title);
+        for (const result of [session.resultA, session.resultB]) { const td = document.createElement('td'); td.textContent = result?.mission ? format(result.mission) : '—'; row.append(td); } missionTable.append(row);
+      } host.append(missionTable, paragraph('Mission trajectories include multi-household batches and depot returns. Mean package completion is measured from mission start. Incomplete runs have no feasible completion time; lower incomplete-run cost is not a recommendation.'));
+    }
     const diagnostics = document.createElement('details'), diagnosticsTitle = document.createElement('summary'); diagnosticsTitle.textContent = 'Replan definition and diagnostics'; diagnostics.append(diagnosticsTitle);
     diagnostics.append(paragraph('Main Replans counts replacement or abandonment of an unfinished route after an observed obstacle, better informed route, active goal change, occupancy conflict or rejected move. Normal next-frontier/task plans, identical routes and failed searches are diagnostic only. Metric version 2; earlier Replans totals are not comparable.'));
     for (const [variant, result] of [['A', session.resultA], ['B', session.resultB]]) if (result) diagnostics.append(paragraph(`${variant}: ${Object.entries(result.replanReasons || {}).map(([reason, count]) => `${reason} ${count}`).join(', ')}. Routine continuations ${number(result.routinePlans)}; unchanged route computations ${number(result.unchangedRoutes)}.`));
@@ -373,6 +389,10 @@ export class EnvironmentABController {
       const plan = entry.conditions.plan;
       item.append(paragraph(`Parent environment ${entry.parentEnvironmentId || 'root'}${entry.parentIterationId ? ' · follows ' + entry.parentIterationId : ''}. Seed ${plan.seed} · ${entry.conditions.seconds} s · sight ${plan.radius} · landmarks ${plan.useLandmarks ? 'on' : 'off'} · ${plan.taskLimit} tasks/courier · empty memory.`));
       item.append(paragraph(`Agents: ${plan.starts.map(agent => `${agent.id} ${agent.type} @ (${agent.index % plan.width}, ${Math.floor(agent.index / plan.width)})`).join('; ')}. Exact headings and assignments are in the study export.`));
+      if (plan.mission) {
+        const config = plan.mission.config; item.append(paragraph(`Delivery mission: ${config.households} households / ${config.packages} packages · ${config.robots} robots · capacity ${config.capacity} · ${config.allocation} allocation / ${config.routing} routing. Exact addresses, service times and cost coefficients are retained in the plan.`));
+        for (const [name, id] of [['A', entry.aId], ['B', entry.bId]]) { const mission = this.archive.get(id).result.mission; if (mission) item.append(paragraph(`${name}: ${mission.status} · households ${mission.completedHouseholds}/${mission.totalHouseholds} · final package ${time(mission.finalPackageTime)} · feasible time ${time(mission.completionTime)} · operating cost ${number(mission.cost.total)}.`)); }
+      }
       item.append(paragraph(`${entry.changes?.cells?.length ?? 0} changed cells: ${entry.changes?.summary?.map(change => `${change.count} ${change.change}`).join('; ') || 'none'}. ${entry.changes?.rules?.map(rule => `${rule.key}: ${rule.before ?? 'default'} → ${rule.after ?? 'default'}`).join('; ') || ''}`));
       const table = document.createElement('table'); table.className = 'comparison-table';
       for (const [label, a, b] of [

@@ -1,0 +1,156 @@
+{
+  "format": "pixel-city-presentation-demos",
+  "source": "SPATIAL_STUDIES.json",
+  "sourceSha256": "5592410b36110fb22cbbcb0e67ffb177b84d675640d553aee6d5c008ecbd67ce",
+  "demos": [
+    {
+      "id": "fleet",
+      "studyId": "deadline",
+      "seeds": [
+        5
+      ],
+      "representatives": [
+        {
+          "minutes": 10,
+          "key": "deadline-10|5:intelligent:intelligent",
+          "seed": 5
+        },
+        {
+          "minutes": 15,
+          "key": "deadline-15|3:intelligent:intelligent",
+          "seed": 5
+        },
+        {
+          "minutes": 20,
+          "key": "deadline-20|2:intelligent:intelligent",
+          "seed": 5
+        },
+        {
+          "minutes": 30,
+          "key": "deadline-30|2:intelligent:intelligent",
+          "seed": 5
+        },
+        {
+          "minutes": 60,
+          "key": "deadline-60|1:baseline:intelligent",
+          "seed": 5
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "studyId": "intelligence",
+      "key": "4:intelligent:decision",
+      "seed": 1,
+      "robotId": "C-2",
+      "pauseAt": 26.2,
+      "recordedDecision": {
+        "time": 26.2,
+        "kind": "decision",
+        "explanation": "replan: Estimated score improves by 8.46, above threshold 5.",
+        "evaluation": {
+          "time": 26.2,
+          "objective": "to-depot",
+          "destination": "DEPOT",
+          "cargo": [],
+          "knownObstacles": 51,
+          "threshold": 5,
+          "alternatives": [
+            {
+              "action": "continue",
+              "available": true,
+              "reason": "",
+              "remainingSeconds": 8,
+              "travelSeconds": 8,
+              "movementCost": 4,
+              "waitingCost": 0,
+              "waitSeconds": 0,
+              "deadlineRisk": 0,
+              "uncertainty": 1,
+              "uncertaintyPenalty": 5,
+              "distance": 20,
+              "score": 17.08,
+              "basis": "current observed path + estimated address remainder",
+              "sequence": [],
+              "additionalDetour": 0
+            },
+            {
+              "action": "replan",
+              "available": true,
+              "reason": "",
+              "remainingSeconds": 2.4,
+              "travelSeconds": 2.4,
+              "movementCost": 1.2000000000000002,
+              "waitingCost": 0,
+              "waitSeconds": 0,
+              "deadlineRisk": 0,
+              "uncertainty": 1,
+              "uncertaintyPenalty": 5,
+              "distance": 6,
+              "score": 8.624,
+              "basis": "public address lower bound; route unknown",
+              "sequence": [],
+              "additionalDetour": -14
+            },
+            {
+              "action": "wait",
+              "available": false,
+              "reason": "No observed obstruction",
+              "remainingSeconds": 9,
+              "travelSeconds": 8,
+              "movementCost": 4,
+              "waitingCost": 0.01,
+              "waitSeconds": 1,
+              "deadlineRisk": 0,
+              "uncertainty": 1,
+              "uncertaintyPenalty": 5,
+              "distance": 20,
+              "score": 18.09,
+              "basis": "current observed path + estimated address remainder",
+              "sequence": [],
+              "additionalDetour": 0
+            },
+            {
+              "action": "return",
+              "available": true,
+              "reason": "Cargo empty or assignments complete; required depot/staging return",
+              "remainingSeconds": 2.4,
+              "travelSeconds": 2.4,
+              "movementCost": 1.2000000000000002,
+              "waitingCost": 0,
+              "waitSeconds": 0,
+              "deadlineRisk": 0,
+              "uncertainty": 1,
+              "uncertaintyPenalty": 5,
+              "distance": 6,
+              "score": 8.624,
+              "basis": "public address lower bound; route unknown",
+              "sequence": [],
+              "additionalDetour": -14
+            }
+          ],
+          "selected": "replan",
+          "remainingSeconds": 2.4,
+          "improvement": 8.455999999999998,
+          "scoreFormula": "remaining seconds + movement units + working units + 2 × late seconds + 5 × unknown legs",
+          "reason": "Estimated score improves by 8.46, above threshold 5.",
+          "sequence": []
+        }
+      }
+    },
+    {
+      "id": "spatial",
+      "studyIds": [
+        "spatial-a",
+        "spatial-b"
+      ],
+      "key": "4:intelligent:intelligent",
+      "seed": 5,
+      "changedCells": [
+        4611,
+        4614,
+        4616
+      ]
+    }
+  ]
+}

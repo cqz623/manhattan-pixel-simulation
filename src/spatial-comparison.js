@@ -1,3 +1,5 @@
+import { metricLinkMask } from './real-city/model.js';
+import { isTraversable } from './environment.js';
 import { describeTerrain, terrainPassable, terrainCost } from './terrain.js';
 
 export const COMPARISON_COLORS = Object.freeze({ a: '#69e4ff', b: '#ff91ce', blocked: '#ff713b', crowd: '#ff91ce', passage: '#7ff09c', cost: '#ffd36b', landmark: '#c9a0ff', other: '#f4f5fb' });
@@ -17,8 +19,8 @@ export function captureSpatialState(simulation) {
 }
 function cellState(environment, index) {
   const description = { ...describeTerrain(environment.layers.static[index], environment.rules, 0, !!environment.access?.[index]), closure: environment.layers.overlays[index] === 'closure' };
-  const passable = terrainPassable(description);
-  return { passable, cost: passable ? terrainCost(description) : null };
+  const passable = environment.urban ? isTraversable(environment,index) : terrainPassable(description);
+  return { passable, cost: passable ? terrainCost(description) : null,linkMask:environment.urban?metricLinkMask(environment,index):undefined };
 }
 export function classifyChanges(a, b) {
   if (!a || !b || a.grid.width !== b.grid.width || a.grid.height !== b.grid.height) return [];
@@ -27,8 +29,8 @@ export function classifyChanges(a, b) {
     const before = cellState(a, index), after = cellState(b, index);
     const layers = ['static', 'dynamic', 'semantic', 'overlays'].filter(layer => a.layers[layer][index] !== b.layers[layer][index]);
     const accessChanged = !!a.access?.[index] !== !!b.access?.[index];
-    if (!layers.length && !accessChanged && before.cost === after.cost && before.passable === after.passable) continue;
-    const kind = before.passable && !after.passable ? 'blocked' : !before.passable && after.passable ? 'passage'
+    if (!layers.length && !accessChanged && before.cost === after.cost && before.passable === after.passable && before.linkMask===after.linkMask) continue;
+    const kind = before.linkMask!==after.linkMask&&before.passable===after.passable?((after.linkMask&~before.linkMask)?'passage':'blocked'):before.passable && !after.passable ? 'blocked' : !before.passable && after.passable ? 'passage'
       : b.layers.static[index] === 'crowd' ? 'crowd' : before.cost !== after.cost ? 'cost'
       : layers.includes('semantic') ? 'landmark' : 'other';
     changes.push({ index, x: index % a.grid.width, y: Math.floor(index / a.grid.width), kind, layers,
@@ -96,6 +98,7 @@ export function comparisonExplanation(data) {
   if (!data?.compatible) return ['Spatial comparison requires matching grid dimensions.'];
   const { changes, resultA: a, resultB: b, pairedAgents, pairedTrips, counts } = data;
   const notes = [`${changes.length} changed cells: ${Object.entries(counts).filter(([, count]) => count).map(([kind, count]) => `${count} ${kind}`).join(', ') || 'no cell-level changes'}. Per-cell costs shown use the Courier profile, excluding moving occupants.`];
+  if (a?.mission || b?.mission) notes.push('Delivery missions count package completions separately from household completions. Paired completed routes here are multi-household depot-to-depot batches, not individual package paths. Addresses are dispatcher inputs; terrain routes still use individual observations only.');
   if (changes.some(cell => cell.kind === 'crowd' && cell.costA === cell.costB)) notes.push('Some crowd edits add no base-cost penalty with these settings. Any further effect depends on the configured occupancy costs; no extra delay is assumed.');
   if (b?.spatial && changes.length) {
     notes.push(`B sensed ${changes.filter(cell => cell.b.observers.length).length}/${changes.length} modified cells; entered ${changes.filter(cell => cell.b.visits).length} (${changes.filter(cell => cell.b.courierVisits).length} entered by couriers). Sensing a blocked cell is different from entering it.`);

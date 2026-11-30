@@ -36,3 +36,14 @@ export function seededRandom(seed) {
     return (state >>> 0) / 4294967296;
   };
 }
+
+export function knownConnection(memory,from,to) {
+ const mask=memory.cells[from]?.linkMask;if(mask===undefined)return true;
+ const delta=to-from,bit=delta===1?2:delta===-1?8:delta===memory.width?4:delta===-memory.width?1:0;return !!(mask&bit);
+}
+
+export function observedOccupancy(agent,indices) {
+ const set=new Set(indices),r=agent.occupancyRadiusCells;if(!r)return set;
+ for(const index of [...set])for(let dy=-Math.ceil(r);dy<=Math.ceil(r);dy++)for(let dx=-Math.ceil(r);dx<=Math.ceil(r);dx++)if(Math.hypot(dx,dy)<r-1e-8){const next=cellIndex(index%agent.memory.width+dx,Math.floor(index/agent.memory.width)+dy,agent.memory.width,agent.memory.height);if(next>=0)set.add(next);}
+ return set;
+}

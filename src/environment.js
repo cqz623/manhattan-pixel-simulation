@@ -1,3 +1,4 @@
+import { pedestrianAllowed } from './real-city/model.js';
 import { TERRAINS, DEFAULT_RULES, terrainPassable } from './terrain.js';
 
 /** Versioned, renderer-independent raster model. Coordinates are zero-based, x east/y south. */
@@ -35,7 +36,7 @@ export function inspectCell(environment, x, y) {
   return index < 0 ? null : Object.fromEntries(LAYERS.map(layer => [layer, environment.layers[layer][index]]));
 }
 export function isTraversable(environment, index) {
-  return terrainPassable({ terrain: environment.layers.static[index], constructionMode: environment.rules?.constructionMode, parkAccess: environment.rules?.parkAccess, pedestrianAccess: !!environment.access?.[index], closure: environment.layers.overlays[index] === 'closure' });
+  return pedestrianAllowed(environment, index) && terrainPassable({ terrain: environment.layers.static[index], constructionMode: environment.rules?.constructionMode, parkAccess: environment.rules?.parkAccess, pedestrianAccess: !!environment.access?.[index], closure: environment.layers.overlays[index] === 'closure' });
 }
 export function census(environment) {
   const result = { robot: 0, pedestrian: 0, landmark: 0, traversable: 0 };

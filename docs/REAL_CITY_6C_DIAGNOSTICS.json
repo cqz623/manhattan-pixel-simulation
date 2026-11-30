@@ -1,0 +1,6800 @@
+{
+  "format": "pixel-city-real-navigation-diagnostics",
+  "version": 1,
+  "generatedAt": "2026-11-29T20:40:20.511Z",
+  "historicalSourceSha256": "a276b9d78188d3522fa228f798a50addd1d4c8c581a7b2fe83c86766f915c54a",
+  "sourceGeometrySha256": "94ba2c9a815da5587112a446f601dcf9d1248eeb3d0bf8b6ae8197f6f7655b11",
+  "network": {
+    "components": [
+      {
+        "id": 0,
+        "cells": 1516,
+        "isolated": false
+      },
+      {
+        "id": 1,
+        "cells": 1321,
+        "isolated": false
+      },
+      {
+        "id": 2,
+        "cells": 670,
+        "isolated": false
+      },
+      {
+        "id": 3,
+        "cells": 517,
+        "isolated": false
+      },
+      {
+        "id": 4,
+        "cells": 472,
+        "isolated": false
+      },
+      {
+        "id": 5,
+        "cells": 359,
+        "isolated": false
+      },
+      {
+        "id": 6,
+        "cells": 233,
+        "isolated": false
+      },
+      {
+        "id": 7,
+        "cells": 139,
+        "isolated": false
+      },
+      {
+        "id": 8,
+        "cells": 118,
+        "isolated": false
+      },
+      {
+        "id": 9,
+        "cells": 93,
+        "isolated": false
+      },
+      {
+        "id": 10,
+        "cells": 84,
+        "isolated": false
+      },
+      {
+        "id": 11,
+        "cells": 66,
+        "isolated": false
+      },
+      {
+        "id": 12,
+        "cells": 57,
+        "isolated": false
+      },
+      {
+        "id": 13,
+        "cells": 54,
+        "isolated": false
+      },
+      {
+        "id": 14,
+        "cells": 52,
+        "isolated": false
+      },
+      {
+        "id": 15,
+        "cells": 45,
+        "isolated": false
+      },
+      {
+        "id": 16,
+        "cells": 43,
+        "isolated": false
+      },
+      {
+        "id": 17,
+        "cells": 41,
+        "isolated": false
+      },
+      {
+        "id": 18,
+        "cells": 41,
+        "isolated": false
+      },
+      {
+        "id": 19,
+        "cells": 40,
+        "isolated": false
+      },
+      {
+        "id": 20,
+        "cells": 40,
+        "isolated": false
+      },
+      {
+        "id": 21,
+        "cells": 35,
+        "isolated": false
+      },
+      {
+        "id": 22,
+        "cells": 33,
+        "isolated": false
+      },
+      {
+        "id": 23,
+        "cells": 31,
+        "isolated": false
+      },
+      {
+        "id": 24,
+        "cells": 28,
+        "isolated": false
+      },
+      {
+        "id": 25,
+        "cells": 27,
+        "isolated": false
+      },
+      {
+        "id": 26,
+        "cells": 27,
+        "isolated": false
+      },
+      {
+        "id": 27,
+        "cells": 25,
+        "isolated": false
+      },
+      {
+        "id": 28,
+        "cells": 20,
+        "isolated": false
+      },
+      {
+        "id": 29,
+        "cells": 19,
+        "isolated": false
+      },
+      {
+        "id": 30,
+        "cells": 19,
+        "isolated": false
+      },
+      {
+        "id": 31,
+        "cells": 18,
+        "isolated": false
+      },
+      {
+        "id": 32,
+        "cells": 17,
+        "isolated": false
+      },
+      {
+        "id": 33,
+        "cells": 17,
+        "isolated": false
+      },
+      {
+        "id": 34,
+        "cells": 16,
+        "isolated": false
+      },
+      {
+        "id": 35,
+        "cells": 16,
+        "isolated": false
+      },
+      {
+        "id": 36,
+        "cells": 16,
+        "isolated": false
+      },
+      {
+        "id": 37,
+        "cells": 16,
+        "isolated": false
+      },
+      {
+        "id": 38,
+        "cells": 14,
+        "isolated": false
+      },
+      {
+        "id": 39,
+        "cells": 14,
+        "isolated": false
+      },
+      {
+        "id": 40,
+        "cells": 13,
+        "isolated": false
+      },
+      {
+        "id": 41,
+        "cells": 13,
+        "isolated": false
+      },
+      {
+        "id": 42,
+        "cells": 13,
+        "isolated": false
+      },
+      {
+        "id": 43,
+        "cells": 11,
+        "isolated": false
+      },
+      {
+        "id": 44,
+        "cells": 11,
+        "isolated": false
+      },
+      {
+        "id": 45,
+        "cells": 11,
+        "isolated": false
+      },
+      {
+        "id": 46,
+        "cells": 11,
+        "isolated": false
+      },
+      {
+        "id": 47,
+        "cells": 10,
+        "isolated": true
+      },
+      {
+        "id": 48,
+        "cells": 10,
+        "isolated": true
+      },
+      {
+        "id": 49,
+        "cells": 10,
+        "isolated": true
+      },
+      {
+        "id": 50,
+        "cells": 10,
+        "isolated": true
+      },
+      {
+        "id": 51,
+        "cells": 7,
+        "isolated": true
+      },
+      {
+        "id": 52,
+        "cells": 6,
+        "isolated": true
+      },
+      {
+        "id": 53,
+        "cells": 4,
+        "isolated": true
+      },
+      {
+        "id": 54,
+        "cells": 4,
+        "isolated": true
+      },
+      {
+        "id": 55,
+        "cells": 4,
+        "isolated": true
+      },
+      {
+        "id": 56,
+        "cells": 4,
+        "isolated": true
+      },
+      {
+        "id": 57,
+        "cells": 3,
+        "isolated": true
+      },
+      {
+        "id": 58,
+        "cells": 3,
+        "isolated": true
+      },
+      {
+        "id": 59,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 60,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 61,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 62,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 63,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 64,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 65,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 66,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 67,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 68,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 69,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 70,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 71,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 72,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 73,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 74,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 75,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 76,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 77,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 78,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 79,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 80,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 81,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 82,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 83,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 84,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 85,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 86,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 87,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 88,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 89,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 90,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 91,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 92,
+        "cells": 2,
+        "isolated": true
+      },
+      {
+        "id": 93,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 94,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 95,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 96,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 97,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 98,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 99,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 100,
+        "cells": 1,
+        "isolated": true
+      },
+      {
+        "id": 101,
+        "cells": 1,
+        "isolated": true
+      }
+    ],
+    "componentCount": 102,
+    "navigableCells": 6644,
+    "isolatedComponents": 55,
+    "depot": 115940,
+    "depotComponent": 1,
+    "depotReachableCells": 1321,
+    "entrances": [
+      {
+        "id": "entrance-buildings-420367",
+        "buildingId": "buildings-420367",
+        "index": 53970,
+        "buildingIndex": 52787,
+        "position": {
+          "x": 250,
+          "y": 136
+        },
+        "buildingPosition": {
+          "x": 252,
+          "y": 133
+        },
+        "edgeLocalMeters": [
+          252.276,
+          281.778
+        ],
+        "distanceToFootprintMeters": 3.728,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 73,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-825952",
+        "buildingId": "buildings-825952",
+        "index": 105988,
+        "buildingIndex": 106383,
+        "position": {
+          "x": 128,
+          "y": 268
+        },
+        "buildingPosition": {
+          "x": 128,
+          "y": 269
+        },
+        "edgeLocalMeters": [
+          128.179,
+          145.901
+        ],
+        "distanceToFootprintMeters": 0.68,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 6,
+        "clearanceMeters": 0.67,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-329788",
+        "buildingId": "buildings-329788",
+        "index": 115940,
+        "buildingIndex": 114757,
+        "position": {
+          "x": 205,
+          "y": 293
+        },
+        "buildingPosition": {
+          "x": 207,
+          "y": 290
+        },
+        "edgeLocalMeters": [
+          207.255,
+          124.718
+        ],
+        "distanceToFootprintMeters": 3.665,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.67,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-996040",
+        "buildingId": "buildings-996040",
+        "index": 78544,
+        "buildingIndex": 79333,
+        "position": {
+          "x": 334,
+          "y": 198
+        },
+        "buildingPosition": {
+          "x": 333,
+          "y": 200
+        },
+        "edgeLocalMeters": [
+          333.441,
+          214.547
+        ],
+        "distanceToFootprintMeters": 2.222,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 10,
+        "clearanceMeters": 0.66,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-427691",
+        "buildingId": "buildings-427691",
+        "index": 65082,
+        "buildingIndex": 63899,
+        "position": {
+          "x": 302,
+          "y": 164
+        },
+        "buildingPosition": {
+          "x": 304,
+          "y": 161
+        },
+        "edgeLocalMeters": [
+          304.207,
+          253.652
+        ],
+        "distanceToFootprintMeters": 3.584,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 49,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-498580",
+        "buildingId": "buildings-498580",
+        "index": 72057,
+        "buildingIndex": 70874,
+        "position": {
+          "x": 167,
+          "y": 182
+        },
+        "buildingPosition": {
+          "x": 169,
+          "y": 179
+        },
+        "edgeLocalMeters": [
+          169.253,
+          235.733
+        ],
+        "distanceToFootprintMeters": 3.678,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-650627",
+        "buildingId": "buildings-650627",
+        "index": 44811,
+        "buildingIndex": 45206,
+        "position": {
+          "x": 176,
+          "y": 113
+        },
+        "buildingPosition": {
+          "x": 176,
+          "y": 114
+        },
+        "edgeLocalMeters": [
+          176.076,
+          300.718
+        ],
+        "distanceToFootprintMeters": 0.889,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.79,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-201908",
+        "buildingId": "buildings-201908",
+        "index": 27121,
+        "buildingIndex": 27516,
+        "position": {
+          "x": 261,
+          "y": 68
+        },
+        "buildingPosition": {
+          "x": 261,
+          "y": 69
+        },
+        "edgeLocalMeters": [
+          261.151,
+          345.855
+        ],
+        "distanceToFootprintMeters": 0.733,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 20,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-405869",
+        "buildingId": "buildings-405869",
+        "index": 85520,
+        "buildingIndex": 85915,
+        "position": {
+          "x": 200,
+          "y": 216
+        },
+        "buildingPosition": {
+          "x": 200,
+          "y": 217
+        },
+        "edgeLocalMeters": [
+          200.159,
+          197.864
+        ],
+        "distanceToFootprintMeters": 0.721,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 18,
+        "clearanceMeters": 0.72,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-699432",
+        "buildingId": "buildings-699432",
+        "index": 48780,
+        "buildingIndex": 49174,
+        "position": {
+          "x": 195,
+          "y": 123
+        },
+        "buildingPosition": {
+          "x": 194,
+          "y": 124
+        },
+        "edgeLocalMeters": [
+          194.951,
+          290.487
+        ],
+        "distanceToFootprintMeters": 1.152,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 8,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-2725",
+        "buildingId": "buildings-2725",
+        "index": 64517,
+        "buildingIndex": 63334,
+        "position": {
+          "x": 132,
+          "y": 163
+        },
+        "buildingPosition": {
+          "x": 134,
+          "y": 160
+        },
+        "edgeLocalMeters": [
+          134.241,
+          254.712
+        ],
+        "distanceToFootprintMeters": 3.653,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-662354",
+        "buildingId": "buildings-662354",
+        "index": 16803,
+        "buildingIndex": 17198,
+        "position": {
+          "x": 213,
+          "y": 42
+        },
+        "buildingPosition": {
+          "x": 213,
+          "y": 43
+        },
+        "edgeLocalMeters": [
+          213.15,
+          371.853
+        ],
+        "distanceToFootprintMeters": 0.736,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 19,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-277307",
+        "buildingId": "buildings-277307",
+        "index": 22359,
+        "buildingIndex": 22754,
+        "position": {
+          "x": 239,
+          "y": 56
+        },
+        "buildingPosition": {
+          "x": 239,
+          "y": 57
+        },
+        "edgeLocalMeters": [
+          239.115,
+          357.79
+        ],
+        "distanceToFootprintMeters": 0.808,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 45,
+        "clearanceMeters": 0.8,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-98967",
+        "buildingId": "buildings-98967",
+        "index": 34661,
+        "buildingIndex": 35056,
+        "position": {
+          "x": 296,
+          "y": 87
+        },
+        "buildingPosition": {
+          "x": 296,
+          "y": 88
+        },
+        "edgeLocalMeters": [
+          296.169,
+          326.889
+        ],
+        "distanceToFootprintMeters": 0.695,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 23,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-342940",
+        "buildingId": "buildings-342940",
+        "index": 142765,
+        "buildingIndex": 141581,
+        "position": {
+          "x": 170,
+          "y": 361
+        },
+        "buildingPosition": {
+          "x": 171,
+          "y": 358
+        },
+        "edgeLocalMeters": [
+          171.915,
+          56.145
+        ],
+        "distanceToFootprintMeters": 3,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.72,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-247203",
+        "buildingId": "buildings-247203",
+        "index": 64883,
+        "buildingIndex": 65278,
+        "position": {
+          "x": 103,
+          "y": 164
+        },
+        "buildingPosition": {
+          "x": 103,
+          "y": 165
+        },
+        "edgeLocalMeters": [
+          103.176,
+          249.896
+        ],
+        "distanceToFootprintMeters": 0.685,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.68,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-696681",
+        "buildingId": "buildings-696681",
+        "index": 56351,
+        "buildingIndex": 55168,
+        "position": {
+          "x": 261,
+          "y": 142
+        },
+        "buildingPosition": {
+          "x": 263,
+          "y": 139
+        },
+        "edgeLocalMeters": [
+          263.293,
+          275.811
+        ],
+        "distanceToFootprintMeters": 3.765,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 55,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-498377",
+        "buildingId": "buildings-498377",
+        "index": 29502,
+        "buildingIndex": 29897,
+        "position": {
+          "x": 272,
+          "y": 74
+        },
+        "buildingPosition": {
+          "x": 272,
+          "y": 75
+        },
+        "edgeLocalMeters": [
+          272.168,
+          339.888
+        ],
+        "distanceToFootprintMeters": 0.696,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 20,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-713745",
+        "buildingId": "buildings-713745",
+        "index": 52779,
+        "buildingIndex": 51200,
+        "position": {
+          "x": 244,
+          "y": 133
+        },
+        "buildingPosition": {
+          "x": 245,
+          "y": 129
+        },
+        "edgeLocalMeters": [
+          245.892,
+          285.236
+        ],
+        "distanceToFootprintMeters": 3.987,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 70,
+        "clearanceMeters": 0.9,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-722947",
+        "buildingId": "buildings-722947",
+        "index": 17994,
+        "buildingIndex": 18389,
+        "position": {
+          "x": 219,
+          "y": 45
+        },
+        "buildingPosition": {
+          "x": 219,
+          "y": 46
+        },
+        "edgeLocalMeters": [
+          219.045,
+          368.66
+        ],
+        "distanceToFootprintMeters": 0.955,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 19,
+        "clearanceMeters": 0.95,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-1108321",
+        "buildingId": "buildings-1108321",
+        "index": 112606,
+        "buildingIndex": 111817,
+        "position": {
+          "x": 31,
+          "y": 285
+        },
+        "buildingPosition": {
+          "x": 32,
+          "y": 283
+        },
+        "edgeLocalMeters": [
+          32.415,
+          131.211
+        ],
+        "distanceToFootprintMeters": 1.94,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.75,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-256941",
+        "buildingId": "buildings-256941",
+        "index": 30296,
+        "buildingIndex": 30691,
+        "position": {
+          "x": 276,
+          "y": 76
+        },
+        "buildingPosition": {
+          "x": 276,
+          "y": 77
+        },
+        "edgeLocalMeters": [
+          276.099,
+          337.759
+        ],
+        "distanceToFootprintMeters": 0.843,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 12,
+        "clearanceMeters": 0.84,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-307919",
+        "buildingId": "buildings-307919",
+        "index": 24740,
+        "buildingIndex": 25135,
+        "position": {
+          "x": 250,
+          "y": 62
+        },
+        "buildingPosition": {
+          "x": 250,
+          "y": 63
+        },
+        "edgeLocalMeters": [
+          250.133,
+          351.822
+        ],
+        "distanceToFootprintMeters": 0.771,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 28,
+        "clearanceMeters": 0.77,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-694829",
+        "buildingId": "buildings-694829",
+        "index": 79597,
+        "buildingIndex": 78414,
+        "position": {
+          "x": 202,
+          "y": 201
+        },
+        "buildingPosition": {
+          "x": 204,
+          "y": 198
+        },
+        "edgeLocalMeters": [
+          204.265,
+          216.755
+        ],
+        "distanceToFootprintMeters": 3.703,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 35,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-414190",
+        "buildingId": "buildings-414190",
+        "index": 25931,
+        "buildingIndex": 26326,
+        "position": {
+          "x": 256,
+          "y": 65
+        },
+        "buildingPosition": {
+          "x": 256,
+          "y": 66
+        },
+        "edgeLocalMeters": [
+          256.028,
+          348.629
+        ],
+        "distanceToFootprintMeters": 0.99,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 46,
+        "clearanceMeters": 0.99,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-135305",
+        "buildingId": "buildings-135305",
+        "index": 53573,
+        "buildingIndex": 52390,
+        "position": {
+          "x": 248,
+          "y": 135
+        },
+        "buildingPosition": {
+          "x": 250,
+          "y": 132
+        },
+        "edgeLocalMeters": [
+          250.31,
+          282.843
+        ],
+        "distanceToFootprintMeters": 3.801,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 72,
+        "clearanceMeters": 0.76,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-65971",
+        "buildingId": "buildings-65971",
+        "index": 52749,
+        "buildingIndex": 53143,
+        "position": {
+          "x": 214,
+          "y": 133
+        },
+        "buildingPosition": {
+          "x": 213,
+          "y": 134
+        },
+        "edgeLocalMeters": [
+          213.826,
+          280.256
+        ],
+        "distanceToFootprintMeters": 1.415,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 8,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-233764",
+        "buildingId": "buildings-233764",
+        "index": 125304,
+        "buildingIndex": 124515,
+        "position": {
+          "x": 89,
+          "y": 317
+        },
+        "buildingPosition": {
+          "x": 90,
+          "y": 315
+        },
+        "edgeLocalMeters": [
+          90.628,
+          99.609
+        ],
+        "distanceToFootprintMeters": 2.391,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-669234",
+        "buildingId": "buildings-669234",
+        "index": 14819,
+        "buildingIndex": 15214,
+        "position": {
+          "x": 204,
+          "y": 37
+        },
+        "buildingPosition": {
+          "x": 204,
+          "y": 38
+        },
+        "edgeLocalMeters": [
+          204.097,
+          376.756
+        ],
+        "distanceToFootprintMeters": 0.846,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 24,
+        "clearanceMeters": 0.84,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-524279",
+        "buildingId": "buildings-524279",
+        "index": 27915,
+        "buildingIndex": 28310,
+        "position": {
+          "x": 265,
+          "y": 70
+        },
+        "buildingPosition": {
+          "x": 265,
+          "y": 71
+        },
+        "edgeLocalMeters": [
+          265.355,
+          343.578
+        ],
+        "distanceToFootprintMeters": 0.933,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 20,
+        "clearanceMeters": 0.87,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-840354",
+        "buildingId": "buildings-840354",
+        "index": 147131,
+        "buildingIndex": 146342,
+        "position": {
+          "x": 191,
+          "y": 372
+        },
+        "buildingPosition": {
+          "x": 192,
+          "y": 370
+        },
+        "edgeLocalMeters": [
+          192.82,
+          44.968
+        ],
+        "distanceToFootprintMeters": 2.798,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-253867",
+        "buildingId": "buildings-253867",
+        "index": 106552,
+        "buildingIndex": 106947,
+        "position": {
+          "x": 297,
+          "y": 269
+        },
+        "buildingPosition": {
+          "x": 297,
+          "y": 270
+        },
+        "edgeLocalMeters": [
+          297.151,
+          144.859
+        ],
+        "distanceToFootprintMeters": 0.73,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.65,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-237234",
+        "buildingId": "buildings-237234",
+        "index": 48019,
+        "buildingIndex": 47232,
+        "position": {
+          "x": 224,
+          "y": 121
+        },
+        "buildingPosition": {
+          "x": 227,
+          "y": 119
+        },
+        "edgeLocalMeters": [
+          227.348,
+          295.279
+        ],
+        "distanceToFootprintMeters": 3.358,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 14,
+        "clearanceMeters": 0.82,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-869292",
+        "buildingId": "buildings-869292",
+        "index": 14025,
+        "buildingIndex": 14420,
+        "position": {
+          "x": 200,
+          "y": 35
+        },
+        "buildingPosition": {
+          "x": 200,
+          "y": 36
+        },
+        "edgeLocalMeters": [
+          200.167,
+          378.885
+        ],
+        "distanceToFootprintMeters": 0.7,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 24,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-664546",
+        "buildingId": "buildings-664546",
+        "index": 68654,
+        "buildingIndex": 67471,
+        "position": {
+          "x": 319,
+          "y": 173
+        },
+        "buildingPosition": {
+          "x": 321,
+          "y": 170
+        },
+        "edgeLocalMeters": [
+          321.12,
+          244.491
+        ],
+        "distanceToFootprintMeters": 3.402,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 3,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-135952",
+        "buildingId": "buildings-135952",
+        "index": 45605,
+        "buildingIndex": 46000,
+        "position": {
+          "x": 180,
+          "y": 115
+        },
+        "buildingPosition": {
+          "x": 180,
+          "y": 116
+        },
+        "edgeLocalMeters": [
+          180.006,
+          298.588
+        ],
+        "distanceToFootprintMeters": 1.037,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.85,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-328116",
+        "buildingId": "buildings-328116",
+        "index": 40874,
+        "buildingIndex": 39691,
+        "position": {
+          "x": 189,
+          "y": 103
+        },
+        "buildingPosition": {
+          "x": 191,
+          "y": 100
+        },
+        "edgeLocalMeters": [
+          191.292,
+          314.808
+        ],
+        "distanceToFootprintMeters": 3.762,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 34,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-722559",
+        "buildingId": "buildings-722559",
+        "index": 70836,
+        "buildingIndex": 71231,
+        "position": {
+          "x": 131,
+          "y": 179
+        },
+        "buildingPosition": {
+          "x": 131,
+          "y": 180
+        },
+        "edgeLocalMeters": [
+          131.167,
+          234.879
+        ],
+        "distanceToFootprintMeters": 0.705,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 11,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-23781",
+        "buildingId": "buildings-23781",
+        "index": 21962,
+        "buildingIndex": 22357,
+        "position": {
+          "x": 237,
+          "y": 55
+        },
+        "buildingPosition": {
+          "x": 237,
+          "y": 56
+        },
+        "edgeLocalMeters": [
+          237.15,
+          358.854
+        ],
+        "distanceToFootprintMeters": 0.735,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 45,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-824665",
+        "buildingId": "buildings-824665",
+        "index": 73782,
+        "buildingIndex": 74177,
+        "position": {
+          "x": 312,
+          "y": 186
+        },
+        "buildingPosition": {
+          "x": 312,
+          "y": 187
+        },
+        "edgeLocalMeters": [
+          312.095,
+          227.753
+        ],
+        "distanceToFootprintMeters": 0.849,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 10,
+        "clearanceMeters": 0.71,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-232774",
+        "buildingId": "buildings-232774",
+        "index": 96860,
+        "buildingIndex": 97255,
+        "position": {
+          "x": 85,
+          "y": 245
+        },
+        "buildingPosition": {
+          "x": 85,
+          "y": 246
+        },
+        "edgeLocalMeters": [
+          85.176,
+          168.894
+        ],
+        "distanceToFootprintMeters": 0.687,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 6,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-473163",
+        "buildingId": "buildings-473163",
+        "index": 97213,
+        "buildingIndex": 97610,
+        "position": {
+          "x": 43,
+          "y": 246
+        },
+        "buildingPosition": {
+          "x": 45,
+          "y": 247
+        },
+        "edgeLocalMeters": [
+          45.977,
+          167.175
+        ],
+        "distanceToFootprintMeters": 2.809,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-251988",
+        "buildingId": "buildings-251988",
+        "index": 113162,
+        "buildingIndex": 111979,
+        "position": {
+          "x": 192,
+          "y": 286
+        },
+        "buildingPosition": {
+          "x": 194,
+          "y": 283
+        },
+        "edgeLocalMeters": [
+          194.292,
+          131.787
+        ],
+        "distanceToFootprintMeters": 3.744,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.68,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-61915",
+        "buildingId": "buildings-61915",
+        "index": 39820,
+        "buildingIndex": 40215,
+        "position": {
+          "x": 320,
+          "y": 100
+        },
+        "buildingPosition": {
+          "x": 320,
+          "y": 101
+        },
+        "edgeLocalMeters": [
+          320.17,
+          313.89
+        ],
+        "distanceToFootprintMeters": 0.694,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 3,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-290614",
+        "buildingId": "buildings-290614",
+        "index": 116815,
+        "buildingIndex": 116418,
+        "position": {
+          "x": 290,
+          "y": 295
+        },
+        "buildingPosition": {
+          "x": 288,
+          "y": 294
+        },
+        "edgeLocalMeters": [
+          288.409,
+          120.348
+        ],
+        "distanceToFootprintMeters": 2.257,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.83,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-807205",
+        "buildingId": "buildings-807205",
+        "index": 42598,
+        "buildingIndex": 42993,
+        "position": {
+          "x": 333,
+          "y": 107
+        },
+        "buildingPosition": {
+          "x": 333,
+          "y": 108
+        },
+        "edgeLocalMeters": [
+          333.152,
+          306.858
+        ],
+        "distanceToFootprintMeters": 0.73,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 3,
+        "clearanceMeters": 0.72,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-278222",
+        "buildingId": "buildings-278222",
+        "index": 57908,
+        "buildingIndex": 58303,
+        "position": {
+          "x": 238,
+          "y": 146
+        },
+        "buildingPosition": {
+          "x": 238,
+          "y": 147
+        },
+        "edgeLocalMeters": [
+          238.142,
+          267.84
+        ],
+        "distanceToFootprintMeters": 0.751,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 25,
+        "clearanceMeters": 0.71,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-137763",
+        "buildingId": "buildings-137763",
+        "index": 87534,
+        "buildingIndex": 86351,
+        "position": {
+          "x": 239,
+          "y": 221
+        },
+        "buildingPosition": {
+          "x": 241,
+          "y": 218
+        },
+        "edgeLocalMeters": [
+          241.241,
+          196.712
+        ],
+        "distanceToFootprintMeters": 3.654,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 30,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-48550",
+        "buildingId": "buildings-48550",
+        "index": 95441,
+        "buildingIndex": 95836,
+        "position": {
+          "x": 246,
+          "y": 241
+        },
+        "buildingPosition": {
+          "x": 246,
+          "y": 242
+        },
+        "edgeLocalMeters": [
+          246.072,
+          172.715
+        ],
+        "distanceToFootprintMeters": 0.894,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.7,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-8054",
+        "buildingId": "buildings-8054",
+        "index": 46567,
+        "buildingIndex": 46962,
+        "position": {
+          "x": 352,
+          "y": 117
+        },
+        "buildingPosition": {
+          "x": 352,
+          "y": 118
+        },
+        "edgeLocalMeters": [
+          352.031,
+          296.634
+        ],
+        "distanceToFootprintMeters": 0.985,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 3,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-33183",
+        "buildingId": "buildings-33183",
+        "index": 90709,
+        "buildingIndex": 89526,
+        "position": {
+          "x": 254,
+          "y": 229
+        },
+        "buildingPosition": {
+          "x": 256,
+          "y": 226
+        },
+        "edgeLocalMeters": [
+          256.186,
+          188.611
+        ],
+        "distanceToFootprintMeters": 3.539,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 5,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-517689",
+        "buildingId": "buildings-517689",
+        "index": 42430,
+        "buildingIndex": 42825,
+        "position": {
+          "x": 165,
+          "y": 107
+        },
+        "buildingPosition": {
+          "x": 165,
+          "y": 108
+        },
+        "edgeLocalMeters": [
+          165.06,
+          306.689
+        ],
+        "distanceToFootprintMeters": 0.922,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.92,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-119361",
+        "buildingId": "buildings-119361",
+        "index": 19978,
+        "buildingIndex": 20373,
+        "position": {
+          "x": 228,
+          "y": 50
+        },
+        "buildingPosition": {
+          "x": 228,
+          "y": 51
+        },
+        "edgeLocalMeters": [
+          228.192,
+          363.706
+        ],
+        "distanceToFootprintMeters": 0.852,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 32,
+        "clearanceMeters": 0.84,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-788063",
+        "buildingId": "buildings-788063",
+        "index": 63067,
+        "buildingIndex": 63462,
+        "position": {
+          "x": 262,
+          "y": 159
+        },
+        "buildingPosition": {
+          "x": 262,
+          "y": 160
+        },
+        "edgeLocalMeters": [
+          262.138,
+          254.833
+        ],
+        "distanceToFootprintMeters": 0.759,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 42,
+        "clearanceMeters": 0.71,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-701955",
+        "buildingId": "buildings-701955",
+        "index": 90510,
+        "buildingIndex": 90905,
+        "position": {
+          "x": 55,
+          "y": 229
+        },
+        "buildingPosition": {
+          "x": 55,
+          "y": 230
+        },
+        "edgeLocalMeters": [
+          55.407,
+          184.811
+        ],
+        "distanceToFootprintMeters": 0.695,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-573273",
+        "buildingId": "buildings-573273",
+        "index": 79567,
+        "buildingIndex": 79962,
+        "position": {
+          "x": 172,
+          "y": 201
+        },
+        "buildingPosition": {
+          "x": 172,
+          "y": 202
+        },
+        "edgeLocalMeters": [
+          172.168,
+          212.881
+        ],
+        "distanceToFootprintMeters": 0.702,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 13,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-756948",
+        "buildingId": "buildings-756948",
+        "index": 93060,
+        "buildingIndex": 93455,
+        "position": {
+          "x": 235,
+          "y": 235
+        },
+        "buildingPosition": {
+          "x": 235,
+          "y": 236
+        },
+        "edgeLocalMeters": [
+          235.072,
+          178.715
+        ],
+        "distanceToFootprintMeters": 0.895,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 33,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-840397",
+        "buildingId": "buildings-840397",
+        "index": 8866,
+        "buildingIndex": 9261,
+        "position": {
+          "x": 176,
+          "y": 22
+        },
+        "buildingPosition": {
+          "x": 176,
+          "y": 23
+        },
+        "edgeLocalMeters": [
+          176.166,
+          391.884
+        ],
+        "distanceToFootprintMeters": 0.701,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 43,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-308336",
+        "buildingId": "buildings-308336",
+        "index": 84756,
+        "buildingIndex": 83573,
+        "position": {
+          "x": 226,
+          "y": 214
+        },
+        "buildingPosition": {
+          "x": 228,
+          "y": 211
+        },
+        "edgeLocalMeters": [
+          228.261,
+          203.748
+        ],
+        "distanceToFootprintMeters": 3.695,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 37,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-318289",
+        "buildingId": "buildings-318289",
+        "index": 47590,
+        "buildingIndex": 47984,
+        "position": {
+          "x": 190,
+          "y": 120
+        },
+        "buildingPosition": {
+          "x": 189,
+          "y": 121
+        },
+        "edgeLocalMeters": [
+          189.83,
+          293.263
+        ],
+        "distanceToFootprintMeters": 1.407,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 8,
+        "clearanceMeters": 1,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-746191",
+        "buildingId": "buildings-746191",
+        "index": 72635,
+        "buildingIndex": 72238,
+        "position": {
+          "x": 350,
+          "y": 183
+        },
+        "buildingPosition": {
+          "x": 348,
+          "y": 182
+        },
+        "edgeLocalMeters": [
+          348.886,
+          232.374
+        ],
+        "distanceToFootprintMeters": 1.836,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 3,
+        "clearanceMeters": 0.67,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-69819",
+        "buildingId": "buildings-69819",
+        "index": 115513,
+        "buildingIndex": 115908,
+        "position": {
+          "x": 173,
+          "y": 292
+        },
+        "buildingPosition": {
+          "x": 173,
+          "y": 293
+        },
+        "edgeLocalMeters": [
+          173.154,
+          121.853
+        ],
+        "distanceToFootprintMeters": 0.734,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 7,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-226622",
+        "buildingId": "buildings-226622",
+        "index": 100035,
+        "buildingIndex": 100430,
+        "position": {
+          "x": 100,
+          "y": 253
+        },
+        "buildingPosition": {
+          "x": 100,
+          "y": 254
+        },
+        "edgeLocalMeters": [
+          100.168,
+          160.878
+        ],
+        "distanceToFootprintMeters": 0.705,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 6,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-389621",
+        "buildingId": "buildings-389621",
+        "index": 71004,
+        "buildingIndex": 71399,
+        "position": {
+          "x": 299,
+          "y": 179
+        },
+        "buildingPosition": {
+          "x": 299,
+          "y": 180
+        },
+        "edgeLocalMeters": [
+          299.115,
+          234.789
+        ],
+        "distanceToFootprintMeters": 0.808,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 21,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-273680",
+        "buildingId": "buildings-273680",
+        "index": 24343,
+        "buildingIndex": 24738,
+        "position": {
+          "x": 248,
+          "y": 61
+        },
+        "buildingPosition": {
+          "x": 248,
+          "y": 62
+        },
+        "edgeLocalMeters": [
+          248.168,
+          352.887
+        ],
+        "distanceToFootprintMeters": 0.697,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 28,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-435161",
+        "buildingId": "buildings-435161",
+        "index": 50368,
+        "buildingIndex": 50762,
+        "position": {
+          "x": 203,
+          "y": 127
+        },
+        "buildingPosition": {
+          "x": 202,
+          "y": 128
+        },
+        "edgeLocalMeters": [
+          202.834,
+          286.214
+        ],
+        "distanceToFootprintMeters": 1.448,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 8,
+        "clearanceMeters": 0.87,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-237366",
+        "buildingId": "buildings-237366",
+        "index": 46399,
+        "buildingIndex": 46794,
+        "position": {
+          "x": 184,
+          "y": 117
+        },
+        "buildingPosition": {
+          "x": 184,
+          "y": 118
+        },
+        "edgeLocalMeters": [
+          184.141,
+          296.347
+        ],
+        "distanceToFootprintMeters": 1.208,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.91,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-475622",
+        "buildingId": "buildings-475622",
+        "index": 59129,
+        "buildingIndex": 57946,
+        "position": {
+          "x": 274,
+          "y": 149
+        },
+        "buildingPosition": {
+          "x": 276,
+          "y": 146
+        },
+        "edgeLocalMeters": [
+          276.276,
+          268.779
+        ],
+        "distanceToFootprintMeters": 3.729,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 48,
+        "clearanceMeters": 0.65,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-697571",
+        "buildingId": "buildings-697571",
+        "index": 44017,
+        "buildingIndex": 44412,
+        "position": {
+          "x": 172,
+          "y": 111
+        },
+        "buildingPosition": {
+          "x": 172,
+          "y": 112
+        },
+        "edgeLocalMeters": [
+          172.147,
+          302.848
+        ],
+        "distanceToFootprintMeters": 0.741,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-512946",
+        "buildingId": "buildings-512946",
+        "index": 155863,
+        "buildingIndex": 155074,
+        "position": {
+          "x": 233,
+          "y": 394
+        },
+        "buildingPosition": {
+          "x": 234,
+          "y": 392
+        },
+        "edgeLocalMeters": [
+          234.629,
+          22.612
+        ],
+        "distanceToFootprintMeters": 2.395,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.78,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-477154",
+        "buildingId": "buildings-477154",
+        "index": 55954,
+        "buildingIndex": 54771,
+        "position": {
+          "x": 259,
+          "y": 141
+        },
+        "buildingPosition": {
+          "x": 261,
+          "y": 138
+        },
+        "edgeLocalMeters": [
+          261.328,
+          276.875
+        ],
+        "distanceToFootprintMeters": 3.839,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 77,
+        "clearanceMeters": 0.77,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-572238",
+        "buildingId": "buildings-572238",
+        "index": 49574,
+        "buildingIndex": 49968,
+        "position": {
+          "x": 199,
+          "y": 125
+        },
+        "buildingPosition": {
+          "x": 198,
+          "y": 126
+        },
+        "edgeLocalMeters": [
+          198.88,
+          288.357
+        ],
+        "distanceToFootprintMeters": 1.3,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 8,
+        "clearanceMeters": 0.77,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-469886",
+        "buildingId": "buildings-469886",
+        "index": 60289,
+        "buildingIndex": 60684,
+        "position": {
+          "x": 249,
+          "y": 152
+        },
+        "buildingPosition": {
+          "x": 249,
+          "y": 153
+        },
+        "edgeLocalMeters": [
+          249.158,
+          261.869
+        ],
+        "distanceToFootprintMeters": 0.718,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 25,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-295755",
+        "buildingId": "buildings-295755",
+        "index": 65448,
+        "buildingIndex": 65843,
+        "position": {
+          "x": 273,
+          "y": 165
+        },
+        "buildingPosition": {
+          "x": 273,
+          "y": 166
+        },
+        "edgeLocalMeters": [
+          273.154,
+          248.861
+        ],
+        "distanceToFootprintMeters": 0.726,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 15,
+        "clearanceMeters": 0.66,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-580343",
+        "buildingId": "buildings-580343",
+        "index": 19184,
+        "buildingIndex": 19579,
+        "position": {
+          "x": 224,
+          "y": 48
+        },
+        "buildingPosition": {
+          "x": 224,
+          "y": 49
+        },
+        "edgeLocalMeters": [
+          224.167,
+          365.886
+        ],
+        "distanceToFootprintMeters": 0.699,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 19,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-90147",
+        "buildingId": "buildings-90147",
+        "index": 69279,
+        "buildingIndex": 68096,
+        "position": {
+          "x": 154,
+          "y": 175
+        },
+        "buildingPosition": {
+          "x": 156,
+          "y": 172
+        },
+        "edgeLocalMeters": [
+          156.272,
+          242.77
+        ],
+        "distanceToFootprintMeters": 3.719,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.72,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-884",
+        "buildingId": "buildings-884",
+        "index": 32280,
+        "buildingIndex": 32675,
+        "position": {
+          "x": 285,
+          "y": 81
+        },
+        "buildingPosition": {
+          "x": 285,
+          "y": 82
+        },
+        "edgeLocalMeters": [
+          285.151,
+          332.856
+        ],
+        "distanceToFootprintMeters": 0.732,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 12,
+        "clearanceMeters": 0.73,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-126262",
+        "buildingId": "buildings-126262",
+        "index": 82345,
+        "buildingIndex": 82740,
+        "position": {
+          "x": 185,
+          "y": 208
+        },
+        "buildingPosition": {
+          "x": 185,
+          "y": 209
+        },
+        "edgeLocalMeters": [
+          185.179,
+          205.901
+        ],
+        "distanceToFootprintMeters": 0.68,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 13,
+        "clearanceMeters": 0.67,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-301350",
+        "buildingId": "buildings-301350",
+        "index": 76163,
+        "buildingIndex": 76557,
+        "position": {
+          "x": 323,
+          "y": 192
+        },
+        "buildingPosition": {
+          "x": 322,
+          "y": 193
+        },
+        "edgeLocalMeters": [
+          322.729,
+          221.989
+        ],
+        "distanceToFootprintMeters": 0.925,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 10,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-317463",
+        "buildingId": "buildings-317463",
+        "index": 123480,
+        "buildingIndex": 122297,
+        "position": {
+          "x": 240,
+          "y": 312
+        },
+        "buildingPosition": {
+          "x": 242,
+          "y": 309
+        },
+        "edgeLocalMeters": [
+          242.218,
+          105.65
+        ],
+        "distanceToFootprintMeters": 3.588,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.67,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-272267",
+        "buildingId": "buildings-272267",
+        "index": 118321,
+        "buildingIndex": 117138,
+        "position": {
+          "x": 216,
+          "y": 299
+        },
+        "buildingPosition": {
+          "x": 218,
+          "y": 296
+        },
+        "edgeLocalMeters": [
+          218.255,
+          118.718
+        ],
+        "distanceToFootprintMeters": 3.666,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.69,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-683185",
+        "buildingId": "buildings-683185",
+        "index": 55008,
+        "buildingIndex": 55009,
+        "position": {
+          "x": 103,
+          "y": 139
+        },
+        "buildingPosition": {
+          "x": 104,
+          "y": 139
+        },
+        "edgeLocalMeters": [
+          104.118,
+          275.165
+        ],
+        "distanceToFootprintMeters": 0.703,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-119426",
+        "buildingId": "buildings-119426",
+        "index": 121466,
+        "buildingIndex": 121861,
+        "position": {
+          "x": 201,
+          "y": 307
+        },
+        "buildingPosition": {
+          "x": 201,
+          "y": 308
+        },
+        "edgeLocalMeters": [
+          201.166,
+          106.875
+        ],
+        "distanceToFootprintMeters": 0.708,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 7,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-134248",
+        "buildingId": "buildings-134248",
+        "index": 41202,
+        "buildingIndex": 41203,
+        "position": {
+          "x": 122,
+          "y": 104
+        },
+        "buildingPosition": {
+          "x": 123,
+          "y": 104
+        },
+        "edgeLocalMeters": [
+          123.096,
+          310.177
+        ],
+        "distanceToFootprintMeters": 0.678,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 2,
+        "clearanceMeters": 0.67,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-543850",
+        "buildingId": "buildings-543850",
+        "index": 102447,
+        "buildingIndex": 101264,
+        "position": {
+          "x": 142,
+          "y": 259
+        },
+        "buildingPosition": {
+          "x": 144,
+          "y": 256
+        },
+        "edgeLocalMeters": [
+          144.405,
+          158.993
+        ],
+        "distanceToFootprintMeters": 3.979,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.67,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-394627",
+        "buildingId": "buildings-394627",
+        "index": 109163,
+        "buildingIndex": 109558,
+        "position": {
+          "x": 143,
+          "y": 276
+        },
+        "buildingPosition": {
+          "x": 143,
+          "y": 277
+        },
+        "edgeLocalMeters": [
+          143.171,
+          137.885
+        ],
+        "distanceToFootprintMeters": 0.698,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 6,
+        "clearanceMeters": 0.69,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-690193",
+        "buildingId": "buildings-690193",
+        "index": 133768,
+        "buildingIndex": 134163,
+        "position": {
+          "x": 258,
+          "y": 338
+        },
+        "buildingPosition": {
+          "x": 258,
+          "y": 339
+        },
+        "edgeLocalMeters": [
+          258.167,
+          75.878
+        ],
+        "distanceToFootprintMeters": 0.706,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 9,
+        "clearanceMeters": 0.7,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-510999",
+        "buildingId": "buildings-510999",
+        "index": 108003,
+        "buildingIndex": 106820,
+        "position": {
+          "x": 168,
+          "y": 273
+        },
+        "buildingPosition": {
+          "x": 170,
+          "y": 270
+        },
+        "edgeLocalMeters": [
+          170.33,
+          144.855
+        ],
+        "distanceToFootprintMeters": 3.822,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.65,
+        "problems": []
+      },
+      {
+        "id": "entrance-buildings-1059056",
+        "buildingId": "buildings-1059056",
+        "index": 73614,
+        "buildingIndex": 74009,
+        "position": {
+          "x": 144,
+          "y": 186
+        },
+        "buildingPosition": {
+          "x": 144,
+          "y": 187
+        },
+        "edgeLocalMeters": [
+          144.177,
+          227.899
+        ],
+        "distanceToFootprintMeters": 0.682,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 11,
+        "clearanceMeters": 0.68,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-97062",
+        "buildingId": "buildings-97062",
+        "index": 131653,
+        "buildingIndex": 130864,
+        "position": {
+          "x": 118,
+          "y": 333
+        },
+        "buildingPosition": {
+          "x": 119,
+          "y": 331
+        },
+        "edgeLocalMeters": [
+          119.833,
+          83.993
+        ],
+        "distanceToFootprintMeters": 2.827,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": false,
+        "component": 0,
+        "clearanceMeters": 0.67,
+        "problems": [
+          "Different pedestrian component from depot"
+        ]
+      },
+      {
+        "id": "entrance-buildings-160982",
+        "buildingId": "buildings-160982",
+        "index": 82226,
+        "buildingIndex": 82227,
+        "position": {
+          "x": 66,
+          "y": 208
+        },
+        "buildingPosition": {
+          "x": 67,
+          "y": 208
+        },
+        "edgeLocalMeters": [
+          67.102,
+          206.177
+        ],
+        "distanceToFootprintMeters": 0.683,
+        "inferred": true,
+        "status": "Candidate adjacent sidewalk access; not a surveyed entrance, gate or door.",
+        "valid": true,
+        "reachable": true,
+        "component": 1,
+        "clearanceMeters": 0.68,
+        "problems": []
+      }
+    ],
+    "buildingsWithoutAccess": [
+      {
+        "id": "buildings-233768",
+        "name": null,
+        "status": "No inferred robot-accessible entrance candidate; demand not represented."
+      },
+      {
+        "id": "buildings-514534",
+        "name": null,
+        "status": "No inferred robot-accessible entrance candidate; demand not represented."
+      },
+      {
+        "id": "buildings-747570",
+        "name": null,
+        "status": "No inferred robot-accessible entrance candidate; demand not represented."
+      },
+      {
+        "id": "buildings-850764",
+        "name": null,
+        "status": "No inferred robot-accessible entrance candidate; demand not represented."
+      },
+      {
+        "id": "buildings-418576",
+        "name": null,
+        "status": "No inferred robot-accessible entrance candidate; demand not represented."
+      }
+    ],
+    "reachableEntrances": 11,
+    "totalEntrances": 91,
+    "reachableEntrancePercent": 12.087912087912088,
+    "destinations": [
+      {
+        "id": "entrance-buildings-253867",
+        "index": 106552,
+        "reachable": true
+      },
+      {
+        "id": "entrance-buildings-251988",
+        "index": 113162,
+        "reachable": true
+      },
+      {
+        "id": "entrance-buildings-317463",
+        "index": 123480,
+        "reachable": true
+      },
+      {
+        "id": "entrance-buildings-543850",
+        "index": 102447,
+        "reachable": true
+      },
+      {
+        "id": "entrance-buildings-272267",
+        "index": 118321,
+        "reachable": true
+      }
+    ],
+    "reachableDestinations": 5,
+    "clearanceRestrictedCells": 2803,
+    "verifiedCrossingPolygons": 0,
+    "documentedCrossingPoints": 0,
+    "documentedRampPoints": 38,
+    "unverifiedCrossingCandidates": 22,
+    "networkClass": "verified-only-conservative",
+    "knowledgeBoundary": "Ground-truth designer diagnostic; never provided to robot perception or route planning."
+  },
+  "runs": [
+    {
+      "key": "1:baseline:baseline",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 1582,
+        "distanceMeters": 1582,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 4,
+        "totalPackages": 10,
+        "deliveredPackages": 9,
+        "remainingPackages": 1,
+        "completion": 0.9,
+        "fleetSize": 1,
+        "activeRobots": 1,
+        "activatedRobots": 1,
+        "elapsed": 1800,
+        "distance": 1582,
+        "workingTime": 1800.0000000002722,
+        "waitingTime": 416.5999999999849,
+        "replans": 130,
+        "returnTrips": 1,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 1334.3555555555556,
+        "cost": {
+          "activation": 20,
+          "movement": 316.40000000000003,
+          "work": 18.00000000000272,
+          "total": 354.40000000000276
+        },
+        "costPerDeliveredPackage": 39.377777777778086,
+        "explorationCoverage": 0.03410706115601647
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 164,
+            "y": 271
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-272267",
+          "goal": "entrance-buildings-272267",
+          "targetIndex": 118321,
+          "targetKnown": true,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": 81,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 259,
+          "frontiers": 8,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {
+            "E-2": {
+              "index": 107605,
+              "observedAt": 1800
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "E-2",
+              "type": "explorer",
+              "position": {
+                "x": 165,
+                "y": 272
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1073,
+            "initialPlans": 1,
+            "routinePlans": 237,
+            "unsuccessfulSearches": 796,
+            "unchangedRoutes": 0,
+            "goalTransitions": 6,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 130,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 106414,
+              "time": 1515.4,
+              "trip": 2
+            },
+            {
+              "index": 106415,
+              "time": 1516.2,
+              "trip": 2
+            },
+            {
+              "index": 106810,
+              "time": 1517,
+              "trip": 2
+            },
+            {
+              "index": 106811,
+              "time": 1518,
+              "trip": 2
+            },
+            {
+              "index": 106812,
+              "time": 1518.8,
+              "trip": 2
+            },
+            {
+              "index": 107207,
+              "time": 1519.6,
+              "trip": 2
+            },
+            {
+              "index": 107208,
+              "time": 1520.4,
+              "trip": 2
+            },
+            {
+              "index": 107209,
+              "time": 1541.2,
+              "trip": 2
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 1382.2,
+              "kind": "loading",
+              "explanation": "Loading 5 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0009",
+                "P0010"
+              ],
+              "duration": 10
+            },
+            {
+              "time": 1392.2,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order entrance-buildings-543850, entrance-buildings-272267 using baseline routing.",
+              "sequence": [
+                "entrance-buildings-543850",
+                "entrance-buildings-272267"
+              ]
+            },
+            {
+              "time": 1493.2,
+              "kind": "delivery",
+              "explanation": "Delivered 4 packages to entrance-buildings-543850; household 4/4.",
+              "householdId": "entrance-buildings-543850",
+              "packageIds": [
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0009"
+              ]
+            },
+            {
+              "time": 1520.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                108397,
+                108398,
+                108399
+              ]
+            },
+            {
+              "time": 1528.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1531.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1538.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1541.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            }
+          ],
+          "evidenceClassification": "Observed/remembered occupancy blocks a route that exists in private terrain memory"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 239,
+            "y": 237
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": null,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1579,
+            "initialPlans": 1,
+            "routinePlans": 203,
+            "unsuccessfulSearches": 915,
+            "unchangedRoutes": 429,
+            "goalTransitions": 2,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 14,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 94649,
+              "time": 1336.6,
+              "trip": 1
+            },
+            {
+              "index": 94648,
+              "time": 1337.6,
+              "trip": 1
+            },
+            {
+              "index": 94253,
+              "time": 1338.6,
+              "trip": 1
+            },
+            {
+              "index": 93858,
+              "time": 1339.6,
+              "trip": 1
+            },
+            {
+              "index": 93857,
+              "time": 1340.6,
+              "trip": 1
+            },
+            {
+              "index": 93856,
+              "time": 1341.6,
+              "trip": 1
+            },
+            {
+              "index": 93855,
+              "time": 1342.6,
+              "trip": 1
+            },
+            {
+              "index": 93854,
+              "time": 1343.6,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 165,
+            "y": 272
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 273,
+          "frontiers": 9,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "C-1",
+              "type": "courier",
+              "position": {
+                "x": 164,
+                "y": 271
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1171,
+            "initialPlans": 1,
+            "routinePlans": 171,
+            "unsuccessfulSearches": 519,
+            "unchangedRoutes": 436,
+            "goalTransitions": 2,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 18,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 107604,
+              "time": 1529.4,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1531.6,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1532.6,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1534.8,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1535.8,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1538,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1539,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1541.2,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "1:baseline:intelligent",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 2068,
+        "distanceMeters": 2068,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 1,
+        "totalPackages": 10,
+        "deliveredPackages": 2,
+        "remainingPackages": 8,
+        "completion": 0.2,
+        "fleetSize": 1,
+        "activeRobots": 1,
+        "activatedRobots": 1,
+        "elapsed": 1800,
+        "distance": 2068,
+        "workingTime": 1800.0000000002722,
+        "waitingTime": 56.40000000000026,
+        "replans": 16,
+        "returnTrips": 0,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 169.6,
+        "cost": {
+          "activation": 20,
+          "movement": 413.6,
+          "work": 18.00000000000272,
+          "total": 451.60000000000275
+        },
+        "costPerDeliveredPackage": 225.80000000000138,
+        "explorationCoverage": 0.03284428854659143
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 69,
+            "y": 196
+          },
+          "status": "Traveling · entrance-buildings-253867 · cargo 3/5",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 414,
+          "frontiers": 9,
+          "closedLinkFrontiers": 3,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 357,
+            "initialPlans": 1,
+            "routinePlans": 135,
+            "unsuccessfulSearches": 201,
+            "unchangedRoutes": 0,
+            "goalTransitions": 3,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 16,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 76308,
+              "time": 1794,
+              "trip": 1
+            },
+            {
+              "index": 76703,
+              "time": 1794.8,
+              "trip": 1
+            },
+            {
+              "index": 76702,
+              "time": 1795.6,
+              "trip": 1
+            },
+            {
+              "index": 77097,
+              "time": 1796.6,
+              "trip": 1
+            },
+            {
+              "index": 77096,
+              "time": 1797.4,
+              "trip": 1
+            },
+            {
+              "index": 77095,
+              "time": 1798.2,
+              "trip": 1
+            },
+            {
+              "index": 77094,
+              "time": 1799,
+              "trip": 1
+            },
+            {
+              "index": 77489,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 1293,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                119509,
+                119510,
+                119511
+              ]
+            },
+            {
+              "time": 1497.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                90936,
+                90937,
+                90938
+              ]
+            },
+            {
+              "time": 1530.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                86175,
+                86570,
+                86571
+              ]
+            },
+            {
+              "time": 1550.8,
+              "kind": "sequence",
+              "explanation": "entrance-buildings-253867 now has a lower estimated travel cost than entrance-buildings-317463; delivery sequence updated.",
+              "old": "entrance-buildings-317463",
+              "next": "entrance-buildings-253867",
+              "oldEstimate": {
+                "cost": 298,
+                "basis": "observed route"
+              },
+              "nextEstimate": {
+                "cost": 296,
+                "basis": "address Manhattan lower bound"
+              },
+              "observed": [
+                76700
+              ]
+            },
+            {
+              "time": 1677.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                69252,
+                69251,
+                68856
+              ]
+            },
+            {
+              "time": 1686.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68855,
+                68459
+              ]
+            },
+            {
+              "time": 1706,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68855
+              ]
+            },
+            {
+              "time": 1708,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68854
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 81,
+            "y": 175
+          },
+          "status": "Exploring unknown cells and landmarks",
+          "goal": "frontier",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 60,
+          "frontiers": 10,
+          "closedLinkFrontiers": 5,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 893,
+            "initialPlans": 1,
+            "routinePlans": 401,
+            "unsuccessfulSearches": 69,
+            "unchangedRoutes": 393,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 211,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 67233,
+              "time": 1792.8,
+              "trip": 1
+            },
+            {
+              "index": 67232,
+              "time": 1793.8,
+              "trip": 1
+            },
+            {
+              "index": 67231,
+              "time": 1794.8,
+              "trip": 1
+            },
+            {
+              "index": 67626,
+              "time": 1795.8,
+              "trip": 1
+            },
+            {
+              "index": 68021,
+              "time": 1796.8,
+              "trip": 1
+            },
+            {
+              "index": 68416,
+              "time": 1797.8,
+              "trip": 1
+            },
+            {
+              "index": 68811,
+              "time": 1798.8,
+              "trip": 1
+            },
+            {
+              "index": 69206,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 76,
+            "y": 179
+          },
+          "status": "Yielding to visible occupant",
+          "goal": "destination",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 93,
+          "frontiers": 7,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 546,
+            "initialPlans": 1,
+            "routinePlans": 153,
+            "unsuccessfulSearches": 3,
+            "unchangedRoutes": 353,
+            "goalTransitions": 12,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 12,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 69600,
+              "time": 1792.4,
+              "trip": 1
+            },
+            {
+              "index": 69995,
+              "time": 1793.4,
+              "trip": 1
+            },
+            {
+              "index": 69994,
+              "time": 1794.4,
+              "trip": 1
+            },
+            {
+              "index": 69993,
+              "time": 1795.4,
+              "trip": 1
+            },
+            {
+              "index": 69992,
+              "time": 1796.4,
+              "trip": 1
+            },
+            {
+              "index": 70387,
+              "time": 1797.4,
+              "trip": 1
+            },
+            {
+              "index": 70386,
+              "time": 1798.4,
+              "trip": 1
+            },
+            {
+              "index": 70781,
+              "time": 1799.4,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "1:intelligent:baseline",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 1582,
+        "distanceMeters": 1582,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 4,
+        "totalPackages": 10,
+        "deliveredPackages": 9,
+        "remainingPackages": 1,
+        "completion": 0.9,
+        "fleetSize": 1,
+        "activeRobots": 1,
+        "activatedRobots": 1,
+        "elapsed": 1800,
+        "distance": 1582,
+        "workingTime": 1800.0000000002722,
+        "waitingTime": 416.5999999999849,
+        "replans": 130,
+        "returnTrips": 1,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 1334.3555555555556,
+        "cost": {
+          "activation": 20,
+          "movement": 316.40000000000003,
+          "work": 18.00000000000272,
+          "total": 354.40000000000276
+        },
+        "costPerDeliveredPackage": 39.377777777778086,
+        "explorationCoverage": 0.03410706115601647
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 164,
+            "y": 271
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-272267",
+          "goal": "entrance-buildings-272267",
+          "targetIndex": 118321,
+          "targetKnown": true,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": 81,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 259,
+          "frontiers": 8,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {
+            "E-2": {
+              "index": 107605,
+              "observedAt": 1800
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "E-2",
+              "type": "explorer",
+              "position": {
+                "x": 165,
+                "y": 272
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1073,
+            "initialPlans": 1,
+            "routinePlans": 237,
+            "unsuccessfulSearches": 796,
+            "unchangedRoutes": 0,
+            "goalTransitions": 6,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 130,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 106414,
+              "time": 1515.4,
+              "trip": 2
+            },
+            {
+              "index": 106415,
+              "time": 1516.2,
+              "trip": 2
+            },
+            {
+              "index": 106810,
+              "time": 1517,
+              "trip": 2
+            },
+            {
+              "index": 106811,
+              "time": 1518,
+              "trip": 2
+            },
+            {
+              "index": 106812,
+              "time": 1518.8,
+              "trip": 2
+            },
+            {
+              "index": 107207,
+              "time": 1519.6,
+              "trip": 2
+            },
+            {
+              "index": 107208,
+              "time": 1520.4,
+              "trip": 2
+            },
+            {
+              "index": 107209,
+              "time": 1541.2,
+              "trip": 2
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 1382.2,
+              "kind": "loading",
+              "explanation": "Loading 5 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0009",
+                "P0010"
+              ],
+              "duration": 10
+            },
+            {
+              "time": 1392.2,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order entrance-buildings-543850, entrance-buildings-272267 using baseline routing.",
+              "sequence": [
+                "entrance-buildings-543850",
+                "entrance-buildings-272267"
+              ]
+            },
+            {
+              "time": 1493.2,
+              "kind": "delivery",
+              "explanation": "Delivered 4 packages to entrance-buildings-543850; household 4/4.",
+              "householdId": "entrance-buildings-543850",
+              "packageIds": [
+                "P0006",
+                "P0007",
+                "P0008",
+                "P0009"
+              ]
+            },
+            {
+              "time": 1520.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                108397,
+                108398,
+                108399
+              ]
+            },
+            {
+              "time": 1528.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1531.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1538.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            },
+            {
+              "time": 1541.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-272267; evaluating an observed detour.",
+              "cells": [
+                107604,
+                107605,
+                108000
+              ]
+            }
+          ],
+          "evidenceClassification": "Observed/remembered occupancy blocks a route that exists in private terrain memory"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 239,
+            "y": 237
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": null,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1579,
+            "initialPlans": 1,
+            "routinePlans": 203,
+            "unsuccessfulSearches": 915,
+            "unchangedRoutes": 429,
+            "goalTransitions": 2,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 14,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 94649,
+              "time": 1336.6,
+              "trip": 1
+            },
+            {
+              "index": 94648,
+              "time": 1337.6,
+              "trip": 1
+            },
+            {
+              "index": 94253,
+              "time": 1338.6,
+              "trip": 1
+            },
+            {
+              "index": 93858,
+              "time": 1339.6,
+              "trip": 1
+            },
+            {
+              "index": 93857,
+              "time": 1340.6,
+              "trip": 1
+            },
+            {
+              "index": 93856,
+              "time": 1341.6,
+              "trip": 1
+            },
+            {
+              "index": 93855,
+              "time": 1342.6,
+              "trip": 1
+            },
+            {
+              "index": 93854,
+              "time": 1343.6,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 165,
+            "y": 272
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 273,
+          "frontiers": 9,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "C-1",
+              "type": "courier",
+              "position": {
+                "x": 164,
+                "y": 271
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1171,
+            "initialPlans": 1,
+            "routinePlans": 171,
+            "unsuccessfulSearches": 519,
+            "unchangedRoutes": 436,
+            "goalTransitions": 2,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 18,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 107604,
+              "time": 1529.4,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1531.6,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1532.6,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1534.8,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1535.8,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1538,
+              "trip": 1
+            },
+            {
+              "index": 107604,
+              "time": 1539,
+              "trip": 1
+            },
+            {
+              "index": 107605,
+              "time": 1541.2,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "1:intelligent:intelligent",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 2068,
+        "distanceMeters": 2068,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 1,
+        "totalPackages": 10,
+        "deliveredPackages": 2,
+        "remainingPackages": 8,
+        "completion": 0.2,
+        "fleetSize": 1,
+        "activeRobots": 1,
+        "activatedRobots": 1,
+        "elapsed": 1800,
+        "distance": 2068,
+        "workingTime": 1800.0000000002722,
+        "waitingTime": 56.40000000000026,
+        "replans": 16,
+        "returnTrips": 0,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 169.6,
+        "cost": {
+          "activation": 20,
+          "movement": 413.6,
+          "work": 18.00000000000272,
+          "total": 451.60000000000275
+        },
+        "costPerDeliveredPackage": 225.80000000000138,
+        "explorationCoverage": 0.03284428854659143
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 69,
+            "y": 196
+          },
+          "status": "Traveling · entrance-buildings-253867 · cargo 3/5",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 414,
+          "frontiers": 9,
+          "closedLinkFrontiers": 3,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 357,
+            "initialPlans": 1,
+            "routinePlans": 135,
+            "unsuccessfulSearches": 201,
+            "unchangedRoutes": 0,
+            "goalTransitions": 3,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 16,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 76308,
+              "time": 1794,
+              "trip": 1
+            },
+            {
+              "index": 76703,
+              "time": 1794.8,
+              "trip": 1
+            },
+            {
+              "index": 76702,
+              "time": 1795.6,
+              "trip": 1
+            },
+            {
+              "index": 77097,
+              "time": 1796.6,
+              "trip": 1
+            },
+            {
+              "index": 77096,
+              "time": 1797.4,
+              "trip": 1
+            },
+            {
+              "index": 77095,
+              "time": 1798.2,
+              "trip": 1
+            },
+            {
+              "index": 77094,
+              "time": 1799,
+              "trip": 1
+            },
+            {
+              "index": 77489,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 1293,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                119509,
+                119510,
+                119511
+              ]
+            },
+            {
+              "time": 1497.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                90936,
+                90937,
+                90938
+              ]
+            },
+            {
+              "time": 1530.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-317463; evaluating an observed detour.",
+              "cells": [
+                86175,
+                86570,
+                86571
+              ]
+            },
+            {
+              "time": 1550.8,
+              "kind": "sequence",
+              "explanation": "entrance-buildings-253867 now has a lower estimated travel cost than entrance-buildings-317463; delivery sequence updated.",
+              "old": "entrance-buildings-317463",
+              "next": "entrance-buildings-253867",
+              "oldEstimate": {
+                "cost": 298,
+                "basis": "observed route"
+              },
+              "nextEstimate": {
+                "cost": 296,
+                "basis": "address Manhattan lower bound"
+              },
+              "observed": [
+                76700
+              ]
+            },
+            {
+              "time": 1677.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                69252,
+                69251,
+                68856
+              ]
+            },
+            {
+              "time": 1686.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68855,
+                68459
+              ]
+            },
+            {
+              "time": 1706,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68855
+              ]
+            },
+            {
+              "time": 1708,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                68854
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 81,
+            "y": 175
+          },
+          "status": "Exploring unknown cells and landmarks",
+          "goal": "frontier",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 60,
+          "frontiers": 10,
+          "closedLinkFrontiers": 5,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 893,
+            "initialPlans": 1,
+            "routinePlans": 401,
+            "unsuccessfulSearches": 69,
+            "unchangedRoutes": 393,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 211,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 67233,
+              "time": 1792.8,
+              "trip": 1
+            },
+            {
+              "index": 67232,
+              "time": 1793.8,
+              "trip": 1
+            },
+            {
+              "index": 67231,
+              "time": 1794.8,
+              "trip": 1
+            },
+            {
+              "index": 67626,
+              "time": 1795.8,
+              "trip": 1
+            },
+            {
+              "index": 68021,
+              "time": 1796.8,
+              "trip": 1
+            },
+            {
+              "index": 68416,
+              "time": 1797.8,
+              "trip": 1
+            },
+            {
+              "index": 68811,
+              "time": 1798.8,
+              "trip": 1
+            },
+            {
+              "index": 69206,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 76,
+            "y": 179
+          },
+          "status": "Yielding to visible occupant",
+          "goal": "destination",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 93,
+          "frontiers": 7,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 546,
+            "initialPlans": 1,
+            "routinePlans": 153,
+            "unsuccessfulSearches": 3,
+            "unchangedRoutes": 353,
+            "goalTransitions": 12,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 12,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 69600,
+              "time": 1792.4,
+              "trip": 1
+            },
+            {
+              "index": 69995,
+              "time": 1793.4,
+              "trip": 1
+            },
+            {
+              "index": 69994,
+              "time": 1794.4,
+              "trip": 1
+            },
+            {
+              "index": 69993,
+              "time": 1795.4,
+              "trip": 1
+            },
+            {
+              "index": 69992,
+              "time": 1796.4,
+              "trip": 1
+            },
+            {
+              "index": 70387,
+              "time": 1797.4,
+              "trip": 1
+            },
+            {
+              "index": 70386,
+              "time": 1798.4,
+              "trip": 1
+            },
+            {
+              "index": 70781,
+              "time": 1799.4,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "2:baseline:baseline",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 1719,
+        "distanceMeters": 1719,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 0,
+        "totalPackages": 10,
+        "deliveredPackages": 0,
+        "remainingPackages": 10,
+        "completion": 0,
+        "fleetSize": 2,
+        "activeRobots": 2,
+        "activatedRobots": 2,
+        "elapsed": 1800,
+        "distance": 1719,
+        "workingTime": 3600.0000000005443,
+        "waitingTime": 2147.200000000214,
+        "replans": 15,
+        "returnTrips": 0,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": null,
+        "cost": {
+          "activation": 40,
+          "movement": 343.8,
+          "work": 36.00000000000544,
+          "total": 419.80000000000547
+        },
+        "costPerDeliveredPackage": null,
+        "explorationCoverage": 0.03291749275583346
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 116,
+            "y": 245
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 304,
+          "frontiers": 8,
+          "closedLinkFrontiers": 0,
+          "rememberedOccupants": {
+            "E-2": {
+              "index": 97287,
+              "observedAt": 1800
+            },
+            "C-2": {
+              "index": 96096,
+              "observedAt": 1799.4
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "E-2",
+              "type": "explorer",
+              "position": {
+                "x": 117,
+                "y": 246
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1437,
+            "initialPlans": 1,
+            "routinePlans": 138,
+            "unsuccessfulSearches": 1294,
+            "unchangedRoutes": 0,
+            "goalTransitions": 1,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 8,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 96096,
+              "time": 659,
+              "trip": 1
+            },
+            {
+              "index": 96491,
+              "time": 660,
+              "trip": 1
+            },
+            {
+              "index": 96492,
+              "time": 660.8,
+              "trip": 1
+            },
+            {
+              "index": 96493,
+              "time": 661.6,
+              "trip": 1
+            },
+            {
+              "index": 96888,
+              "time": 662.4,
+              "trip": 1
+            },
+            {
+              "index": 96889,
+              "time": 663.2,
+              "trip": 1
+            },
+            {
+              "index": 96890,
+              "time": 664,
+              "trip": 1
+            },
+            {
+              "index": 96891,
+              "time": 682,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 584,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                82224,
+                82618
+              ]
+            },
+            {
+              "time": 585.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                81830
+              ]
+            },
+            {
+              "time": 664.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                98079,
+                98080,
+                98475
+              ]
+            },
+            {
+              "time": 669.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                97286,
+                97287,
+                97682
+              ]
+            },
+            {
+              "time": 672.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                97286,
+                97287,
+                97682
+              ]
+            },
+            {
+              "time": 675.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                97286,
+                97287,
+                97682
+              ]
+            },
+            {
+              "time": 679,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                97286,
+                97287,
+                97682
+              ]
+            },
+            {
+              "time": 682.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                97286,
+                97287,
+                97682
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "C-2",
+          "position": {
+            "x": 111,
+            "y": 243
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 314,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {
+            "C-1": {
+              "index": 96891,
+              "observedAt": 1800
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "C-1",
+              "type": "courier",
+              "position": {
+                "x": 116,
+                "y": 245
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1929,
+            "initialPlans": 1,
+            "routinePlans": 137,
+            "unsuccessfulSearches": 1785,
+            "unchangedRoutes": 0,
+            "goalTransitions": 1,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 7,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 95301,
+              "time": 847.6,
+              "trip": 1
+            },
+            {
+              "index": 95302,
+              "time": 848.4,
+              "trip": 1
+            },
+            {
+              "index": 95303,
+              "time": 849.2,
+              "trip": 1
+            },
+            {
+              "index": 95698,
+              "time": 850,
+              "trip": 1
+            },
+            {
+              "index": 95699,
+              "time": 851,
+              "trip": 1
+            },
+            {
+              "index": 95700,
+              "time": 851.8,
+              "trip": 1
+            },
+            {
+              "index": 96095,
+              "time": 852.6,
+              "trip": 1
+            },
+            {
+              "index": 96096,
+              "time": 853.4,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 6.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                115240
+              ]
+            },
+            {
+              "time": 7.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                116029
+              ]
+            },
+            {
+              "time": 228.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                126286,
+                125891,
+                125496
+              ]
+            },
+            {
+              "time": 323.8,
+              "kind": "loading",
+              "explanation": "Loading 5 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0002",
+                "P0004",
+                "P0006",
+                "P0008",
+                "P0010"
+              ],
+              "duration": 10
+            },
+            {
+              "time": 333.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order entrance-buildings-253867, entrance-buildings-251988, entrance-buildings-543850, entrance-buildings-272267 using baseline routing.",
+              "sequence": [
+                "entrance-buildings-253867",
+                "entrance-buildings-251988",
+                "entrance-buildings-543850",
+                "entrance-buildings-272267"
+              ]
+            },
+            {
+              "time": 687.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                65283
+              ]
+            },
+            {
+              "time": 690,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                66076,
+                65680
+              ]
+            },
+            {
+              "time": 853.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                96890,
+                96891,
+                97286
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 109,
+            "y": 242
+          },
+          "status": "Going to destination entrance-buildings-253867",
+          "goal": "destination",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 436,
+          "frontiers": 7,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 992,
+            "initialPlans": 1,
+            "routinePlans": 520,
+            "unsuccessfulSearches": 13,
+            "unchangedRoutes": 427,
+            "goalTransitions": 3,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 332,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 95700,
+              "time": 1789.6,
+              "trip": 1
+            },
+            {
+              "index": 95699,
+              "time": 1791.4,
+              "trip": 1
+            },
+            {
+              "index": 95700,
+              "time": 1792.4,
+              "trip": 1
+            },
+            {
+              "index": 95699,
+              "time": 1794.2,
+              "trip": 1
+            },
+            {
+              "index": 95700,
+              "time": 1795.2,
+              "trip": 1
+            },
+            {
+              "index": 95699,
+              "time": 1797,
+              "trip": 1
+            },
+            {
+              "index": 95700,
+              "time": 1798,
+              "trip": 1
+            },
+            {
+              "index": 95699,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 117,
+            "y": 246
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 9,
+          "frontiers": 6,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "C-1",
+              "type": "courier",
+              "position": {
+                "x": 116,
+                "y": 245
+              }
+            }
+          ],
+          "planning": {
+            "computations": 2847,
+            "initialPlans": 1,
+            "routinePlans": 100,
+            "unsuccessfulSearches": 2420,
+            "unchangedRoutes": 297,
+            "goalTransitions": 0,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 24,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 97286,
+              "time": 670.2,
+              "trip": 1
+            },
+            {
+              "index": 97287,
+              "time": 672.4,
+              "trip": 1
+            },
+            {
+              "index": 97286,
+              "time": 673.4,
+              "trip": 1
+            },
+            {
+              "index": 97287,
+              "time": 675.6,
+              "trip": 1
+            },
+            {
+              "index": 97286,
+              "time": 676.6,
+              "trip": 1
+            },
+            {
+              "index": 97287,
+              "time": 678.8,
+              "trip": 1
+            },
+            {
+              "index": 97286,
+              "time": 679.8,
+              "trip": 1
+            },
+            {
+              "index": 97287,
+              "time": 682,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "2:baseline:intelligent",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 2018,
+        "distanceMeters": 2018,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 4,
+        "totalPackages": 10,
+        "deliveredPackages": 8,
+        "remainingPackages": 2,
+        "completion": 0.8,
+        "fleetSize": 2,
+        "activeRobots": 2,
+        "activatedRobots": 2,
+        "elapsed": 1800,
+        "distance": 2018,
+        "workingTime": 3600.0000000005443,
+        "waitingTime": 1857.4000000001483,
+        "replans": 19,
+        "returnTrips": 0,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 385.675,
+        "cost": {
+          "activation": 40,
+          "movement": 403.6,
+          "work": 36.00000000000544,
+          "total": 479.6000000000055
+        },
+        "costPerDeliveredPackage": 59.950000000000685,
+        "explorationCoverage": 0.033289614152813785
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 121,
+            "y": 249
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 295,
+          "frontiers": 8,
+          "closedLinkFrontiers": 0,
+          "rememberedOccupants": {
+            "C-2": {
+              "index": 97286,
+              "observedAt": 1799.8
+            },
+            "E-1": {
+              "index": 98873,
+              "observedAt": 1799.4
+            }
+          },
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1969,
+            "initialPlans": 1,
+            "routinePlans": 136,
+            "unsuccessfulSearches": 1819,
+            "unchangedRoutes": 0,
+            "goalTransitions": 5,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 1,
+              "occupancy": 5,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 97287,
+              "time": 854.4,
+              "trip": 1
+            },
+            {
+              "index": 97682,
+              "time": 855.2,
+              "trip": 1
+            },
+            {
+              "index": 97683,
+              "time": 856.2,
+              "trip": 1
+            },
+            {
+              "index": 97684,
+              "time": 857,
+              "trip": 1
+            },
+            {
+              "index": 98079,
+              "time": 857.8,
+              "trip": 1
+            },
+            {
+              "index": 98080,
+              "time": 858.6,
+              "trip": 1
+            },
+            {
+              "index": 98081,
+              "time": 859.4,
+              "trip": 1
+            },
+            {
+              "index": 98476,
+              "time": 860.2,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 231.4,
+              "kind": "delivery",
+              "explanation": "Delivered 1 packages to entrance-buildings-317463; household 1/1.",
+              "householdId": "entrance-buildings-317463",
+              "packageIds": [
+                "P0005"
+              ]
+            },
+            {
+              "time": 252.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                127845,
+                128241
+              ]
+            },
+            {
+              "time": 334.6,
+              "kind": "sequence",
+              "explanation": "entrance-buildings-543850 now has a lower estimated travel cost than entrance-buildings-253867; delivery sequence updated.",
+              "old": "entrance-buildings-253867",
+              "next": "entrance-buildings-543850",
+              "oldEstimate": {
+                "cost": 124,
+                "basis": "address Manhattan lower bound"
+              },
+              "nextEstimate": {
+                "cost": 77,
+                "basis": "address Manhattan lower bound"
+              },
+              "observed": [
+                112366
+              ]
+            },
+            {
+              "time": 408.8,
+              "kind": "delivery",
+              "explanation": "Delivered 2 packages to entrance-buildings-543850; household 2/4.",
+              "householdId": "entrance-buildings-543850",
+              "packageIds": [
+                "P0007",
+                "P0009"
+              ]
+            },
+            {
+              "time": 703.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                62503,
+                62502,
+                62501
+              ]
+            },
+            {
+              "time": 703.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                62504
+              ]
+            },
+            {
+              "time": 704.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                62505,
+                62109
+              ]
+            },
+            {
+              "time": 861,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                99271,
+                99667
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "C-2",
+          "position": {
+            "x": 116,
+            "y": 246
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 306,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {
+            "C-1": {
+              "index": 98476,
+              "observedAt": 1799.4
+            }
+          },
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1172,
+            "initialPlans": 1,
+            "routinePlans": 141,
+            "unsuccessfulSearches": 1016,
+            "unchangedRoutes": 0,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 13,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 96097,
+              "time": 949.2,
+              "trip": 1
+            },
+            {
+              "index": 96492,
+              "time": 950,
+              "trip": 1
+            },
+            {
+              "index": 96493,
+              "time": 950.8,
+              "trip": 1
+            },
+            {
+              "index": 96494,
+              "time": 951.6,
+              "trip": 1
+            },
+            {
+              "index": 96889,
+              "time": 952.6,
+              "trip": 1
+            },
+            {
+              "index": 96890,
+              "time": 953.4,
+              "trip": 1
+            },
+            {
+              "index": 96891,
+              "time": 954.2,
+              "trip": 1
+            },
+            {
+              "index": 97286,
+              "time": 955,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 276.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                129046,
+                128652
+              ]
+            },
+            {
+              "time": 283.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                126679
+              ]
+            },
+            {
+              "time": 374.8,
+              "kind": "loading",
+              "explanation": "Loading 5 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0002",
+                "P0004",
+                "P0006",
+                "P0008",
+                "P0010"
+              ],
+              "duration": 10
+            },
+            {
+              "time": 384.8,
+              "kind": "sequence",
+              "explanation": "Loaded 5 packages; visit order entrance-buildings-272267, entrance-buildings-251988, entrance-buildings-543850, entrance-buildings-253867 using intelligent routing.",
+              "sequence": [
+                "entrance-buildings-272267",
+                "entrance-buildings-251988",
+                "entrance-buildings-543850",
+                "entrance-buildings-253867"
+              ]
+            },
+            {
+              "time": 404,
+              "kind": "delivery",
+              "explanation": "Delivered 1 packages to entrance-buildings-272267; household 1/1.",
+              "householdId": "entrance-buildings-272267",
+              "packageIds": [
+                "P0010"
+              ]
+            },
+            {
+              "time": 439.8,
+              "kind": "delivery",
+              "explanation": "Delivered 1 packages to entrance-buildings-251988; household 2/2.",
+              "householdId": "entrance-buildings-251988",
+              "packageIds": [
+                "P0004"
+              ]
+            },
+            {
+              "time": 514,
+              "kind": "delivery",
+              "explanation": "Delivered 2 packages to entrance-buildings-543850; household 4/4.",
+              "householdId": "entrance-buildings-543850",
+              "packageIds": [
+                "P0006",
+                "P0008"
+              ]
+            },
+            {
+              "time": 955.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                98081,
+                98476,
+                98477
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 123,
+            "y": 249
+          },
+          "status": "Exploring unknown cells and landmarks",
+          "goal": "frontier",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 7,
+          "frontiers": 6,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 762,
+            "initialPlans": 1,
+            "routinePlans": 451,
+            "unsuccessfulSearches": 16,
+            "unchangedRoutes": 266,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 356,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 98873,
+              "time": 1790.4,
+              "trip": 1
+            },
+            {
+              "index": 98478,
+              "time": 1791.4,
+              "trip": 1
+            },
+            {
+              "index": 98873,
+              "time": 1793.2,
+              "trip": 1
+            },
+            {
+              "index": 98478,
+              "time": 1794.2,
+              "trip": 1
+            },
+            {
+              "index": 98873,
+              "time": 1796,
+              "trip": 1
+            },
+            {
+              "index": 98478,
+              "time": 1797,
+              "trip": 1
+            },
+            {
+              "index": 98873,
+              "time": 1798.8,
+              "trip": 1
+            },
+            {
+              "index": 98478,
+              "time": 1799.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 128,
+            "y": 177
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": null,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 2551,
+            "initialPlans": 1,
+            "routinePlans": 189,
+            "unsuccessfulSearches": 1875,
+            "unchangedRoutes": 445,
+            "goalTransitions": 0,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 20,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 68854,
+              "time": 891.6,
+              "trip": 1
+            },
+            {
+              "index": 69249,
+              "time": 892.6,
+              "trip": 1
+            },
+            {
+              "index": 69250,
+              "time": 893.6,
+              "trip": 1
+            },
+            {
+              "index": 69251,
+              "time": 894.6,
+              "trip": 1
+            },
+            {
+              "index": 69252,
+              "time": 895.6,
+              "trip": 1
+            },
+            {
+              "index": 69647,
+              "time": 896.6,
+              "trip": 1
+            },
+            {
+              "index": 69648,
+              "time": 897.6,
+              "trip": 1
+            },
+            {
+              "index": 70043,
+              "time": 898.6,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "2:intelligent:baseline",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 1872,
+        "distanceMeters": 1872,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 2,
+        "totalPackages": 10,
+        "deliveredPackages": 5,
+        "remainingPackages": 5,
+        "completion": 0.5,
+        "fleetSize": 2,
+        "activeRobots": 2,
+        "activatedRobots": 2,
+        "elapsed": 1800,
+        "distance": 1872,
+        "workingTime": 3600.0000000005443,
+        "waitingTime": 1994.8000000001796,
+        "replans": 16,
+        "returnTrips": 1,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 494.75999999999993,
+        "cost": {
+          "activation": 40,
+          "movement": 374.40000000000003,
+          "work": 36.00000000000544,
+          "total": 450.4000000000055
+        },
+        "costPerDeliveredPackage": 90.08000000000109,
+        "explorationCoverage": 0.03310050327893854
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 238,
+            "y": 311
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 116,
+          "frontiers": 8,
+          "closedLinkFrontiers": 0,
+          "rememberedOccupants": {
+            "C-2": {
+              "index": 124273,
+              "observedAt": 1799.4
+            }
+          },
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1267,
+            "initialPlans": 1,
+            "routinePlans": 138,
+            "unsuccessfulSearches": 1126,
+            "unchangedRoutes": 0,
+            "goalTransitions": 1,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 6,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 122288,
+              "time": 814.2,
+              "trip": 1
+            },
+            {
+              "index": 122289,
+              "time": 815,
+              "trip": 1
+            },
+            {
+              "index": 122684,
+              "time": 815.8,
+              "trip": 1
+            },
+            {
+              "index": 122685,
+              "time": 816.6,
+              "trip": 1
+            },
+            {
+              "index": 122686,
+              "time": 847.8,
+              "trip": 1
+            },
+            {
+              "index": 123081,
+              "time": 848.8,
+              "trip": 1
+            },
+            {
+              "index": 123082,
+              "time": 849.6,
+              "trip": 1
+            },
+            {
+              "index": 123083,
+              "time": 856,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 133,
+              "kind": "loading",
+              "explanation": "Loading 3 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0001",
+                "P0002",
+                "P0010"
+              ],
+              "duration": 6
+            },
+            {
+              "time": 139,
+              "kind": "sequence",
+              "explanation": "Loaded 3 packages; visit order entrance-buildings-253867, entrance-buildings-272267 using baseline routing.",
+              "sequence": [
+                "entrance-buildings-253867",
+                "entrance-buildings-272267"
+              ]
+            },
+            {
+              "time": 741.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                111572,
+                111573,
+                111574
+              ]
+            },
+            {
+              "time": 742.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                111573,
+                111574,
+                111969
+              ]
+            },
+            {
+              "time": 746.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                112365,
+                112366,
+                112367
+              ]
+            },
+            {
+              "time": 817,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                123874,
+                123875,
+                123876
+              ]
+            },
+            {
+              "time": 849.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                124271,
+                124272,
+                124273
+              ]
+            },
+            {
+              "time": 856.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                124272,
+                124273,
+                124668
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "C-2",
+          "position": {
+            "x": 243,
+            "y": 314
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-543850",
+          "goal": "entrance-buildings-543850",
+          "targetIndex": 102447,
+          "targetKnown": true,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": 157,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 111,
+          "frontiers": 6,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {
+            "C-1": {
+              "index": 123083,
+              "observedAt": 1799.4
+            },
+            "E-1": {
+              "index": 125067,
+              "observedAt": 1799.8
+            },
+            "E-2": {
+              "index": 125463,
+              "observedAt": 1799.8
+            }
+          },
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 1755,
+            "initialPlans": 1,
+            "routinePlans": 43,
+            "unsuccessfulSearches": 1699,
+            "unchangedRoutes": 0,
+            "goalTransitions": 5,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 10,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 123480,
+              "time": 814.2,
+              "trip": 2
+            },
+            {
+              "index": 123875,
+              "time": 815,
+              "trip": 2
+            },
+            {
+              "index": 123876,
+              "time": 815.8,
+              "trip": 2
+            },
+            {
+              "index": 123875,
+              "time": 816.8,
+              "trip": 2
+            },
+            {
+              "index": 123876,
+              "time": 846.8,
+              "trip": 2
+            },
+            {
+              "index": 124271,
+              "time": 847.6,
+              "trip": 2
+            },
+            {
+              "index": 124272,
+              "time": 848.4,
+              "trip": 2
+            },
+            {
+              "index": 124273,
+              "time": 854.8,
+              "trip": 2
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 710.4,
+              "kind": "depot",
+              "explanation": "Returned to DEPOT; 2 assigned packages remain to load."
+            },
+            {
+              "time": 710.4,
+              "kind": "loading",
+              "explanation": "Loading 2 assigned packages at DEPOT.",
+              "packageIds": [
+                "P0008",
+                "P0009"
+              ],
+              "duration": 4
+            },
+            {
+              "time": 714.4,
+              "kind": "sequence",
+              "explanation": "Loaded 2 packages; visit order entrance-buildings-543850 using baseline routing.",
+              "sequence": [
+                "entrance-buildings-543850"
+              ]
+            },
+            {
+              "time": 742,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-543850; evaluating an observed detour.",
+              "cells": [
+                110384,
+                110383,
+                110382
+              ]
+            },
+            {
+              "time": 816,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-543850; evaluating an observed detour.",
+              "cells": [
+                125065,
+                125066,
+                125067
+              ]
+            },
+            {
+              "time": 817,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-543850; evaluating an observed detour.",
+              "cells": [
+                122686,
+                122685,
+                122684
+              ]
+            },
+            {
+              "time": 848.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-543850; evaluating an observed detour.",
+              "cells": [
+                125066,
+                125067,
+                125462
+              ]
+            },
+            {
+              "time": 855,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-543850; evaluating an observed detour.",
+              "cells": [
+                125462,
+                125463,
+                125464
+              ]
+            }
+          ],
+          "evidenceClassification": "Observed/remembered occupancy blocks a route that exists in private terrain memory"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 247,
+            "y": 316
+          },
+          "status": "Yielding to visible occupant",
+          "goal": "destination",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 86,
+          "frontiers": 5,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "E-2",
+              "type": "explorer",
+              "position": {
+                "x": 248,
+                "y": 317
+              }
+            }
+          ],
+          "planning": {
+            "computations": 789,
+            "initialPlans": 1,
+            "routinePlans": 566,
+            "unsuccessfulSearches": 13,
+            "unchangedRoutes": 193,
+            "goalTransitions": 3,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 487,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 125462,
+              "time": 1788.6,
+              "trip": 1
+            },
+            {
+              "index": 125463,
+              "time": 1789.6,
+              "trip": 1
+            },
+            {
+              "index": 125462,
+              "time": 1791.4,
+              "trip": 1
+            },
+            {
+              "index": 125463,
+              "time": 1792.4,
+              "trip": 1
+            },
+            {
+              "index": 125462,
+              "time": 1794.2,
+              "trip": 1
+            },
+            {
+              "index": 125463,
+              "time": 1795.2,
+              "trip": 1
+            },
+            {
+              "index": 125462,
+              "time": 1797,
+              "trip": 1
+            },
+            {
+              "index": 125067,
+              "time": 1798.8,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 248,
+            "y": 317
+          },
+          "status": "Yielding to visible occupant",
+          "goal": "frontier",
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 8,
+          "frontiers": 6,
+          "closedLinkFrontiers": 2,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "C-2",
+              "type": "courier",
+              "position": {
+                "x": 243,
+                "y": 314
+              }
+            },
+            {
+              "id": "E-1",
+              "type": "explorer",
+              "position": {
+                "x": 247,
+                "y": 316
+              }
+            }
+          ],
+          "planning": {
+            "computations": 640,
+            "initialPlans": 1,
+            "routinePlans": 445,
+            "unsuccessfulSearches": 20,
+            "unchangedRoutes": 149,
+            "goalTransitions": 0,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 396,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 125860,
+              "time": 1788.4,
+              "trip": 1
+            },
+            {
+              "index": 125859,
+              "time": 1789.4,
+              "trip": 1
+            },
+            {
+              "index": 125860,
+              "time": 1791.6,
+              "trip": 1
+            },
+            {
+              "index": 125859,
+              "time": 1792.6,
+              "trip": 1
+            },
+            {
+              "index": 125860,
+              "time": 1794.8,
+              "trip": 1
+            },
+            {
+              "index": 125859,
+              "time": 1795.8,
+              "trip": 1
+            },
+            {
+              "index": 125464,
+              "time": 1797.8,
+              "trip": 1
+            },
+            {
+              "index": 125463,
+              "time": 1799.4,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    },
+    {
+      "key": "2:intelligent:intelligent",
+      "exactHistoricalReplay": true,
+      "metrics": {
+        "distanceSteps": 1970,
+        "distanceMeters": 1970,
+        "cellSizeMeters": 1,
+        "status": "incomplete",
+        "feasible": false,
+        "totalHouseholds": 5,
+        "completedHouseholds": 3,
+        "totalPackages": 10,
+        "deliveredPackages": 6,
+        "remainingPackages": 4,
+        "completion": 0.6,
+        "fleetSize": 2,
+        "activeRobots": 2,
+        "activatedRobots": 2,
+        "elapsed": 1800,
+        "distance": 1970,
+        "workingTime": 3600.0000000005443,
+        "waitingTime": 1912.0000000001608,
+        "replans": 32,
+        "returnTrips": 0,
+        "finalPackageTime": null,
+        "completionTime": null,
+        "fleetReturnedAt": null,
+        "endedAt": 1800,
+        "averagePackageTime": 445.93333333333334,
+        "cost": {
+          "activation": 40,
+          "movement": 394,
+          "work": 36.00000000000544,
+          "total": 470.00000000000546
+        },
+        "costPerDeliveredPackage": 78.33333333333424,
+        "explorationCoverage": 0.03350922678053988
+      },
+      "actors": [
+        {
+          "id": "C-1",
+          "position": {
+            "x": 138,
+            "y": 257
+          },
+          "status": "Waiting · no observed route/frontier toward entrance-buildings-253867",
+          "goal": "entrance-buildings-253867",
+          "targetIndex": 106552,
+          "targetKnown": false,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 270,
+          "frontiers": 8,
+          "closedLinkFrontiers": 0,
+          "rememberedOccupants": {
+            "C-2": {
+              "index": 102843,
+              "observedAt": 1800
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "C-2",
+              "type": "courier",
+              "position": {
+                "x": 143,
+                "y": 260
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1231,
+            "initialPlans": 1,
+            "routinePlans": 137,
+            "unsuccessfulSearches": 1084,
+            "unchangedRoutes": 0,
+            "goalTransitions": 2,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 11,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 100858,
+              "time": 869,
+              "trip": 1
+            },
+            {
+              "index": 101253,
+              "time": 870,
+              "trip": 1
+            },
+            {
+              "index": 101254,
+              "time": 870.8,
+              "trip": 1
+            },
+            {
+              "index": 101255,
+              "time": 871.6,
+              "trip": 1
+            },
+            {
+              "index": 101650,
+              "time": 872.4,
+              "trip": 1
+            },
+            {
+              "index": 101651,
+              "time": 873.2,
+              "trip": 1
+            },
+            {
+              "index": 101652,
+              "time": 874,
+              "trip": 1
+            },
+            {
+              "index": 101653,
+              "time": 893.4,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 759.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                82617
+              ]
+            },
+            {
+              "time": 761.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                83011
+              ]
+            },
+            {
+              "time": 763.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                83405,
+                83801
+              ]
+            },
+            {
+              "time": 765.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                83799,
+                84195
+              ]
+            },
+            {
+              "time": 769.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                85382
+              ]
+            },
+            {
+              "time": 773.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                85779,
+                86174,
+                86175
+              ]
+            },
+            {
+              "time": 874.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                102446,
+                102842
+              ]
+            },
+            {
+              "time": 893.6,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward entrance-buildings-253867; evaluating an observed detour.",
+              "cells": [
+                102842,
+                102843,
+                103238
+              ]
+            }
+          ],
+          "evidenceClassification": "Target not yet observed; knowledge/exploration limitation"
+        },
+        {
+          "id": "C-2",
+          "position": {
+            "x": 143,
+            "y": 260
+          },
+          "status": "Waiting · no observed route/frontier toward DEPOT",
+          "goal": "DEPOT",
+          "targetIndex": 115940,
+          "targetKnown": true,
+          "groundTruthReachable": true,
+          "knownPathIgnoringPeople": 96,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 140,
+          "frontiers": 12,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {
+            "C-1": {
+              "index": 101653,
+              "observedAt": 1800
+            },
+            "E-1": {
+              "index": 103239,
+              "observedAt": 1800
+            }
+          },
+          "visibleOccupants": [
+            {
+              "id": "C-1",
+              "type": "courier",
+              "position": {
+                "x": 138,
+                "y": 257
+              }
+            },
+            {
+              "id": "E-1",
+              "type": "explorer",
+              "position": {
+                "x": 144,
+                "y": 261
+              }
+            }
+          ],
+          "planning": {
+            "computations": 1138,
+            "initialPlans": 1,
+            "routinePlans": 72,
+            "unsuccessfulSearches": 1049,
+            "unchangedRoutes": 0,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 21,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 102050,
+              "time": 869.6,
+              "trip": 1
+            },
+            {
+              "index": 102445,
+              "time": 870.4,
+              "trip": 1
+            },
+            {
+              "index": 102446,
+              "time": 871.2,
+              "trip": 1
+            },
+            {
+              "index": 102447,
+              "time": 872,
+              "trip": 1
+            },
+            {
+              "index": 102842,
+              "time": 872.8,
+              "trip": 1
+            },
+            {
+              "index": 102447,
+              "time": 873.8,
+              "trip": 1
+            },
+            {
+              "index": 102842,
+              "time": 877.6,
+              "trip": 1
+            },
+            {
+              "index": 102843,
+              "time": 892.2,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [
+            {
+              "time": 724.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                89745,
+                89746,
+                89747
+              ]
+            },
+            {
+              "time": 760,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                83802,
+                84197,
+                84592
+              ]
+            },
+            {
+              "time": 873.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                103637,
+                104032,
+                104033
+              ]
+            },
+            {
+              "time": 874.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                102047,
+                101652,
+                101651
+              ]
+            },
+            {
+              "time": 878,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                103238,
+                103239,
+                103240
+              ]
+            },
+            {
+              "time": 881.2,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                103238,
+                103239,
+                103240
+              ]
+            },
+            {
+              "time": 886.8,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                103238,
+                103239,
+                103240
+              ]
+            },
+            {
+              "time": 892.4,
+              "kind": "occupancy",
+              "explanation": "An observed or recently remembered occupant blocks the route toward DEPOT; evaluating an observed detour.",
+              "cells": [
+                103238,
+                103239,
+                103240
+              ]
+            }
+          ],
+          "evidenceClassification": "Observed/remembered occupancy blocks a route that exists in private terrain memory"
+        },
+        {
+          "id": "E-1",
+          "position": {
+            "x": 144,
+            "y": 261
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": 10,
+          "frontiers": 5,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [
+            {
+              "id": "C-2",
+              "type": "courier",
+              "position": {
+                "x": 143,
+                "y": 260
+              }
+            }
+          ],
+          "planning": {
+            "computations": 2297,
+            "initialPlans": 1,
+            "routinePlans": 124,
+            "unsuccessfulSearches": 1906,
+            "unchangedRoutes": 246,
+            "goalTransitions": 4,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 35,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 103238,
+              "time": 881.8,
+              "trip": 1
+            },
+            {
+              "index": 103239,
+              "time": 883.6,
+              "trip": 1
+            },
+            {
+              "index": 103238,
+              "time": 884.6,
+              "trip": 1
+            },
+            {
+              "index": 103239,
+              "time": 886.4,
+              "trip": 1
+            },
+            {
+              "index": 103238,
+              "time": 887.4,
+              "trip": 1
+            },
+            {
+              "index": 103239,
+              "time": 889.2,
+              "trip": 1
+            },
+            {
+              "index": 103238,
+              "time": 890.2,
+              "trip": 1
+            },
+            {
+              "index": 103239,
+              "time": 892,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        },
+        {
+          "id": "E-2",
+          "position": {
+            "x": 128,
+            "y": 177
+          },
+          "status": "Isolated or exhausted search · edit environment to continue",
+          "goal": null,
+          "targetIndex": null,
+          "targetKnown": false,
+          "groundTruthReachable": false,
+          "knownPathIgnoringPeople": null,
+          "knownPathWithObservedPeople": null,
+          "reachableFrontierIgnoringPeople": null,
+          "frontiers": 8,
+          "closedLinkFrontiers": 1,
+          "rememberedOccupants": {},
+          "visibleOccupants": [],
+          "planning": {
+            "computations": 2551,
+            "initialPlans": 1,
+            "routinePlans": 189,
+            "unsuccessfulSearches": 1876,
+            "unchangedRoutes": 444,
+            "goalTransitions": 0,
+            "reasons": {
+              "obstacle": 0,
+              "information": 0,
+              "goal": 0,
+              "occupancy": 20,
+              "blocked": 0
+            }
+          },
+          "lastMoves": [
+            {
+              "index": 68854,
+              "time": 892.2,
+              "trip": 1
+            },
+            {
+              "index": 69249,
+              "time": 893.2,
+              "trip": 1
+            },
+            {
+              "index": 69250,
+              "time": 894.2,
+              "trip": 1
+            },
+            {
+              "index": 69251,
+              "time": 895.2,
+              "trip": 1
+            },
+            {
+              "index": 69252,
+              "time": 896.2,
+              "trip": 1
+            },
+            {
+              "index": 69647,
+              "time": 897.2,
+              "trip": 1
+            },
+            {
+              "index": 69648,
+              "time": 898.2,
+              "trip": 1
+            },
+            {
+              "index": 70043,
+              "time": 899.2,
+              "trip": 1
+            }
+          ],
+          "lastDecisions": [],
+          "evidenceClassification": "No assigned target or no route in private memory"
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "All five frozen mission entrances are in the depot component; missing crossings do not make those five statically unreachable.",
+    "Unknown target endpoints, occupancy-blocked remembered routes, repeated observed occupancy replans and exploration travel are measured separately.",
+    "Closed-link frontier counts identify candidates admitted by the legacy predicate despite an observed swept-link restriction.",
+    "A diagnostic end state supports a local explanation, not a unique causal decomposition of every earlier delay.",
+    "Original failed records remain unchanged and replay using their stored legacy navigation version."
+  ]
+}

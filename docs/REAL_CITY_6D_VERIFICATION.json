@@ -1,0 +1,28 @@
+{
+  "format": "pixel-city-real-city-6d-verification",
+  "generatedAt": "2026-11-30T05:26:56.654Z",
+  "checks": {
+    "protectedArchivesUnchanged": true,
+    "sourceGraphEdgesLegal": true,
+    "allRecordedMovesLegal": true,
+    "physicalSpacingAtEveryRecordedMovementTick": true,
+    "animatedHybridRepresentativeMatchesMetricsAndTrajectories": true,
+    "twentyPrivateMemoryPathCostsMatchGrid": true
+  },
+  "actualMovesAudited": 162817,
+  "minimumRecordedRobotSeparationMeters": 1.4142135623730951,
+  "graph": {
+    "nodes": 6495,
+    "edges": 9634,
+    "gridAccessibleCells": 6644
+  },
+  "benchmark": {
+    "scope": "Offline fully observed memory fixture; Twenty unique endpoint pairs; cold graph build is included in the first hybrid query, then each pair is repeated once. Not initial agent knowledge or browser/GPU profiling.",
+    "queries": 20,
+    "medianGridMs": 0.45479100000011385,
+    "medianHybridMs": 1.387749999999869,
+    "medianCachedHybridMs": 0.001291000000492204,
+    "graphBuilds": 1,
+    "cacheHits": 20
+  }
+}

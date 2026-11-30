@@ -3,6 +3,10 @@
 export const DEFAULT_RULES = Object.freeze({ parkCost: 2, constructionMode: 'blocked', constructionCost: 6, crowdWeight: 2 });
 export const DEFAULT_CROWD_COST = 2.5;
 export const TERRAINS = Object.freeze({
+  roadway: { name: 'Vehicle roadway · no pedestrian access', color: '#30343a', passable: false, opaque: false, costs: [Infinity, Infinity], energy: [0,0], symbol: '' },
+  crossing: { name: 'Inferred pedestrian crossing · optional', color: '#d8d1ad', passable: true, opaque: false, costs: [1,1], energy: [1,1], symbol: '' },
+  public: { name: 'Accessible public space', color: '#8c9187', passable: true, opaque: false, costs: [1,1], energy: [1,1], symbol: '' },
+  unverified: { name: 'Unverified area · blocked', color: '#222831', passable: false, opaque: false, costs: [Infinity, Infinity], energy: [0,0], symbol: '' },
   road: { name: 'Road', color: '#000000', passable: true, opaque: false, costs: [1, 1], energy: [1, 1], symbol: '' },
   building: { name: 'Building', color: '#245bff', passable: false, opaque: true, costs: [Infinity, Infinity], energy: [0, 0], symbol: '' },
   park: { name: 'Park', color: '#37de75', passable: true, opaque: false, costs: [1.7, 3.5], energy: [1, 3], symbol: '' },
@@ -43,7 +47,7 @@ export function terrainEnergy(cell, type = 'courier') {
   return (cell.energyCosts || describeTerrain(cell.terrain, DEFAULT_RULES, cell.congestion).energyCosts)[type === 'explorer' ? 'visitor' : type];
 }
 export function sameTerrainState(a, b) {
-  if (!a || !b || a.terrain !== b.terrain || !!a.closure !== !!b.closure || terrainPassable(a) !== terrainPassable(b)) return false;
+  if (!a || !b || a.linkMask !== b.linkMask || a.terrain !== b.terrain || !!a.closure !== !!b.closure || terrainPassable(a) !== terrainPassable(b)) return false;
   const left = a.baseCosts || describeTerrain(a.terrain).baseCosts, right = b.baseCosts || describeTerrain(b.terrain).baseCosts;
   return left.visitor === right.visitor && left.courier === right.courier;
 }

@@ -1,0 +1,720 @@
+{
+  "id" : "uh2s-ftgh",
+  "name" : "Raised Crosswalk Locations",
+  "assetType" : "dataset",
+  "attribution" : "Department of Transportation (DOT)",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1649701145,
+  "description" : "A list of raised crosswalk locations throughout New York City.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 1930,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 38384609,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1649701338,
+  "publicationGroup" : 18668934,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1793804495,
+  "rowsUpdatedBy" : "8xiq-st2k",
+  "tableId" : 18668934,
+  "totalTimesRated" : 0,
+  "viewCount" : 6105,
+  "viewLastModified" : 1793804493,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1649776753,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4612204,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1649776753,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1649776753,
+      "failureCount" : 0,
+      "startedAt" : 1649776753,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 558778742,
+    "name" : "Treatment",
+    "dataTypeName" : "text",
+    "description" : "Type of street improvement project installation project. ",
+    "fieldName" : "treatment",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141761226,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "Raised Crosswalk - W Leg",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Raised Crosswalk",
+        "count" : "142"
+      }, {
+        "item" : "Raised Crosswalk - W Leg",
+        "count" : "3"
+      }, {
+        "item" : "Raised Crosswalk - E Leg",
+        "count" : "3"
+      }, {
+        "item" : "Raised Crosswalk on north leg of intersection",
+        "count" : "2"
+      }, {
+        "item" : "Raised Crosswalk at Powell St",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk  at Strauss St",
+        "count" : "1"
+      }, {
+        "item" : "Mid-block raised crosswalk",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk - N Leg",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk on South Crosswalk",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk on West Crosswalk",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk - S Leg",
+        "count" : "1"
+      }, {
+        "item" : "Raised Crosswalk and pedestrian ramp upgrades",
+        "count" : "1"
+      }, {
+        "item" : "Raised crosswalk",
+        "count" : "1"
+      } ],
+      "smallest" : "Mid-block raised crosswalk",
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : { }
+  }, {
+    "id" : 558778743,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date the raised crosswalks installations was completed. ",
+    "fieldName" : "date",
+    "position" : 2,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 141761227,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "2026-10-20T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023-09-12T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2017-10-02T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2023-09-05T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2020-05-07T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2022-08-29T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2022-01-25T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2026-10-20T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2022-12-28T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-10-29T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-11-07T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-06-16T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2017-06-30T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-08-29T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-09-19T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2024-08-13T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2026-10-07T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2023-09-22T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2023-07-25T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2023-06-27T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2025-11-14T00:00:00.000",
+        "count" : "2"
+      } ],
+      "smallest" : "2016-10-20T00:00:00.000",
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 558778744,
+    "name" : "Nodeid",
+    "dataTypeName" : "number",
+    "description" : "The intersection unique identification number associated with the crosswalk to combine with LION. ",
+    "fieldName" : "nodeid",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761228,
+    "cachedContents" : {
+      "non_null" : "158",
+      "largest" : "9037784",
+      "null" : "1",
+      "top" : [ {
+        "item" : "48661",
+        "count" : "2"
+      }, {
+        "item" : "42999",
+        "count" : "2"
+      }, {
+        "item" : "3557",
+        "count" : "1"
+      }, {
+        "item" : "3966",
+        "count" : "1"
+      }, {
+        "item" : "5175",
+        "count" : "1"
+      }, {
+        "item" : "6253",
+        "count" : "1"
+      }, {
+        "item" : "6813",
+        "count" : "1"
+      }, {
+        "item" : "13543",
+        "count" : "1"
+      }, {
+        "item" : "8336",
+        "count" : "1"
+      }, {
+        "item" : "9073",
+        "count" : "1"
+      }, {
+        "item" : "9263",
+        "count" : "1"
+      }, {
+        "item" : "10534",
+        "count" : "1"
+      }, {
+        "item" : "10542",
+        "count" : "1"
+      }, {
+        "item" : "11285",
+        "count" : "1"
+      }, {
+        "item" : "12551",
+        "count" : "1"
+      }, {
+        "item" : "6808",
+        "count" : "1"
+      }, {
+        "item" : "13545",
+        "count" : "1"
+      }, {
+        "item" : "13778",
+        "count" : "1"
+      }, {
+        "item" : "13847",
+        "count" : "1"
+      }, {
+        "item" : "3942",
+        "count" : "1"
+      } ],
+      "smallest" : "1357",
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 558778745,
+    "name" : "WKT Geometry",
+    "dataTypeName" : "point",
+    "description" : "The unique markup language autogenerated for point geometry. ",
+    "fieldName" : "wkt_geometry",
+    "position" : 4,
+    "renderTypeName" : "point",
+    "tableColumnId" : 141761229,
+    "width" : 513,
+    "cachedContents" : {
+      "non_null" : "158",
+      "null" : "1",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ 1006900.46148691, 236342.188150644 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ 1011590.50209719, 252377.062855288 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ 1025609.70605315, 265576.84919481 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 989363.861177281, 188496.116657853 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1026500.55396977, 188437.848732322 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 939077.126038089, 136602.481916055 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1027151.6353161, 202221.098118082 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 985556.52939263, 169673.582625002 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1031582.51569498, 218283.598750502 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1006814.08469495, 240785.580643043 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1010677.86321463, 249356.340683267 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1000960.05794682, 167032.531592935 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1001323.87970972, 249292.420210242 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 989403.690492198, 170608.193247437 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1007307.58434239, 243810.167308494 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 998297.796328172, 231737.20314078 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1009520.65954323, 247928.750753522 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1008485.64951971, 246202.022655696 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1009301.47495188, 248632.861190945 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ 1034225.46403287, 159284.896510646 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : { }
+  }, {
+    "id" : 558778746,
+    "name" : "X",
+    "dataTypeName" : "number",
+    "description" : "The X coordinate for the location of the raised crosswalk in decimal points.",
+    "fieldName" : "x",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761230,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "1063055.8178325891",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1011590.5020971894",
+        "count" : "2"
+      }, {
+        "item" : "1006900.4614869058",
+        "count" : "2"
+      }, {
+        "item" : "939125.2788",
+        "count" : "1"
+      }, {
+        "item" : "939696.6618",
+        "count" : "1"
+      }, {
+        "item" : "944918.8726",
+        "count" : "1"
+      }, {
+        "item" : "948631.9555891454",
+        "count" : "1"
+      }, {
+        "item" : "948659.2554",
+        "count" : "1"
+      }, {
+        "item" : "963006.5587530434",
+        "count" : "1"
+      }, {
+        "item" : "949449.5198629051",
+        "count" : "1"
+      }, {
+        "item" : "949760.8085967004",
+        "count" : "1"
+      }, {
+        "item" : "950877.3614325523",
+        "count" : "1"
+      }, {
+        "item" : "957062.6243802756",
+        "count" : "1"
+      }, {
+        "item" : "958317.1090207994",
+        "count" : "1"
+      }, {
+        "item" : "961516.1320094913",
+        "count" : "1"
+      }, {
+        "item" : "961733.8747",
+        "count" : "1"
+      }, {
+        "item" : "948649.1865250617",
+        "count" : "1"
+      }, {
+        "item" : "981477.4563655257",
+        "count" : "1"
+      }, {
+        "item" : "981800.8316887915",
+        "count" : "1"
+      }, {
+        "item" : "981962.7637725025",
+        "count" : "1"
+      }, {
+        "item" : "939528.1224915683",
+        "count" : "1"
+      } ],
+      "smallest" : "927130.6051814854",
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 558778747,
+    "name" : "Y",
+    "dataTypeName" : "number",
+    "description" : "The Y coordinate for the location of the raised crosswalk in decimal points.",
+    "fieldName" : "y",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761231,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "267137.2331444621",
+      "null" : "0",
+      "top" : [ {
+        "item" : "236342.1881506443",
+        "count" : "2"
+      }, {
+        "item" : "252377.0628552884",
+        "count" : "2"
+      }, {
+        "item" : "197096.9619383961",
+        "count" : "1"
+      }, {
+        "item" : "252110.78059117496",
+        "count" : "1"
+      }, {
+        "item" : "136602.48191605508",
+        "count" : "1"
+      }, {
+        "item" : "150006.31934767962",
+        "count" : "1"
+      }, {
+        "item" : "188496.11665785313",
+        "count" : "1"
+      }, {
+        "item" : "170285.59252889454",
+        "count" : "1"
+      }, {
+        "item" : "212870.80436819792",
+        "count" : "1"
+      }, {
+        "item" : "245681.53487443924",
+        "count" : "1"
+      }, {
+        "item" : "236876.8251812011",
+        "count" : "1"
+      }, {
+        "item" : "254446.22201170027",
+        "count" : "1"
+      }, {
+        "item" : "253324.94805689156",
+        "count" : "1"
+      }, {
+        "item" : "195687.04323238134",
+        "count" : "1"
+      }, {
+        "item" : "240785.58064304292",
+        "count" : "1"
+      }, {
+        "item" : "246202.02265569568",
+        "count" : "1"
+      }, {
+        "item" : "172724.47173011303",
+        "count" : "1"
+      }, {
+        "item" : "218635.1728350371",
+        "count" : "1"
+      }, {
+        "item" : "207247.83718714118",
+        "count" : "1"
+      }, {
+        "item" : "199186.79362474382",
+        "count" : "1"
+      } ],
+      "smallest" : "130813.55346004665",
+      "count" : "159",
+      "cardinality" : "159"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 558778748,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Zip Codes' (efsh-h5xi) the point in column 'wkt_geometry' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_efsh_h5xi",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761232,
+    "computationStrategy" : {
+      "source_columns" : [ "wkt_geometry" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_efsh-h5xi",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 558778749,
+    "name" : "Community Districts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Community Districts' (f5dn-yrer) the point in column 'wkt_geometry' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_f5dn_yrer",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761233,
+    "computationStrategy" : {
+      "source_columns" : [ "wkt_geometry" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_f5dn-yrer",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 558778750,
+    "name" : "Borough Boundaries",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Borough Boundaries' (yeji-bk3q) the point in column 'wkt_geometry' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_yeji_bk3q",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761234,
+    "computationStrategy" : {
+      "source_columns" : [ "wkt_geometry" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_yeji-bk3q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 558778751,
+    "name" : "City Council Districts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'City Council Districts' (92fq-4b7q) the point in column 'wkt_geometry' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_92fq_4b7q",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761235,
+    "computationStrategy" : {
+      "source_columns" : [ "wkt_geometry" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_92fq-4b7q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 558778752,
+    "name" : "Police Precincts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Police Precincts' (sbqj-enih) the point in column 'wkt_geometry' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_sbqj_enih",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141761236,
+    "computationStrategy" : {
+      "source_columns" : [ "wkt_geometry" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_sbqj-enih",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "attachments" : [ {
+      "filename" : "Data-Dictionary-Raised_Crosswalk_Locations.xlsx",
+      "assetId" : "4b3dd37c-94b9-4cff-9437-d54e7cdd0626",
+      "name" : "Data-Dictionary-Raised_Crosswalk_Locations.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Date Made Public" : "4/12/2022",
+        "Update Frequency" : "Monthly"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Transportation (DOT)"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "raised", "crosswalk", "intersection", "speed", "reducer", "pedestrian", "crossing", "hump", "cushion" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
